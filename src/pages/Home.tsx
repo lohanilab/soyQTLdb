@@ -1,6 +1,6 @@
 import { FormEvent, useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { ArrowRight, BarChart3, Check, Copy, Dna, Download, Flame, Map as MapIcon, Search, Sprout } from 'lucide-react'
+import { ArrowRight, BarChart3, Check, Copy, Dna, Download, Flame, GitBranch, Map as MapIcon, Search, Sprout } from 'lucide-react'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord, MetaQTLRecord } from '../lib/types'
 import NewsList from '../components/NewsList'
@@ -16,6 +16,7 @@ const TASKS = [
   { icon: BarChart3, title: 'Rank candidate genes', text: 'Genes of a QTL ranked by expression in the right tissue and annotation.', to: '/expression?region=Gm18%3A1600000-1680000&label=Rhg1%20locus&trait=Nematode%20resistance', example: 'e.g. the Rhg1 locus' },
   { icon: Flame, title: 'See QTL hotspots', text: 'Regions where many independent studies found QTL.', to: '/hotspots', example: 'hotspots across the genome' },
   { icon: MapIcon, title: 'Browse the genome map', text: 'Every QTL drawn on the 20 chromosomes, coloured by trait.', to: '/map', example: 'ideogram, circos, landscape' },
+  { icon: GitBranch, title: 'Trace a cultivar’s pedigree', text: 'Who a line descends from, how related two lines are, and the founders behind the crop.', to: '/pedigree', example: 'e.g. Williams 82 back to A.K.' },
   { icon: Download, title: 'Download the data', text: 'Every table as a CSV file for Excel, R or Python.', to: '/downloads', example: 'QTL, meta-QTL, genes, hotspots' },
 ]
 
@@ -31,9 +32,12 @@ export default function Home() {
   const [q, setQ] = useState('')
   const [copied, setCopied] = useState(false)
   const [hs, setHs] = useState<{ n_hotspots: number; by_chromosome: Record<string, number> } | null>(null)
+  const [ped, setPed] = useState<{ n_lines: number; n_edges: number; n_founders_labelled: number;
+    max_generations: number; top_founders: { founder: string; lines: number }[] } | null>(null)
   const cloned = useCSV<{ id: string }>('cloned_genes.csv')
   const pubs = useCSV<{ id: string; records: string }>('publications.csv')
   useEffect(() => { fetch(`${BASE}data/hotspots_summary.json`).then((r) => r.json()).then(setHs).catch(() => {}) }, [])
+  useEffect(() => { fetch(`${BASE}data/pedigree_summary.json`).then((r) => r.json()).then(setPed).catch(() => {}) }, [])
 
   const stats = useMemo(() => {
     const traits = new Map<string, number>()
@@ -93,7 +97,7 @@ export default function Home() {
       </section>
 
       {/* COUNTS */}
-      <section aria-label="Database counts" className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-6">
+      <section aria-label="Database counts" className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-7">
         {([
           ['QTL', stats.qtl, '/search?type=QTL'],
           ['GWAS associations', stats.gwas, '/search?type=GWAS'],
@@ -101,6 +105,7 @@ export default function Home() {
           ['QTL hotspots', hs?.n_hotspots ?? 0, '/hotspots'],
           ['Cloned genes', cloned.data.length, '/data/cloned-genes'],
           ['Publications with records', pubs.data.filter((r) => +r.records > 0).length, '/publications'],
+          ['Pedigree lines', ped?.n_lines ?? 0, '/pedigree'],
         ] as [string, number, string][]).map(([label, v, to]) => (
           <Link key={label} to={to} className="card card-hover p-4 text-center">
             <div className="text-3xl font-extrabold tabular-nums text-wheat-900 xl:text-4xl">{n(v)}</div>
@@ -142,6 +147,38 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      {/* WHAT IS IN HERE */}
+      <section>
+        <div className="flex items-end justify-between">
+          <h2 className="text-2xl font-bold text-wheat-900">What is in the database</h2>
+          <Link to="/downloads" className="text-sm font-semibold text-green-700 hover:underline">Every table as CSV</Link>
+        </div>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+          {([
+            ['Mapped loci', `${n(stats.qtl + stats.gwas)} QTL and GWAS associations from ${n(pubs.data.filter((r) => +r.records > 0).length)} publications, each with its trait as published, population, method, and interval on Wm82.a4`, '/data/qtl'],
+            ['Meta-QTL', `${n(stats.mqtl)} loci agreed on by several independent studies, fitted from the records themselves, with the genes inside each one`, '/data/metaqtl'],
+            ['Hotspots', `${hs ? n(hs.n_hotspots) : '—'} regions carrying more independent studies than chance allows, tested by permutation`, '/hotspots'],
+            ['Genes and expression', `${n(cloned.data.length)} cloned genes, ranked candidates inside every interval, and expression across 29 tissues`, '/expression'],
+            ['Pedigree', ped
+              ? `${n(ped.n_lines)} cultivars and breeding lines, ${n(ped.n_edges)} parent links, back ${ped.max_generations} generations to the ${n(ped.n_founders_labelled)} founders of the US crop`
+              : 'Who every cultivar descends from, and how related two lines are', '/pedigree'],
+            ['Synteny and duplication', 'Every gene placed in wild soybean, common bean, peanut and other legumes through PGDD 2.0, with the pangenome of 60 sequenced soybean genomes', '/synteny'],
+          ] as [string, string, string][]).map(([title, text, to]) => (
+            <Link key={title} to={to} className="card card-hover">
+              <h3 className="font-bold text-wheat-900">{title}</h3>
+              <p className="mt-1 text-sm leading-relaxed text-wheat-600">{text}</p>
+            </Link>
+          ))}
+        </div>
+        {ped && ped.top_founders?.length > 0 && (
+          <p className="mt-4 text-sm text-wheat-600">
+            Four introductions — {ped.top_founders.slice(0, 4).map((f) => f.founder).join(', ')} — stand behind most
+            of the US crop: each is an ancestor of more than {n(Math.round(ped.top_founders[3].lines / 1000) * 1000)}{' '}
+            lines in the pedigree. <Link className="font-semibold text-green-700 hover:underline" to="/pedigree">See how narrow the base is</Link>
+          </p>
+        )}
       </section>
 
       {/* PGDD */}

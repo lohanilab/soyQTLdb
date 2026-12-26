@@ -20,9 +20,13 @@ function parseLine(line: string): { chr: string; start: number; end: number } | 
 /** Convert positions and intervals between soybean reference assemblies (Wm82.a2, ZH13 v2 and Wm82.a4). */
 export default function ConvertPage() {
   const [manifest, setManifest] = useState<LiftoverManifest | null | undefined>(undefined)
-  const [from, setFrom] = useState('Wm82.a2')
+  const [from, setFrom] = useState(() => new URLSearchParams(window.location.search).get('from') || 'Wm82.a2')
   const [to, setTo] = useState('Wm82.a4')
-  const [text, setText] = useState('Gm18:1600000-1700000\nGm20:31-33 Mb\nGm08 8361000')
+  // A record card can hand us its interval: ?region=Gm18:1600000-1700000&from=Wm82.a4
+  const [text, setText] = useState(() => {
+    const q = new URLSearchParams(window.location.search).get('region')
+    return q || 'Gm18:1600000-1700000\nGm20:31-33 Mb\nGm08 8361000'
+  })
   const [rows, setRows] = useState<Out[]>([])
   const [busy, setBusy] = useState(false)
   useEffect(() => { liftoverManifest().then(setManifest) }, [])

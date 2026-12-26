@@ -144,7 +144,7 @@ export default function HotspotsPage() {
   const win = useCSV<Win>('hotspot_windows.csv')
   const [s, setS] = useState<Summary | null>(null)
   useEffect(() => { fetch(dataUrl(`hotspots_summary.json`)).then((r) => r.json()).then(setS).catch(() => {}) }, [])
-  const [chr, setChr] = useState('Gm18')
+  const [chr, setChr] = useState(() => new URLSearchParams(window.location.search).get('chr') || 'Gm18')
   const onChr = hs.data.filter((h) => h.chromosome === chr)
   return (
     <div>

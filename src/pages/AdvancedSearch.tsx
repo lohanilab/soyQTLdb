@@ -16,6 +16,7 @@ import { useCSV } from '../lib/useCSV'
 import { QTLRecord, EpistaticRecord, MetaQTLRecord, CandidateGeneRecord } from '../lib/types'
 import { columns as epistaticColumns } from './EpistaticPage'
 import { columns as metaColumns } from './MetaQTLPage'
+import { LocusLink } from '../components/LocusCard'
 import { columns as geneColumns } from './CandidateGenesPage'
 import { TraitCategory } from '../lib/map'
 import { referenceUrl } from '../lib/externalLinks'
@@ -82,6 +83,7 @@ function speciesMatches(fieldValue: string, selected: string): boolean {
 type Row = QTLRecord & { category: TraitCategory; sub_trait: string }
 
 const columns: ColumnDef<Row, any>[] = [
+  { accessorKey: 'id', header: 'ID', cell: ({ getValue }) => <LocusLink id={String(getValue())} /> },
   { accessorKey: 'record_type', header: 'Type' },
   { accessorKey: 'category', header: () => <GlossaryHeader label="Trait" term="trait" /> },
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Parameter" term="parameter" /> },

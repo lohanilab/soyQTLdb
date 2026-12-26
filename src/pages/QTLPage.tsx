@@ -1,5 +1,6 @@
 import { ColumnDef } from '@tanstack/react-table'
 import PutativeCell from '../components/PutativeCell'
+import { LocusLink } from '../components/LocusCard'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import AsyncBoundary from '../components/AsyncBoundary'
@@ -14,7 +15,7 @@ import { referenceUrl } from '../lib/externalLinks'
 import { Position } from '../lib/assemblyView'
 
 const columns: ColumnDef<QTLRecord, any>[] = [
-  { accessorKey: 'id', header: 'ID' },
+  { accessorKey: 'id', header: 'ID', cell: ({ getValue }) => <LocusLink id={String(getValue())} /> },
   { accessorKey: 'record_type', header: 'Type' },
   { accessorKey: 'trait', header: () => <GlossaryHeader label="Trait" term="trait" /> },
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Parameter" term="parameter" /> },

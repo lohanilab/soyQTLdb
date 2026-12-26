@@ -5,6 +5,7 @@ import { GitBranch,
   Map as MapIcon, Menu, Newspaper, Repeat, Search, Sprout, Table2, Users, X, Mail, Link2, Quote, Network, Shuffle, Activity,
 } from 'lucide-react'
 import { ExprDialogHost } from './ExprProfile'
+import { LocusDialogHost } from './LocusCard'
 import { AssemblySelect } from '../lib/assemblyView'
 
 const BASE = import.meta.env.BASE_URL
@@ -133,6 +134,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         </div>
       </div>
       <ExprDialogHost />
+      <LocusDialogHost />
     </div>
   )
 }
