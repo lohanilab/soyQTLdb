@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: SoybeanQTLdb
+message: >-
+  If you use this database, cite it as below, and cite the original publication
+  of any locus you use: it is given on every record.
+type: database
+abstract: >-
+  A curated reference of the mapped loci of soybean (Glycine max): QTL, GWAS
+  associations, meta-QTL and cloned genes, placed on the Williams 82 Wm82.a4
+  assembly, with the assembly and coordinates each was published on kept
+  alongside. Part of PlantQTLome on the Plant Genome Duplication Database 2.0.
+authors:
+  - family-names: Sharma
+    given-names: Ankush
+    alias: ank-man
+  - family-names: Kaur
+    given-names: Ramandeep
+    alias: ramandeepkaur0303
+  - family-names: Lohani
+    given-names: Neeta
+repository-code: 'https://github.com/lohanilab/soyQTLdb'
+url: 'https://lohanilab.github.io/soyQTLdb/'
+keywords:
+  - soybean
+  - Glycine max
+  - QTL
+  - GWAS
+  - meta-QTL
+  - plant genomics
+license: MIT
