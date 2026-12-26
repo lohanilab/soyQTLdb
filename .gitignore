@@ -73,3 +73,8 @@ data/literature/metaqtl/
 
 # fetched full text and supplements: re-fetchable, not redistributed
 data/literature/
+
+# the manuscript and its figures stay out of the public database repo
+manuscript/
+figures/
+scripts/soy/manuscript_*
