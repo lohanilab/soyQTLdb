@@ -1,0 +1,317 @@
+{
+ "A_sources": {
+  "records": {
+   "SoyBase": 5455,
+   "SoyOmics": 1069,
+   "Literature": 5947,
+   "Meta-QTL": 457,
+   "SSBP": 4190
+  },
+  "records_placed": {
+   "SoyBase": 5284,
+   "SoyOmics": 1068,
+   "Literature": 5868,
+   "Meta-QTL": 457,
+   "SSBP": 4084
+  },
+  "studies": {
+   "SoyBase": 327,
+   "SoyOmics": 23,
+   "SSBP": 1,
+   "Literature": 192,
+   "Meta-QTL": 5
+  },
+  "studies_total": 539,
+  "studies_only_in_source": {
+   "SoyBase": 319,
+   "SoyOmics": 15,
+   "SSBP": 1,
+   "Literature": 191,
+   "Meta-QTL": 4
+  },
+  "soybase_studies_also_elsewhere": 8
+ },
+ "A_hotspots": {
+  "n_hotspots": 49,
+  "threshold_studies": 18,
+  "with_records_from_>=2_sources": 49,
+  "with_>=3_sources": 49,
+  "median_fraction_records_not_SoyBase": 0.567,
+  "reach_threshold_with_SoyBase_studies_alone": 34
+ },
+ "C_cloned_genes": {
+  "cloned_genes_placed": 262,
+  "hotspots_with_cloned_gene": 28,
+  "expected_random_mean": 25.81,
+  "p_empirical": 0.3048,
+  "expected_uniform_null_mean": 12.54,
+  "p_uniform_null": 0.0005,
+  "cloned_genes_in_hotspots": 58,
+  "examples": {
+   "SHS001": [
+    "Rhg1-GmAAT",
+    "GmSNAP18",
+    "GmAS3b"
+   ],
+   "SHS002": [
+    "GmTIR1C",
+    "GmSYP24; GmLEA2-96",
+    "GmphyA3",
+    "GmDT1; GmTFL; GmTFL1b; GmTFL1.1",
+    "GmNLA1-3"
+   ],
+   "SHS004": [
+    "GmTOC1",
+    "GmTPS12a",
+    "GmBADH1",
+    "GmEDS1b",
+    "GmNF-YC4"
+   ],
+   "SHS005": [
+    "GmMaT2",
+    "GmMaT4",
+    "GmMYBA3",
+    "GmDT2",
+    "GmTCP13",
+    "GmCOL1b"
+   ],
+   "SHS006": [
+    "GmSHMT08"
+   ],
+   "SHS007": [
+    "GmSW6"
+   ],
+   "SHS009": [
+    "GmISO5; GmST05; GmMFT",
+    "GmMYB84",
+    "GmOFP8"
+   ],
+   "SHS012": [
+    "GmCHX1"
+   ],
+   "SHS013": [
+    "GmLHY1a"
+   ],
+   "SHS014": [
+    "GmTof12; GmPRR3b",
+    "GmPRR37",
+    "GmNNC1",
+    "GmPAP14"
+   ],
+   "SHS015": [
+    "GmSTOP1a",
+    "GmGI",
+    "GmSERK1"
+   ],
+   "SHS018": [
+    "GmNIC1"
+   ],
+   "SHS020": [
+    "GmGA2ox7a",
+    "GmFAD2-1B",
+    "Gm-JAG1"
+   ],
+   "SHS021": [
+    "GmSRG16"
+   ],
+   "SHS022": [
+    "GmE1",
+    "GmFATB2b"
+   ],
+   "SHS023": [
+    "GmNFR1\u03b1"
+   ],
+   "SHS025": [
+    "GmFER1"
+   ],
+   "SHS027": [
+    "GmDGAT2D"
+   ],
+   "SHS029": [
+    "GmVPS8a",
+    "GmLHY1b"
+   ],
+   "SHS030": [
+    "GmMYBA1",
+    "GmR"
+   ],
+   "SHS031": [
+    "GmFAD3-1b",
+    "GmPHT1-11",
+    "GmAS2b"
+   ],
+   "SHS033": [
+    "GmASPGB1b"
+   ],
+   "SHS034": [
+    "GmIFS2"
+   ],
+   "SHS035": [
+    "GmFT2b",
+    "GmFT2a"
+   ],
+   "SHS036": [
+    "GmIFS1"
+   ],
+   "SHS043": [
+    "GmPHT1-4"
+   ],
+   "SHS044": [
+    "GmFATB1b"
+   ],
+   "SHS045": [
+    "GmF3H2"
+   ]
+  }
+ },
+ "D_wgd_duplicated_hotspots": {
+  "collinear_blocks": 605,
+  "hotspots_in_a_duplicated_pair": 45,
+  "pairs": 57,
+  "expected_random_mean": 42.77,
+  "p_empirical": 0.289,
+  "expected_uniform_null_mean": 22.79,
+  "p_uniform_null": 0.0033,
+  "pair_list": [
+   {
+    "a": "SHS001",
+    "a_loc": "Gm18:1-2 Mb",
+    "a_traits": "Nematode resistance",
+    "b": "SHS006",
+    "b_loc": "Gm08:8-10 Mb",
+    "b_traits": "Nematode resistance",
+    "ks": 0.592
+   },
+   {
+    "a": "SHS001",
+    "a_loc": "Gm18:1-2 Mb",
+    "a_traits": "Nematode resistance",
+    "b": "SHS023",
+    "b_loc": "Gm02:47-48 Mb",
+    "b_traits": "Seed protein and amino acids",
+    "ks": 0.665
+   },
+   {
+    "a": "SHS001",
+    "a_loc": "Gm18:1-2 Mb",
+    "a_traits": "Nematode resistance",
+    "b": "SHS040",
+    "b_loc": "Gm05:36-37 Mb",
+    "b_traits": "Seed oil and fatty acids",
+    "ks": 0.636
+   },
+   {
+    "a": "SHS001",
+    "a_loc": "Gm18:1-2 Mb",
+    "a_traits": "Nematode resistance",
+    "b": "SHS047",
+    "b_loc": "Gm11:37-38 Mb",
+    "b_traits": "Nematode resistance",
+    "ks": 0.117
+   },
+   {
+    "a": "SHS002",
+    "a_loc": "Gm19:45-50 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS013",
+    "b_loc": "Gm16:1-4 Mb",
+    "b_traits": "Plant morphology",
+    "ks": 0.682
+   },
+   {
+    "a": "SHS002",
+    "a_loc": "Gm19:45-50 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS018",
+    "b_loc": "Gm12:36-39 Mb",
+    "b_traits": "Seed oil and fatty acids",
+    "ks": 2.239
+   },
+   {
+    "a": "SHS002",
+    "a_loc": "Gm19:45-50 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS029",
+    "b_loc": "Gm07:4-5 Mb",
+    "b_traits": "Seed size and weight",
+    "ks": 0.634
+   },
+   {
+    "a": "SHS003",
+    "a_loc": "Gm19:43-44 Mb",
+    "a_traits": "Phenology and maturity",
+    "b": "SHS012",
+    "b_loc": "Gm03:39-40 Mb",
+    "b_traits": "Yield",
+    "ks": 0.12
+   },
+   {
+    "a": "SHS003",
+    "a_loc": "Gm19:43-44 Mb",
+    "a_traits": "Phenology and maturity",
+    "b": "SHS043",
+    "b_loc": "Gm10:3-4 Mb",
+    "b_traits": "Seed size and weight",
+    "ks": 0.676
+   },
+   {
+    "a": "SHS004",
+    "a_loc": "Gm06:14-18 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS009",
+    "b_loc": "Gm05:39-42 Mb",
+    "b_traits": "Seed oil and fatty acids",
+    "ks": 0.636
+   },
+   {
+    "a": "SHS004",
+    "a_loc": "Gm06:14-18 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS044",
+    "b_loc": "Gm17:9-10 Mb",
+    "b_traits": "Seed size and weight",
+    "ks": 0.696
+   },
+   {
+    "a": "SHS004",
+    "a_loc": "Gm06:14-18 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS045",
+    "b_loc": "Gm02:4-5 Mb",
+    "b_traits": "Seed size and weight",
+    "ks": 1.938
+   },
+   {
+    "a": "SHS005",
+    "a_loc": "Gm18:54-57 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS010",
+    "b_loc": "Gm13:15-16 Mb",
+    "b_traits": "Seed protein and amino acids",
+    "ks": 0.629
+   },
+   {
+    "a": "SHS005",
+    "a_loc": "Gm18:54-57 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS026",
+    "b_loc": "Gm19:0-2 Mb",
+    "b_traits": "Plant morphology",
+    "ks": 0.622
+   },
+   {
+    "a": "SHS005",
+    "a_loc": "Gm18:54-57 Mb",
+    "a_traits": "Plant morphology",
+    "b": "SHS030",
+    "b_loc": "Gm09:46-47 Mb",
+    "b_traits": "Seed oil and fatty acids",
+    "ks": 0.114
+   },
+   {
+    "a": "SHS006",
+    "a_loc": "Gm08:8-10 Mb",
+    "a_traits": "Nematode resistance",
+    "b": "SHS011",
+    "b_loc": "Gm15:5-6 Mb",
+    "b_traits": "Seed oil a

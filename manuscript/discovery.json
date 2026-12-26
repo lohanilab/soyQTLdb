@@ -1,0 +1,39 @@
+{
+ "n_metaqtl": 936,
+ "pangenome_loaded": false,
+ "validation": {
+  "intervals_with_genes": 926,
+  "cloned_genes_total": 267,
+  "metaqtl_containing_a_cloned_gene": 149,
+  "random_expectation_mean": 166.5,
+  "p_empirical": 0.9602,
+  "expected_uniform_null_mean": 96.5,
+  "p_uniform_null": 0.005,
+  "cloned_gene_ranked_first": 22,
+  "cloned_gene_in_top3": 37,
+  "median_rank_of_cloned_gene": 12
+ },
+ "pangenome_classes": {
+  "all_ranked_genes": {},
+  "rank1_genes": {},
+  "cloned_genes": {}
+ },
+ "discovery": {
+  "shortlist": 46,
+  "by_category": {
+   "Abiotic stress tolerance": 6,
+   "Yield": 6,
+   "Phenology and maturity": 7,
+   "Seed protein and amino acids": 3,
+   "Nematode resistance": 2,
+   "Plant morphology": 3,
+   "Fungal and oomycete resistance": 8,
+   "Seed size and weight": 4,
+   "Physiology": 4,
+   "Seed oil and fatty acids": 3
+  },
+  "pangenome": {
+   "": 46
+  }
+ }
+}

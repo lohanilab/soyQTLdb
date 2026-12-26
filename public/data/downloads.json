@@ -1,0 +1,112 @@
+{
+ "files": [
+  {
+   "group": "QTL and GWAS",
+   "title": "QTL and GWAS associations",
+   "path": "qtl.csv",
+   "description": "Every QTL and GWAS record: trait category, trait as published, population, method, Wm82.a4 chromosome and interval, markers, LOD, PVE, effect, placement method, published position, source collection and reference.",
+   "rows": 16661,
+   "columns": 28,
+   "bytes": 8345152
+  },
+  {
+   "group": "QTL and GWAS",
+   "title": "Meta-QTL",
+   "path": "metaqtl.csv",
+   "description": "Published meta-QTL with their Consensus 4.0 interval projected to Wm82.a4.",
+   "rows": 457,
+   "columns": 16,
+   "bytes": 179891
+  },
+  {
+   "group": "QTL and GWAS",
+   "title": "Multi-trait loci within studies",
+   "path": "multitrait_within_study.csv",
+   "description": "Loci one study reported for traits in two or more categories at the same markers or position.",
+   "rows": 449,
+   "columns": 15,
+   "bytes": 181617
+  },
+  {
+   "group": "Analyses",
+   "title": "Putative candidate genes by position",
+   "path": "putative_candidates.csv.gz",
+   "description": "Top-ranked genes (score >= 2 of 4: expression in trait tissues, tissue preference, annotation, reported candidate) inside every QTL and meta-QTL interval. Computed, not reported by the studies.",
+   "rows": 32179,
+   "columns": 11,
+   "bytes": 1318668
+  },
+  {
+   "group": "Analyses",
+   "title": "QTL hotspots",
+   "path": "hotspots.csv",
+   "description": "Regions where more independent studies map QTL than chance (1-Mb windows, permutation test, q < 0.01), with traits and genes.",
+   "rows": 49,
+   "columns": 21,
+   "bytes": 30579
+  },
+  {
+   "group": "Analyses",
+   "title": "Study support per 1-Mb window",
+   "path": "hotspot_windows.csv",
+   "description": "Independent studies, records and traits in every 1-Mb window of Wm82.a4, with the permutation q-value.",
+   "rows": 970,
+   "columns": 8,
+   "bytes": 39308
+  },
+  {
+   "group": "Analyses",
+   "title": "WGD paralogous blocks",
+   "path": "homoeolog_blocks.json",
+   "description": "Soybean self-synteny blocks from PGDD 2.0 (JSON rows: chr1, start1, end1, chr2, start2, end2, anchor pairs, orientation, median Ks, WGD event 1 = Glycine, 2 = early legume, 0 = older).",
+   "rows": 605,
+   "columns": 10,
+   "bytes": 38629
+  },
+  {
+   "group": "Analyses",
+   "title": "Genes inside QTL (PGDD index)",
+   "path": "pgdd_qtl_index.tsv.gz",
+   "description": "One row per Wm82.a4 gene x overlapping record (intervals up to 5 Mb), keyed by PGDD 2.0 gene id; the table PGDD locus pages use.",
+   "rows": 509869,
+   "columns": 11,
+   "bytes": 3073502
+  },
+  {
+   "group": "Genes and markers",
+   "title": "Reported candidate genes",
+   "path": "candidate_genes.csv",
+   "description": "Wm82.a4 genes named as candidates by the studies, with trait and record.",
+   "rows": 165,
+   "columns": 11,
+   "bytes": 50332
+  },
+  {
+   "group": "Genes and markers",
+   "title": "Genetic maps",
+   "path": "maps.csv",
+   "description": "SoyBase genetic maps used to place QTL by cM interpolation.",
+   "rows": 26,
+   "columns": 13,
+   "bytes": 4438
+  },
+  {
+   "group": "Gene expression",
+   "title": "Gene expression atlas",
+   "path": "gene_expression_atlas.csv.gz",
+   "description": "Mean TPM of Wm82.a4 genes in 29 tissues (Sreedasyam et al. 2023, Nucleic Acids Research), with position, tau, peak tissue group and seed-preferential call. Gzip-compressed CSV.",
+   "rows": 46935,
+   "columns": 37,
+   "bytes": 2175450
+  },
+  {
+   "group": "Sources",
+   "title": "Source publications",
+   "path": "publications.csv",
+   "description": "Every study behind the records, plus the screened catalogue of soybean mapping papers.",
+   "rows": 1888,
+   "columns": 14,
+   "bytes": 648485
+  }
+ ]
+}

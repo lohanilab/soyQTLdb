@@ -1,0 +1,67 @@
+trait_a,trait_b,n_a,n_b,observed,expected,ratio,direction,p,expected_uniform,p_uniform,q
+Nematode resistance,Seed size and weight,39,85,3,8.6,0.35,fewer,0.028,3.3,0.6507,0.6157
+Phenology and maturity,Yield,60,60,17,9.7,1.75,more,0.025,3.6,0.002,0.6157
+Plant morphology,Seed size and weight,100,85,13,22.4,0.58,fewer,0.027,8.5,0.0958,0.6157
+Abiotic stress tolerance,Phenology and maturity,40,60,2,6.4,0.31,fewer,0.068,2.4,0.7066,0.8972
+Phenology and maturity,Plant morphology,60,100,22,15.4,1.43,more,0.067,5.9,0.002,0.8972
+Abiotic stress tolerance,Fungal and oomycete resistance,40,58,8,6.4,1.26,more,0.5807,2.2,0.002,1
+Abiotic stress tolerance,Nematode resistance,40,39,4,4.4,0.9,fewer,1,1.5,0.0858,1
+Abiotic stress tolerance,Physiology,40,31,3,3.5,0.86,fewer,1,1.2,0.1198,1
+Abiotic stress tolerance,Plant morphology,40,100,9,10.3,0.87,fewer,0.7636,4.0,0.014,1
+Abiotic stress tolerance,Seed appearance,40,14,0,1.6,0.0,fewer,0.3668,0.6,1.0,1
+Abiotic stress tolerance,Seed composition (other),40,52,5,5.8,0.87,fewer,0.9535,2.0,0.0559,1
+Abiotic stress tolerance,Seed oil and fatty acids,40,102,8,10.5,0.76,fewer,0.4808,4.0,0.0399,1
+Abiotic stress tolerance,Seed protein and amino acids,40,95,13,9.9,1.31,more,0.3508,3.6,0.002,1
+Abiotic stress tolerance,Seed size and weight,40,85,7,8.9,0.79,fewer,0.6187,3.5,0.0479,1
+Abiotic stress tolerance,Yield,40,60,7,6.5,1.07,more,0.9625,2.4,0.012,1
+Fungal and oomycete resistance,Nematode resistance,58,39,7,6.4,1.1,more,0.9115,2.2,0.01,1
+Fungal and oomycete resistance,Phenology and maturity,58,60,8,9.7,0.83,fewer,0.7266,3.5,0.018,1
+Fungal and oomycete resistance,Physiology,58,31,7,5.1,1.38,more,0.4688,1.9,0.002,1
+Fungal and oomycete resistance,Plant morphology,58,100,10,15.1,0.66,fewer,0.1709,5.7,0.0579,1
+Fungal and oomycete resistance,Seed appearance,58,14,3,2.3,1.28,more,0.8456,0.7,0.0479,1
+Fungal and oomycete resistance,Seed composition (other),58,52,8,8.3,0.96,fewer,1,3.1,0.014,1
+Fungal and oomycete resistance,Seed oil and fatty acids,58,102,12,15.3,0.78,fewer,0.3958,6.0,0.0279,1
+Fungal and oomycete resistance,Seed protein and amino acids,58,95,13,14.2,0.92,fewer,0.8406,5.6,0.002,1
+Fungal and oomycete resistance,Seed size and weight,58,85,18,13.0,1.39,more,0.1529,4.8,0.002,1
+Fungal and oomycete resistance,Yield,58,60,6,9.5,0.63,fewer,0.2699,3.5,0.1317,1
+Nematode resistance,Phenology and maturity,39,60,5,6.4,0.78,fewer,0.7116,2.3,0.0798,1
+Nematode resistance,Physiology,39,31,5,3.5,1.44,more,0.5327,1.2,0.01,1
+Nematode resistance,Plant morphology,39,100,13,10.1,1.28,more,0.3908,3.9,0.002,1
+Nematode resistance,Seed appearance,39,14,1,1.6,0.63,fewer,1,0.5,0.4052,1
+Nematode resistance,Seed composition (other),39,52,3,5.6,0.54,fewer,0.3258,2.1,0.3373,1
+Nematode resistance,Seed oil and fatty acids,39,102,10,10.2,0.98,fewer,1,3.8,0.008,1
+Nematode resistance,Seed protein and amino acids,39,95,8,9.6,0.83,fewer,0.7006,3.6,0.022,1
+Nematode resistance,Yield,39,60,6,6.4,0.94,fewer,1,2.3,0.0439,1
+Phenology and maturity,Physiology,60,31,3,5.3,0.57,fewer,0.4128,1.8,0.2874,1
+Phenology and maturity,Seed appearance,60,14,1,2.5,0.41,fewer,0.5607,0.9,0.5709,1
+Phenology and maturity,Seed composition (other),60,52,4,8.6,0.47,fewer,0.1149,3.2,0.4072,1
+Phenology and maturity,Seed oil and fatty acids,60,102,12,15.9,0.76,fewer,0.3128,6.2,0.0279,1
+Phenology and maturity,Seed protein and amino acids,60,95,17,14.7,1.16,more,0.5747,5.6,0.002,1
+Phenology and maturity,Seed size and weight,60,85,14,13.4,1.04,more,0.9465,5.3,0.002,1
+Physiology,Plant morphology,31,100,11,8.1,1.36,more,0.2969,3.1,0.002,1
+Physiology,Seed appearance,31,14,1,1.3,0.77,fewer,1,0.4,0.3693,1
+Physiology,Seed composition (other),31,52,5,4.4,1.13,more,0.9355,1.5,0.024,1
+Physiology,Seed oil and fatty acids,31,102,5,8.2,0.61,fewer,0.2779,3.1,0.2036,1
+Physiology,Seed protein and amino acids,31,95,11,7.8,1.41,more,0.2689,2.9,0.002,1
+Physiology,Seed size and weight,31,85,6,6.9,0.87,fewer,0.8946,2.7,0.0579,1
+Physiology,Yield,31,60,4,5.1,0.79,fewer,0.8106,1.8,0.1058,1
+Plant morphology,Seed appearance,100,14,3,4.1,0.73,fewer,0.8146,1.4,0.1697,1
+Plant morphology,Seed composition (other),100,52,13,14.3,0.91,fewer,0.8276,5.2,0.004,1
+Plant morphology,Seed oil and fatty acids,100,102,21,26.2,0.8,fewer,0.2899,9.9,0.002,1
+Plant morphology,Seed protein and amino acids,100,95,23,24.8,0.93,fewer,0.7706,9.4,0.002,1
+Plant morphology,Yield,100,60,21,16.3,1.29,more,0.2539,6.1,0.002,1
+Seed appearance,Seed composition (other),14,52,3,2.0,1.48,more,0.6717,0.7,0.0479,1
+Seed appearance,Seed oil and fatty acids,14,102,5,3.7,1.36,more,0.6247,1.4,0.012,1
+Seed appearance,Seed protein and amino acids,14,95,2,3.5,0.57,fewer,0.5517,1.3,0.3832,1
+Seed appearance,Seed size and weight,14,85,5,3.2,1.58,more,0.3778,1.2,0.004,1
+Seed appearance,Yield,14,60,2,2.3,0.87,fewer,1,0.9,0.2335,1
+Seed composition (other),Seed oil and fatty acids,52,102,10,13.6,0.73,fewer,0.3108,5.1,0.018,1
+Seed composition (other),Seed protein and amino acids,52,95,8,12.8,0.62,fewer,0.1679,5.0,0.1218,1
+Seed composition (other),Seed size and weight,52,85,14,11.6,1.21,more,0.5417,4.6,0.002,1
+Seed composition (other),Yield,52,60,6,8.5,0.71,fewer,0.4738,3.3,0.1018,1
+Seed oil and fatty acids,Seed protein and amino acids,102,95,25,25.0,1.0,more,1,9.6,0.002,1
+Seed oil and fatty acids,Seed size and weight,102,85,20,22.9,0.87,fewer,0.5827,8.5,0.002,1
+Seed oil and fatty acids,Yield,102,60,15,16.7,0.9,fewer,0.7576,6.2,0.002,1
+Seed protein and amino acids,Seed size and weight,95,85,17,21.3,0.8,fewer,0.3718,8.2,0.006,1
+Seed protein and amino acids,Yield,95,60,19,15.6,1.22,more,0.4158,5.8,0.002,1
+Seed size and weight,Yield,85,60,12,13.8,0.87,fewer,0.7116,5.2,0.008,1

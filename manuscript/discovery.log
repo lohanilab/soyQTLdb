@@ -1,0 +1,56 @@
+{
+ "n_metaqtl": 936,
+ "pangenome_loaded": false,
+ "validation": {
+  "intervals_with_genes": 926,
+  "cloned_genes_total": 267,
+  "metaqtl_containing_a_cloned_gene": 149,
+  "random_expectation_mean": 166.5,
+  "p_empirical": 0.9602,
+  "expected_uniform_null_mean": 96.5,
+  "p_uniform_null": 0.005,
+  "cloned_gene_ranked_first": 22,
+  "cloned_gene_in_top3": 37,
+  "median_rank_of_cloned_gene": 12
+ },
+ "pangenome_classes": {
+  "all_ranked_genes": {},
+  "rank1_genes": {},
+  "cloned_genes": {}
+ },
+ "discovery": {
+  "shortlist": 46,
+  "by_category": {
+   "Abiotic stress tolerance": 6,
+   "Yield": 6,
+   "Phenology and maturity": 7,
+   "Seed protein and amino acids": 3,
+   "Nematode resistance": 2,
+   "Plant morphology": 3,
+   "Fungal and oomycete resistance": 8,
+   "Seed size and weight": 4,
+   "Physiology": 4,
+   "Seed oil and fatty acids": 3
+  },
+  "pangenome": {
+   "": 46
+  }
+ }
+}
+
+Top of the shortlist:
+  MQ0497 Gm16:2.18-2.28 Mb      Plant morphology                  13 studies  Glyma.16G023600            auxin response factor 9; IPR003311 (AUX/IAA protein), IPR010
+  MQ0052 Gm06:5.38-5.48 Mb      Fungal and oomycete resistance    10 studies  Glyma.06G071800            pleiotropic drug resistance 12; IPR013525 (ABC-2 type transp
+  MQ0009 Gm03:39.31-39.52 Mb    Abiotic stress tolerance           9 studies  Glyma.03G168700            alcohol dehydrogenase 1; IPR002085 (Alcohol dehydrogenase su
+  MQ0010 Gm03:42.12-42.22 Mb    Abiotic stress tolerance           7 studies  Glyma.03G201000            protein YLS9 [Glycine max]; IPR004864 (Late embryogenesis ab
+  MQ0704 Gm03:2.86-2.96 Mb      Seed protein and amino acids       7 studies  Glyma.03G026975            non-specific lipid-transfer protein 1-like [Glycine max]; IP
+  MQ0809 Gm06:16.63-17.41 Mb    Seed size and weight               7 studies  Glyma.06G195000            Cell wall protein Exp4 n=1 Tax=Mirabilis jalapa RepID=Q84L38
+  MQ0661 Gm14:41.78-42.37 Mb    Seed oil and fatty acids           6 studies  Glyma.14G167300            glycerol-3-phosphate acyltransferase 3; IPR002123 (Phospholi
+  MQ0858 Gm17:7.92-8.24 Mb      Seed size and weight               6 studies  Glyma.17G101400            Cell wall protein Exp1 n=1 Tax=Mirabilis jalapa RepID=Q84L36
+  MQ0930 Gm18:54.74-54.89 Mb    Yield                              6 studies  Glyma.18G259400            Gibberellin-regulated family protein; IPR003854 (Gibberellin
+  MQ0005 Gm02:12.22-13.28 Mb    Abiotic stress tolerance           5 studies  Glyma.02G129500            putative phospholipid-transporting ATPase 9-like isoform X3 
+  MQ0074 Gm13:31.23-31.61 Mb    Fungal and oomycete resistance     5 studies  Glyma.13G204300            receptor-like protein kinase 2; IPR001611 (Leucine-rich repe
+  MQ0097 Gm20:2.01-2.11 Mb      Fungal and oomycete resistance     5 studies  Glyma.20G020200            disease resistance protein (TIR-NBS-LRR class), putative; IP
+  MQ0140 Gm18:53.65-54.23 Mb    Nematode resistance                5 studies  Glyma.18G249700            LRR receptor-like kinase family protein; IPR001611 (Leucine-
+  MQ0351 Gm07:1.60-2.48 Mb      Phenology and maturity             5 studies  Glyma.07G020400            zinc finger protein CONSTANS-like isoform X2 [Glycine max]; 
+  MQ0366 Gm12:5.51-5.61 Mb      Phenology and maturity             5 studies  Glyma.12G074400            zinc finger protein CONSTANS-LIKE 9-like isoform X2 [Glycine

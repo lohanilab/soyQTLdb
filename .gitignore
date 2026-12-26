@@ -1,0 +1,75 @@
+node_modules
+dist
+dist-ssr
+*.tsbuildinfo
+*.local
+.DS_Store
+.vscode
+.idea
+.env
+.env.*
+!.env.example
+
+# Raw curation source archives (private collaborator working files, not for public distribution)
+/Finalised datasets.zip
+/Finalised datasets/
+/Updated data (2.0+3.0).rar
+/Updated data (2.0+3.0).rar.cpgz
+/Updated data (2.0+3.0)/
+/new_data/
+
+# Large/incomplete raw downloads (re-derivable from Ensembl Plants BioMart)
+evolutionary_analysis/raw_data/ensembl_plants_wheat_snps_8assembly.tsv
+__pycache__/
+*.pyc
+
+# Final data source drop (private collaborator working files, not for public distribution)
+/Final_data.rar
+/Final_data/
+
+# Local archive of superseded/raw source data (private collaborator files, not for public distribution)
+/archive/
+
+# mining / enrichment caches (regenerable, large)
+scripts/.crossref_cache/
+scripts/mine/.cache/
+scripts/mine/out/*
+!scripts/mine/out/graingenes_maps.csv
+!scripts/mine/out/wheat_genetic_maps.csv
+!scripts/mine/out/wheat_consensus_maps.csv
+!scripts/mine/out/wheat_cm_bp_anchors.csv
+!scripts/mine/out/wheat_2014_90k_s13.csv
+!scripts/mine/out/graingenes_archive_maps.csv
+
+# Regenerable mining artefacts: rebuilt by scripts/mine/harvest_map_tables.py
+scripts/mine/out/wheat_map_tables.jsonl
+scripts/mine/.cache/
+
+# Built by esbuild from the .ts beside it; regenerate rather than edit.
+scripts/audit/*.mjs
+scripts/manuscript_panel_data.mjs
+
+# Manuscript drafts stay local (unpublished)
+*.docx
+!public/WheatQTLdb_User_Guide.docx
+data_raw/
+scripts/.doicheck/
+scripts/.cache/
+
+# soybean pipeline inputs (re-downloadable)
+data/raw/
+data/liftover/*.paf
+data/liftover/tmp/
+.venv/
+
+# full-text papers and supplements fetched for mining (re-fetchable; not redistributed)
+data/literature/papers/
+data/literature/*.log
+!public/SoybeanQTLdb_User_Guide.docx
+data/curated/literature_auto.csv
+data/curated/literature_auto_filtered.csv
+data/literature/papers/
+data/literature/metaqtl/
+
+# fetched full text and supplements: re-fetchable, not redistributed
+data/literature/

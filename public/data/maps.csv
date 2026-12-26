@@ -1,0 +1,27 @@
+map_id,name,source,species,population,n_linkage_groups,n_loci,length_cm,marker_types,year,reference,doi,url
+mixed.map.GmComposite1999,mixed - GmComposite1999,SoyBase / LIS datastore,Glycine max,,20,1639,3141.7,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmComposite1999/
+mixed.map.GmComposite2003,mixed - GmComposite2003,SoyBase / LIS datastore,Glycine max,,20,3741,2517.8,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmComposite2003/
+mixed.map.GmFeChlorosis,mixed - GmFeChlorosis,SoyBase / LIS datastore,Glycine max,,21,92,1004.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmFeChlorosis/
+mixed.map.GmFeChlorosis2,mixed - GmFeChlorosis2,SoyBase / LIS datastore,Glycine max,,20,90,1001.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmFeChlorosis2/
+mixed.map.GmRAPD-SIU,mixed - GmRAPD-SIU,SoyBase / LIS datastore,Glycine max,,4,31,472.9,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRAPD-SIU/
+mixed.map.GmRAPD-Sclero,mixed - GmRAPD-Sclero,SoyBase / LIS datastore,Glycine max,,3,24,208.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRAPD-Sclero/
+mixed.map.GmRFLP-CEW,mixed - GmRFLP-CEW,SoyBase / LIS datastore,Glycine max,,3,25,316.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-CEW/
+mixed.map.GmRFLP-CEW2,mixed - GmRFLP-CEW2,SoyBase / LIS datastore,Glycine max,,5,29,672.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-CEW2/
+mixed.map.GmRFLP-CEW3,mixed - GmRFLP-CEW3,SoyBase / LIS datastore,Glycine max,,5,32,723.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-CEW3/
+mixed.map.GmRFLP-Chiba,mixed - GmRFLP-Chiba,SoyBase / LIS datastore,Glycine max,,33,250,1595.5,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-Chiba/
+mixed.map.GmRFLP-Chiba2,mixed - GmRFLP-Chiba2,SoyBase / LIS datastore,Glycine max,,21,449,2902.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-Chiba2/
+mixed.map.GmRFLP-GA1996a,mixed - GmRFLP-GA1996a,SoyBase / LIS datastore,Glycine max,,31,140,1653.1,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-GA1996a/
+mixed.map.GmRFLP-GA1996b,mixed - GmRFLP-GA1996b,SoyBase / LIS datastore,Glycine max,,33,142,972.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-GA1996b/
+mixed.map.GmRFLP-GA1998,mixed - GmRFLP-GA1998,SoyBase / LIS datastore,Glycine max,,5,27,285.9,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-GA1998/
+mixed.map.GmRFLP-JPT,mixed - GmRFLP-JPT,SoyBase / LIS datastore,Glycine max,,5,43,479.3,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-JPT/
+mixed.map.GmRFLP-KGL,mixed - GmRFLP-KGL,SoyBase / LIS datastore,Glycine max,,30,119,1392.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-KGL/
+mixed.map.GmRFLP-USDAARS-RCS,mixed - GmRFLP-USDAARS-RCS,SoyBase / LIS datastore,Glycine max,,23,369,3359.3,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmRFLP-USDAARS-RCS/
+mixed.map.GmSCN,mixed - GmSCN,SoyBase / LIS datastore,Glycine max,,6,49,392.1,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSCN/
+mixed.map.GmSSR-MO,mixed - GmSSR-MO,SoyBase / LIS datastore,Glycine max,,8,20,285.4,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSSR-MO/
+mixed.map.GmSSR-SIU,mixed - GmSSR-SIU,SoyBase / LIS datastore,Glycine max,,2,4,90.4,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSSR-SIU/
+mixed.map.GmSSR-Sclero,mixed - GmSSR-Sclero,SoyBase / LIS datastore,Glycine max,,11,10,811.0,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSSR-Sclero/
+mixed.map.GmSSR-Utah,mixed - GmSSR-Utah,SoyBase / LIS datastore,Glycine max,,20,298,2476.8,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSSR-Utah/
+mixed.map.GmSSR-Utah2,mixed - GmSSR-Utah2,SoyBase / LIS datastore,Glycine max,,19,111,2145.4,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSSR-Utah2/
+mixed.map.GmSSR-Utah3,mixed - GmSSR-Utah3,SoyBase / LIS datastore,Glycine max,,20,124,2161.1,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmSSR-Utah3/
+mixed.map.GmUSDA1997,mixed - GmUSDA1997,SoyBase / LIS datastore,Glycine max,,26,578,3567.8,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmUSDA1997/
+mixed.map.GmUtah1996,mixed - GmUtah1996,SoyBase / LIS datastore,Glycine max,,35,249,1915.1,,,,,https://data.legumeinfo.org/Glycine/max/maps/mixed.map.GmUtah1996/

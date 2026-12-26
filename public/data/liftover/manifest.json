@@ -1,0 +1,231 @@
+{
+ "pairs": [
+  {
+   "from": "Wm82.a2",
+   "to": "Wm82.a4",
+   "file": "Wm82.a2__Wm82.a4.tsv"
+  },
+  {
+   "from": "Wm82.a4",
+   "to": "Wm82.a2",
+   "file": "Wm82.a4__Wm82.a2.tsv"
+  },
+  {
+   "from": "ZH13 v2",
+   "to": "Wm82.a4",
+   "file": "ZH13_v2__Wm82.a4.tsv"
+  },
+  {
+   "from": "Wm82.a4",
+   "to": "ZH13 v2",
+   "file": "Wm82.a4__ZH13_v2.tsv"
+  }
+ ],
+ "method": "minimap2 -x asm5 whole-chromosome alignment; primary, MAPQ >= 5, blocks >= 10 kb, disjoint",
+ "stats": {
+  "Wm82.a2": {
+   "Gm01": {
+    "blocks": 261,
+    "cov_src": 0.9787,
+    "cov_dst": 0.9607
+   },
+   "Gm02": {
+    "blocks": 225,
+    "cov_src": 0.9697,
+    "cov_dst": 0.9348
+   },
+   "Gm03": {
+    "blocks": 301,
+    "cov_src": 0.9394,
+    "cov_dst": 0.9219
+   },
+   "Gm04": {
+    "blocks": 236,
+    "cov_src": 0.9588,
+    "cov_dst": 0.9787
+   },
+   "Gm05": {
+    "blocks": 187,
+    "cov_src": 0.9498,
+    "cov_dst": 0.9513
+   },
+   "Gm06": {
+    "blocks": 273,
+    "cov_src": 0.9315,
+    "cov_dst": 0.9455
+   },
+   "Gm07": {
+    "blocks": 242,
+    "cov_src": 0.9691,
+    "cov_dst": 0.9618
+   },
+   "Gm08": {
+    "blocks": 242,
+    "cov_src": 0.97,
+    "cov_dst": 0.9832
+   },
+   "Gm09": {
+    "blocks": 272,
+    "cov_src": 0.9359,
+    "cov_dst": 0.9283
+   },
+   "Gm10": {
+    "blocks": 260,
+    "cov_src": 0.9615,
+    "cov_dst": 0.9618
+   },
+   "Gm11": {
+    "blocks": 171,
+    "cov_src": 0.9308,
+    "cov_dst": 0.8189
+   },
+   "Gm12": {
+    "blocks": 232,
+    "cov_src": 0.962,
+    "cov_dst": 0.9307
+   },
+   "Gm13": {
+    "blocks": 243,
+    "cov_src": 0.9547,
+    "cov_dst": 0.9665
+   },
+   "Gm14": {
+    "blocks": 249,
+    "cov_src": 0.9695,
+    "cov_dst": 0.9524
+   },
+   "Gm15": {
+    "blocks": 284,
+    "cov_src": 0.9647,
+    "cov_dst": 0.9289
+   },
+   "Gm16": {
+    "blocks": 222,
+    "cov_src": 0.9709,
+    "cov_dst": 0.9652
+   },
+   "Gm17": {
+    "blocks": 188,
+    "cov_src": 0.9713,
+    "cov_dst": 0.969
+   },
+   "Gm18": {
+    "blocks": 312,
+    "cov_src": 0.9572,
+    "cov_dst": 0.9549
+   },
+   "Gm19": {
+    "blocks": 279,
+    "cov_src": 0.9705,
+    "cov_dst": 0.9612
+   },
+   "Gm20": {
+    "blocks": 227,
+    "cov_src": 0.9628,
+    "cov_dst": 0.9632
+   }
+  },
+  "ZH13 v2": {
+   "Gm01": {
+    "blocks": 252,
+    "cov_src": 0.9458,
+    "cov_dst": 0.9606
+   },
+   "Gm02": {
+    "blocks": 204,
+    "cov_src": 0.9301,
+    "cov_dst": 0.952
+   },
+   "Gm03": {
+    "blocks": 292,
+    "cov_src": 0.8846,
+    "cov_dst": 0.8962
+   },
+   "Gm04": {
+    "blocks": 212,
+    "cov_src": 0.9263,
+    "cov_dst": 0.9637
+   },
+   "Gm05": {
+    "blocks": 181,
+    "cov_src": 0.8837,
+    "cov_dst": 0.9358
+   },
+   "Gm06": {
+    "blocks": 247,
+    "cov_src": 0.8993,
+    "cov_dst": 0.9066
+   },
+   "Gm07": {
+    "blocks": 218,
+    "cov_src": 0.9407,
+    "cov_dst": 0.9656
+   },
+   "Gm08": {
+    "blocks": 175,
+    "cov_src": 0.9378,
+    "cov_dst": 0.9817
+   },
+   "Gm09": {
+    "blocks": 222,
+    "cov_src": 0.9141,
+    "cov_dst": 0.9151
+   },
+   "Gm10": {
+    "blocks": 212,
+    "cov_src": 0.9373,
+    "cov_dst": 0.9679
+   },
+   "Gm11": {
+    "blocks": 153,
+    "cov_src": 0.9298,
+    "cov_dst": 0.9546
+   },
+   "Gm12": {
+    "blocks": 199,
+    "cov_src": 0.8865,
+    "cov_dst": 0.9382
+   },
+   "Gm13": {
+    "blocks": 235,
+    "cov_src": 0.9253,
+    "cov_dst": 0.9442
+   },
+   "Gm14": {
+    "blocks": 219,
+    "cov_src": 0.9069,
+    "cov_dst": 0.9556
+   },
+   "Gm15": {
+    "blocks": 323,
+    "cov_src": 0.8644,
+    "cov_dst": 0.8515
+   },
+   "Gm16": {
+    "blocks": 242,
+    "cov_src": 0.9301,
+    "cov_dst": 0.9205
+   },
+   "Gm17": {
+    "blocks": 166,
+    "cov_src": 0.9608,
+    "cov_dst": 0.9685
+   },
+   "Gm18": {
+    "blocks": 314,
+    "cov_src": 0.919,
+    "cov_dst": 0.9405
+   },
+   "Gm19": {
+    "blocks": 225,
+    "cov_src": 0.9029,
+    "cov_dst": 0.9165
+   },
+   "Gm20": {
+    "blocks": 207,
+    "cov_src": 0.8904,
+    "cov_dst": 0.9552
+   }
+  }
+ }
+}

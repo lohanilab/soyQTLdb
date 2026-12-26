@@ -1,0 +1,291 @@
+{
+ "S1_setup": {
+  "genes": 85993,
+  "windows": 970,
+  "median_genes_per_Mb": 55,
+  "gene_poor_windows": 486,
+  "gene_poor_fraction": 0.501
+ },
+ "S1_gene_poor_fraction": {
+  "all genes": [
+   11895,
+   85993,
+   0.138
+  ],
+  "QTL (biparental)": [
+   1695,
+   7550,
+   0.225
+  ],
+  "GWAS associations": [
+   2314,
+   8754,
+   0.264
+  ],
+  "meta-QTL (this study)": [
+   168,
+   936,
+   0.179
+  ],
+  "published meta-QTL": [
+   50,
+   427,
+   0.117
+  ],
+  "cloned genes": [
+   24,
+   262,
+   0.092
+  ]
+ },
+ "S1_qtl_interval_Mb": {
+  "gene-rich": {
+   "n": 3000,
+   "median": 0.77
+  },
+  "gene-poor": {
+   "n": 1085,
+   "median": 4.76
+  }
+ },
+ "S2_colocation": {
+  "pairs_tested": 66,
+  "co_window_kb": 500,
+  "significant_q<0.05": []
+ },
+ "S3_protein_oil": {
+  "protein_metaqtl": 95,
+  "oil_metaqtl": 102,
+  "co_located_pairs": 25,
+  "expected_random": 18.4,
+  "p_empirical": 0.0875,
+  "pairs": [
+   {
+    "protein_mqtl": "MQ0715",
+    "oil_mqtl": "MQ0607",
+    "chromosome": "Gm04",
+    "protein_peak": 47326135,
+    "oil_peak": 47335078,
+    "distance_kb": 8.9,
+    "protein_studies": "3",
+    "oil_studies": "5"
+   },
+   {
+    "protein_mqtl": "MQ0734",
+    "oil_mqtl": "MQ0630",
+    "chromosome": "Gm09",
+    "protein_peak": 1023393,
+    "oil_peak": 992969,
+    "distance_kb": 30.4,
+    "protein_studies": "6",
+    "oil_studies": "7"
+   },
+   {
+    "protein_mqtl": "MQ0720",
+    "oil_mqtl": "MQ0615",
+    "chromosome": "Gm06",
+    "protein_peak": 5765738,
+    "oil_peak": 5798052,
+    "distance_kb": 32.3,
+    "protein_studies": "10",
+    "oil_studies": "5"
+   },
+   {
+    "protein_mqtl": "MQ0698",
+    "oil_mqtl": "MQ0594",
+    "chromosome": "Gm01",
+    "protein_peak": 54206569,
+    "oil_peak": 54147413,
+    "distance_kb": 59.2,
+    "protein_studies": "4",
+    "oil_studies": "3"
+   },
+   {
+    "protein_mqtl": "MQ0723",
+    "oil_mqtl": "MQ0617",
+    "chromosome": "Gm06",
+    "protein_peak": 17466418,
+    "oil_peak": 17529800,
+    "distance_kb": 63.4,
+    "protein_studies": "6",
+    "oil_studies": "6"
+   },
+   {
+    "protein_mqtl": "MQ0757",
+    "oil_mqtl": "MQ0653",
+    "chromosome": "Gm13",
+    "protein_peak": 31935767,
+    "oil_peak": 32000266,
+    "distance_kb": 64.5,
+    "protein_studies": "4",
+    "oil_studies": "5"
+   },
+   {
+    "protein_mqtl": "MQ0790",
+    "oil_mqtl": "MQ0694",
+    "chromosome": "Gm20",
+    "protein_peak": 40635873,
+    "oil_peak": 40538333,
+    "distance_kb": 97.5,
+    "protein_studies": "6",
+    "oil_studies": "5"
+   },
+   {
+    "protein_mqtl": "MQ0737",
+    "oil_mqtl": "MQ0634",
+    "chromosome": "Gm09",
+    "protein_peak": 39742723,
+    "oil_peak": 39643490,
+    "distance_kb": 99.2,
+    "protein_studies": "5",
+    "oil_studies": "4"
+   },
+   {
+    "protein_mqtl": "MQ0717",
+    "oil_mqtl": "MQ0608",
+    "chromosome": "Gm05",
+    "protein_peak": 1301040,
+    "oil_peak": 1119663,
+    "distance_kb": 181.4,
+    "protein_studies": "4",
+    "oil_studies": "4"
+   },
+   {
+    "protein_mqtl": "MQ0736",
+    "oil_mqtl": "MQ0631",
+    "chromosome": "Gm09",
+    "protein_peak": 4800404,
+    "oil_peak": 4553138,
+    "distance_kb": 247.3,
+    "protein_studies": "3",
+    "oil_studies": "3"
+   },
+   {
+    "protein_mqtl": "MQ0745",
+    "oil_mqtl": "MQ0643",
+    "chromosome": "Gm11",
+    "protein_peak": 8093444,
+    "oil_peak": 8378676,
+    "distance_kb": 285.2,
+    "protein_studies": "3",
+    "oil_studies": "5"
+   },
+   {
+    "protein_mqtl": "MQ0768",
+    "oil_mqtl": "MQ0670",
+    "chromosome": "Gm16",
+    "protein_peak": 3801799,
+    "oil_peak": 3512799,
+    "distance_kb": 289.0,
+    "protein_studies": "4",
+    "oil_studies": "4"
+   },
+   {
+    "protein_mqtl": "MQ0748",
+    "oil_mqtl": "MQ0646",
+    "chromosome": "Gm12",
+    "protein_peak": 5095101,
+    "oil_peak": 4783772,
+    "distance_kb": 311.3,
+    "protein_studies": "5",
+    "oil_studies": "3"
+   },
+   {
+    "protein_mqtl": "MQ0771",
+    "oil_mqtl": "MQ0674",
+    "chromosome": "Gm17",
+    "protein_peak": 8946337,
+    "oil_peak": 8604989,
+    "distance_kb": 341.3,
+    "protein_studies": "3",
+    "oil_studies": "10"
+   },
+   {
+    "protein_mqtl": "MQ0760",
+    "oil_mqtl": "MQ0657",
+    "chromosome": "Gm14",
+    "protein_peak": 8252732,
+    "oil_peak": 8609754,
+    "distance_kb": 357.0,
+    "protein_studies": "3",
+    "oil_studies": "4"
+   },
+   {
+    "protein_mqtl": "MQ0709",
+    "oil_mqtl": "MQ0604",
+    "chromosome": "Gm03",
+    "protein_peak": 43962189,
+    "oil_peak": 43596764,
+    "distance_kb": 365.4,
+    "protein_studies": "4",
+    "oil_studies": "7"
+   },
+   {
+    "protein_mqtl": "MQ0724",
+    "oil_mqtl": "MQ0618",
+    "chromosome": "Gm06",
+    "protein_peak": 31019924,
+    "oil_peak": 31392348,
+    "distance_kb": 372.4,
+    "protein_studies": "3",
+    "oil_studies": "4"
+   },
+   {
+    "protein_mqtl": "MQ0759",
+    "oil_mqtl": "MQ0656",
+    "chromosome": "Gm14",
+    "protein_peak": 5405400,
+    "oil_peak": 5783535,
+    "distance_kb": 378.1,
+    "protein_studies": "3",
+    "oil_studies": "3"
+   },
+   {
+    "protein_mqtl": "MQ0784",
+    "oil_mqtl": "MQ0689",
+    "chromosome": "Gm20",
+    "protein_peak": 2083641,
+    "oil_peak": 1697300,
+    "distance_kb": 386.3,
+    "protein_studies": "8",
+    "oil_studies": "15"
+   },
+   {
+    "protein_mqtl": "MQ0711",
+    "oil_mqtl": "MQ0605",
+    "chromosome": "Gm04",
+    "protein_peak": 1133627,
+    "oil_peak": 746992,
+    "distance_kb": 386.6,
+    "protein_studies": "4",
+    "oil_studies": "7"
+   }
+  ]
+ },
+ "S4_wgd_metaqtl": {
+  "collinear_blocks": 605,
+  "metaqtl_pairs_on_paralogous_blocks": 2087,
+  "pairs_for_the_same_trait": 132,
+  "expected_random_mean": 128.3,
+  "p_empirical": 0.3881,
+  "by_event": {
+   "Glycine WGD": 43,
+   "older/unassigned": 20,
+   "legume WGD": 69
+  },
+  "by_trait": {
+   "Plant morphology": 30,
+   "Physiology": 4,
+   "Seed protein and amino acids": 17,
+   "Seed size and weight": 20,
+   "Fungal and oomycete resistance": 8,
+   "Nematode resistance": 3,
+   "Seed oil and fatty acids": 23,
+   "Seed composition (other)": 5,
+   "Abiotic stress tolerance": 4,
+   "Yield": 9,
+   "Phenology and maturity": 8,
+   "Seed appearance": 1
+  }
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "records_total": 16661,
+ "records_QTL": 7674,
+ "records_GWAS": 8987,
+ "records_placed": 16353,
+ "loci_rows_all": 17118,
+ "placed_all_incl_metaqtl": 16763,
+ "pct_placed": 97.9,
+ "studies_with_records": 568,
+ "publications_catalogue": 1888,
+ "publications_with_records": 568,
+ "year_min": 1990,
+ "year_max": 2026,
+ "published_metaqtl": 457,
+ "map_loci": 8685,
+ "maps": 26,
+ "cloned_genes": 269,
+ "cloned_genes_placed": 262,
+ "multitrait_within_study": 449,
+ "records_with_pve": 3963,
+ "records_with_lod": 4166,
+ "records_with_markers": 9417,
+ "trait_strings": 1174,
+ "records_by_source": {
+  "SoyBase": 5455,
+  "SoyOmics": 1069,
+  "Literature": 5947,
+  "Meta-QTL": 457,
+  "SSBP": 4190
+ },
+ "studies_by_source": {
+  "SoyBase": 327,
+  "SoyOmics": 23,
+  "SSBP": 1,
+  "Literature": 192,
+  "Meta-QTL": 5
+ },
+ "studies_total": 539,
+ "studies_only_in_source": {
+  "SoyBase": 319,
+  "SoyOmics": 15,
+  "SSBP": 1,
+  "Literature": 191,
+  "Meta-QTL": 4
+ },
+ "soybase_studies_also_elsewhere": 8,
+ "pct_studies_added_by_literature": 55,
+ "auto_loci": 5461,
+ "auto_papers": 181,
+ "records_by_trait_category": {
+  "Seed appearance": 511,
+  "Abiotic stress tolerance": 580,
+  "Plant morphology": 1994,
+  "Phenology and maturity": 1083,
+  "Yield": 729,
+  "Seed oil and fatty acids": 1990,
+  "Seed protein and amino acids": 1093,
+  "Fungal and oomycete resistance": 1029,
+  "Nematode resistance": 882,
+  "Seed size and weight": 1275,
+  "Seed composition (other)": 671,
+  "Physiology": 425,
+  "Root and nodulation": 259,
+  "Insect resistance": 100,
+  "Viral and bacterial resistance": 66,
+  "Other": 3974
+ },
+ "placement": {
+  "markers on a4": 3062,
+  "SoyOmics interval lifted ZH13 gnm2 -> a4": 904,
+  "cM interpolation on GmComposite2003": 225,
+  "cM interpolation on GmComposite1999": 86,
+  "marker on a4": 2426,
+  "lifted ZH13 gnm2 -> a4": 1284,
+  "lifted Wm82.a2 -> a4": 2661,
+  "not placed": 2,
+  "approximate: cM on Consensus 4.0 -> a4": 295,
+  "flanking markers on a4": 250,
+  "published on a4": 186,
+  "lifted Wm82.a1 -> a4": 1298,
+  "gene-anchor interpolation Wm82_NJAU -> a4": 4084
+ },
+ "placed_by_marker": 5738,
+ "placed_by_lift": 9327,
+ "placed_published_a4": 186,
+ "placed_by_cM": 606,
+ "flagged": 408,
+ "interval_records": 8542,
+ "interval_median_Mb": 0.21,
+ "qtl_interval_records": 4085,
+ "qtl_interval_median_Mb": 0.99,
+ "papers_scanned": 949,
+ "papers_assigned_assembly": 452,
+ "assembly_assignments": {
+  "a2": 251,
+  "zh13": 26,
+  "a1": 143,
+  "a4": 32
+ },
+ "hotspots": {
+  "n_hotspots": 49,
+  "n_sig_windows": 78,
+  "threshold_studies": 18,
+  "genome_fraction": 0.0811,
+  "fraction_records_in_hotspots": 0.264,
+  "records_placed": 14512,
+  "studies_placed": 470,
+  "null_mean": 7.573,
+  "null_p99": 14.0,
+  "n_perm": 1000,
+  "fdr": 0.01
+ },
+ "hotspot_sources": {
+  "n_hotspots": 49,
+  "threshold_studies": 18,
+  "with_records_from_>=2_sources": 49,
+  "with_>=3_sources": 49,
+  "median_fraction_records_not_SoyBase": 0.567,
+  "reach_threshold_with_SoyBase_studies_alone": 34
+ },
+ "metaqtl": {
+  "n": 936,
+  "observations": 5658,
+  "median_ci_kb": 345.2,
+  "mean_ci_kb": 526.5,
+  "min_ci_kb": 86.7,
+  "max_ci_kb": 3131.7,
+  "by_category": {
+   "Seed protein and amino acids": 95,
+   "Abiotic stress tolerance": 40,
+   "Plant morphology": 100,
+   "Nematode resistance": 39,
+   "Other": 186,
+   "Phenology and maturity": 60,
+   "Fungal and oomycete resistance": 58,
+   "Physiology": 31,
+   "Yield": 60,
+   "Seed composition (other)": 52,
+   "Root and nodulation": 7,
+   "Seed size and weight": 85,
+   "Seed oil and fatty acids": 102,
+   "Seed appearance": 14,
+   "Insect resistance": 6,
+   "Viral and bacterial resistance": 1
+  },
+  "median_genes_per_interval": 17
+ },
+ "landscape": {
+  "genes": 85993,
+  "windows": 970,
+  "median_genes_per_Mb": 55,
+  "gene_poor_windows": 486,
+  "gene_poor_fraction": 0.501,
+  "fraction_gene_poor": {
+   "all genes": [
+    11895,
+    85993,
+    0.138
+   ],
+   "QTL (biparental)": [
+    1695,
+    7550,
+    0.225
+   ],
+   "GWAS associations": [
+    2314,
+    8754,
+    0.264
+   ],
+   "meta-QTL (this study)": [
+    168,
+    936,
+    0.179
+   ],
+   "published meta-QTL": [
+    50,
+    427,
+    0.117
+   ],
+   "cloned genes": [
+    24,
+    262,
+    0.092
+   ]
+  },
+  "qtl_width": {
+   "gene-rich": {
+    "n": 3000,
+    "median": 0.77
+   },
+   "gene-poor": {
+    "n": 1085,
+    "median": 4.76
+   }
+  }
+ },
+ "tests": {
+  "cloned_in_hotspots": {
+   "cloned_genes_placed": 262,
+   "hotspots_with_cloned_gene": 28,
+   "expected_random_mean": 25.81,
+   "p_empirical": 0.3048,
+   "expected_uniform_null_mean": 12.54,
+   "p_uniform_null": 0.0005,
+   "cloned_genes_in_hotspots": 58,
+   "examples": {
+    "SHS001": [
+     "Rhg1-GmAAT",
+     "GmSNAP18",
+     "GmAS3b"
+    ],
+    "SHS002": [
+     "GmTIR1C",
+     "GmSYP24; GmLEA2-96",
+     "GmphyA3",
+     "GmDT1; GmTFL; GmTFL1b; GmTFL1.1",
+     "GmNLA1-3"
+    ],
+    "SHS004": [
+     "GmTOC1",
+     "GmTPS12a",
+     "GmBADH1",
+     "GmEDS1b",
+     "GmNF-YC4"
+    ],
+    "SHS005": [
+     "GmMaT2",
+     "GmMaT4",
+     "GmMYBA3",
+     "GmDT2",
+     "GmTCP13",
+     "GmCOL1b"
+    ],
+    "SHS006": [
+     "GmSHMT08"
+    ],
+    "SHS007": [
+     "GmSW6"
+    ],
+    "SHS009": [
+     "GmISO5; GmST05; GmMFT",
+     "GmMYB84",
+     "GmOFP8"
+    ],
+    "SHS012": [
+     "GmCHX1"
+    ],
+    "SHS013": [
+     "GmLHY1a"
+    ],
+    "SHS014": [
+     "GmTof12; GmPRR3b",
+     "GmPRR37",
+     "GmNNC1",
+     "GmPAP14"
+    ],
+    "SHS015": [
+     "GmSTOP1a",
+     "GmGI",
+     "GmSERK1"
+    ],
+    "SHS018": [
+     "GmNIC1"
+    ],
+    "SHS020": [
+     "GmGA2ox7a",
+     "GmFAD2-1B",
+     "Gm-JAG1"
+    ],
+    "SHS021": [
+     "GmSRG16"
+    ],
+    "SHS022": [
+     "GmE1",
+     "GmFATB2b"
+    ],
+    "SHS023": [
+     "GmNFR1\u03b1"
+    ],
+    "SHS025": [
+     "GmFER1"
+    ],
+    "SHS027": [
+     "GmDGAT2D"
+    ],
+    "SHS029": [
+     "GmVPS8a",
+     "GmLHY1b"
+    ],
+    "SHS030": [
+     "GmMYBA1",
+     "GmR"
+    ],
+    "SHS031": [
+     "GmFAD3-1b",
+     "GmPHT1-11",
+     "GmAS2b"
+    ],
+    "SHS033": [
+     "GmASPGB1b"
+    ],
+    "SHS034": [
+     "GmIFS2"
+    ],
+    "SHS035": [
+     "GmFT2b",
+     "GmFT2a"
+    ],
+    "SHS036": [
+     "GmIFS1"
+    ],
+    "SHS043": [
+     "GmPHT1-4"
+    ],
+    "SHS044": [
+     "GmFATB1b"
+    ],
+    "SHS045": [
+     "GmF3H2"
+    ]
+   }
+  },
+  "hotspots_duplicated": {
+   "collinear_blocks": 605,
+   "hotspots_in_a_duplicated_pair": 45,
+   "pairs": 57,
+   "expected_random_mean": 42.77,
+   "p_empirical": 0.289,
+   "expected_uniform_null_mean": 22.79,
+   "p_uniform_null": 0.0033
+  },
+  "cloned_in_metaqtl": {
+   "intervals_with_genes": 926,
+   "cloned_genes_total": 267,
+   "metaqtl_containing_a_cloned_gene": 149,
+   "random_expectation_mean": 166.5,
+   "p_empirical": 0.9602,
+   "expected_uniform_null_mean": 96.5,
+   "p_uniform_null": 0.005,
+   "cloned_gene_ranked_first": 22,
+   "cloned_gene_in_top3": 37,
+   "median_rank_of_cloned_gene": 12
+  },
+  "trait_colocation": {
+   "pairs": 66,
+   "sig_uniform": 42,
+   "sig_matched_q05": 0,
+   "min_q": 0.6157,
+   "max_ratio_uniform": 4.722222222222222,
+   "max_ratio_matched": 1.75
+  },
+  "protein_oil": {
+   "protein_metaqtl": 95,
+   "oil_metaqtl": 102,
+   "co_located_pairs": 25,
+   "expected_random": 18.4,
+   "p_empirical": 0.0875
+  },
+  "metaqtl_duplicated": {
+   "collinear_blocks": 605,
+   "metaqtl_pairs_on_paralogous_blocks": 2087,
+   "pairs_for_the_same_trait": 132,
+   "expected_random_mean": 128.3,
+   "p_empirical": 0.3881,
+   "by_event": {
+    "Glycine WGD": 43,
+    "older/unassigned": 20,
+    "legume WGD": 69
+   },
+   "by_trait": {
+    "Plant morphology": 30,
+    "Physiology": 4,
+    "Seed protein and amino acids": 17,
+    "Seed size and weight": 20,
+    "Fungal and oomycete resistance": 8,
+    "Nematode resistance": 3,
+    "Seed oil and fatty acids": 23,
+    "Seed composition (other)": 5,
+    "Abiotic stress tolerance": 4,
+    "Yield": 9,
+    "Phenology and maturity": 8,
+    "Seed appearance": 1
+   }
+  }
+ },
+ "expression": {
+  "n_samples": 199,
+  "n_genes": 46935,
+  "n_expressed": 43026,
+  "tissues": 29,
+  "groups": 6
+ },
+ "shortlist": {
+  "n": 46,
+  "by_category": {
+   "Plant morphology": 3,
+   "Fungal and oomycete resistance": 8,
+   "Abiotic stress tolerance": 6,
+   "Seed protein and amino acids": 3,
+   "Seed size and weight": 4,
+   "Seed oil and fatty acids": 3,
+   "Yield": 6,
+   "Nematode resistance": 2,
+   "Phenology and maturity": 7,
+   "Physiology": 4
+  }
+ },
+ "candidate_genes_reported": 165
+}

@@ -1,0 +1,32 @@
+source,record_type,placement,n
+Literature,GWAS association,not placed,32
+Literature,GWAS in biparental RILs,lifted Wm82.a2 -> a4,175
+Literature,GWAS in biparental RILs,not placed,2
+Literature,GWAS interval,lifted Wm82.a2 -> a4,5
+Literature,QTL,lifted Wm82.a2 -> a4,134
+Literature,QTL,not placed,27
+Literature (auto),GWAS,lifted Wm82.a2 -> a4,1094
+Literature (auto),GWAS,lifted ZH13 gnm2 -> a4,52
+Literature (auto),GWAS,marker on a4,1108
+Literature (auto),GWAS,published on a4,71
+Literature (auto),QTL,lifted Wm82.a2 -> a4,1298
+Literature (auto),QTL,marker on a4,255
+Literature (auto),QTL,published on a4,232
+Meta-QTL paper input,QTL,approximate: cM on Consensus 4.0 -> a4,57
+Meta-QTL paper input,QTL,flanking markers on a4,31
+Meta-QTL paper input,QTL,lifted Wm82.a2 -> a4,5
+Meta-QTL paper input,QTL,not placed,18
+Published meta-QTL,meta-QTL,approximate: cM on Consensus 4.0 -> a4,238
+Published meta-QTL,meta-QTL,flanking markers on a4,219
+SSBP,GWAS,gene-anchor interpolation Wm82_NJAU -> a4,4084
+SSBP,GWAS,not placed,106
+SoyBase,GWAS,marker not placed,92
+SoyBase,GWAS,marker on a4,1007
+SoyBase,QTL,SoyOmics interval lifted ZH13 gnm2 -> a4,904
+SoyBase,QTL,cM interpolation on GmComposite1999,86
+SoyBase,QTL,cM interpolation on GmComposite2003,225
+SoyBase,QTL,markers on a4,3062
+SoyBase,QTL,not placed,79
+SoyOmics,GWAS,lifted ZH13 gnm2 -> a4,411
+SoyOmics,GWAS,not placed,1
+SoyOmics,QTL,lifted ZH13 gnm2 -> a4,657

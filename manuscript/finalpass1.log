@@ -1,0 +1,167 @@
+949 papers
+assembly: [('(none)', 497), ('a2', 251), ('a1', 143), ('a4', 32), ('zh13', 26)]
+basis   : [('no assembly named', 384), ('named in the text', 375), ('assembly-1 gene identifiers (Glyma01g01234) and no other assembly named', 77), ('more than one assembly named', 60), ('no full text', 53)]
+id style: [('dotted_style', 404), ('(none)', 401), ('a1_style', 144)]
+marker index ...
+  405,039 marker names placed directly on a4, 397,136 more lifted from a2
+  20 linkage groups anchored by markers with a4 positions, 20 more through markers shared with GmComposite2003
+spreadsheet ...
+SoyBase QTL ...
+SoyBase GWAS ...
+SoyOmics ...
+  8,502 SoyOmics QTL matched a SoyBase QTL and were merged into it
+literature + meta-QTL ...
+meta-QTL papers ...
+  245 meta-QTL added
+  111 input QTL added from meta-QTL papers; skipped: {'study already has records': 111}
+  5,234 machine-extracted literature loci added
+  4,190 SSBP meta-GWAS loci added
+  1 peak-only QTL given a CI from N and R2
+16,891 records written
+       32  Literature           GWAS association not placed
+      175  Literature           GWAS in biparental RILs lifted Wm82.a2 -> a4
+        2  Literature           GWAS in biparental RILs not placed
+        5  Literature           GWAS interval lifted Wm82.a2 -> a4
+      134  Literature           QTL       lifted Wm82.a2 -> a4
+       27  Literature           QTL       not placed
+      499  Literature (auto)    GWAS      lifted Wm82.a1 -> a4
+    1,222  Literature (auto)    GWAS      lifted Wm82.a2 -> a4
+      103  Literature (auto)    GWAS      lifted ZH13 gnm2 -> a4
+    1,112  Literature (auto)    GWAS      marker on a4
+       56  Literature (auto)    GWAS      published on a4
+      707  Literature (auto)    QTL       lifted Wm82.a1 -> a4
+    1,033  Literature (auto)    QTL       lifted Wm82.a2 -> a4
+      113  Literature (auto)    QTL       lifted ZH13 gnm2 -> a4
+      259  Literature (auto)    QTL       marker on a4
+      130  Literature (auto)    QTL       published on a4
+       57  Meta-QTL paper input QTL       approximate: cM on Consensus 4.0 -> a4
+       31  Meta-QTL paper input QTL       flanking markers on a4
+        5  Meta-QTL paper input QTL       lifted Wm82.a2 -> a4
+       18  Meta-QTL paper input QTL       not placed
+      238  Published meta-QTL   meta-QTL  approximate: cM on Consensus 4.0 -> a4
+      219  Published meta-QTL   meta-QTL  flanking markers on a4
+    4,084  SSBP                 GWAS      gene-anchor interpolation Wm82_NJAU -> a4
+      106  SSBP                 GWAS      not placed
+       92  SoyBase              GWAS      marker not placed
+    1,007  SoyBase              GWAS      marker on a4
+      904  SoyBase              QTL       SoyOmics interval lifted ZH13 gnm2 -> a4
+       86  SoyBase              QTL       cM interpolation on GmComposite1999
+      225  SoyBase              QTL       cM interpolation on GmComposite2003
+    3,062  SoyBase              QTL       markers on a4
+       79  SoyBase              QTL       not placed
+      411  SoyOmics             GWAS      lifted ZH13 gnm2 -> a4
+        1  SoyOmics             GWAS      not placed
+      657  SoyOmics             QTL       lifted ZH13 gnm2 -> a4
+949 papers, 942 locus tables of 4801, 370,127 records
+[('not placed', 169925), ('marker on a4', 168723), ('lifted Wm82.a2 -> a4', 21645), ('lifted Wm82.a1 -> a4', 6496), ('lifted ZH13 gnm2 -> a4 (version assumed)', 1726), ('published on a4', 1612)]
+[('not stated', 347), ('a2', 339), ('a1', 171), ('a4', 63), ('ZH13', 29)]
+merge into database: 5,461 loci from 181 papers; for review: 35,648
+370,127 rows -> 41,109 loci from 352 papers
+  dropped 115,910: below threshold / no locus name
+  dropped 84,614: large table without statistics
+  dropped 80,592: paper already curated
+  dropped 40,681: interaction / gene-list sheet
+  dropped 7,221: clumped into a lead SNP
+[('not placed', 27327), ('lifted Wm82.a2 -> a4', 5114), ('lifted Wm82.a1 -> a4', 4321), ('marker on a4', 2815), ('published on a4', 1293), ('lifted ZH13 gnm2 -> a4', 239)]
+Gm01: 2,798 shared genes, 1,824 in collinear chain
+Gm02: 3,984 shared genes, 2,488 in collinear chain
+Gm03: 3,202 shared genes, 1,903 in collinear chain
+Gm04: 3,248 shared genes, 1,965 in collinear chain
+Gm05: 3,332 shared genes, 1,951 in collinear chain
+Gm06: 4,076 shared genes, 2,463 in collinear chain
+Gm07: 3,529 shared genes, 2,134 in collinear chain
+Gm08: 4,939 shared genes, 2,990 in collinear chain
+Gm09: 3,528 shared genes, 2,124 in collinear chain
+Gm10: 3,790 shared genes, 2,310 in collinear chain
+Gm11: 3,335 shared genes, 1,934 in collinear chain
+Gm12: 2,912 shared genes, 1,822 in collinear chain
+Gm13: 4,965 shared genes, 2,928 in collinear chain
+Gm14: 2,552 shared genes, 1,611 in collinear chain
+Gm15: 3,467 shared genes, 2,049 in collinear chain
+Gm16: 2,844 shared genes, 1,684 in collinear chain
+Gm17: 3,372 shared genes, 2,103 in collinear chain
+Gm18: 3,196 shared genes, 2,084 in collinear chain
+Gm19: 3,102 shared genes, 2,031 in collinear chain
+Gm20: 3,097 shared genes, 1,856 in collinear chain
+4,190 SSBP loci, 4,084 placed on Wm82.a4
+check 4885454 expected ~ 4885454
+marker index ...
+  405,039 marker names placed directly on a4, 397,136 more lifted from a2
+  20 linkage groups anchored by markers with a4 positions, 20 more through markers shared with GmComposite2003
+spreadsheet ...
+SoyBase QTL ...
+SoyBase GWAS ...
+SoyOmics ...
+  8,502 SoyOmics QTL matched a SoyBase QTL and were merged into it
+literature + meta-QTL ...
+meta-QTL papers ...
+  245 meta-QTL added
+  111 input QTL added from meta-QTL papers; skipped: {'study already has records': 111}
+  5,461 machine-extracted literature loci added
+  4,190 SSBP meta-GWAS loci added
+  1 peak-only QTL given a CI from N and R2
+17,118 records written
+       32  Literature           GWAS association not placed
+      175  Literature           GWAS in biparental RILs lifted Wm82.a2 -> a4
+        2  Literature           GWAS in biparental RILs not placed
+        5  Literature           GWAS interval lifted Wm82.a2 -> a4
+      134  Literature           QTL       lifted Wm82.a2 -> a4
+       27  Literature           QTL       not placed
+      500  Literature (auto)    GWAS      lifted Wm82.a1 -> a4
+    1,273  Literature (auto)    GWAS      lifted Wm82.a2 -> a4
+      103  Literature (auto)    GWAS      lifted ZH13 gnm2 -> a4
+    1,140  Literature (auto)    GWAS      marker on a4
+       56  Literature (auto)    GWAS      published on a4
+      798  Literature (auto)    QTL       lifted Wm82.a1 -> a4
+    1,069  Literature (auto)    QTL       lifted Wm82.a2 -> a4
+      113  Literature (auto)    QTL       lifted ZH13 gnm2 -> a4
+      279  Literature (auto)    QTL       marker on a4
+      130  Literature (auto)    QTL       published on a4
+       57  Meta-QTL paper input QTL       approximate: cM on Consensus 4.0 -> a4
+       31  Meta-QTL paper input QTL       flanking markers on a4
+        5  Meta-QTL paper input QTL       lifted Wm82.a2 -> a4
+       18  Meta-QTL paper input QTL       not placed
+      238  Published meta-QTL   meta-QTL  approximate: cM on Consensus 4.0 -> a4
+      219  Published meta-QTL   meta-QTL  flanking markers on a4
+    4,084  SSBP                 GWAS      gene-anchor interpolation Wm82_NJAU -> a4
+      106  SSBP                 GWAS      not placed
+       92  SoyBase              GWAS      marker not placed
+    1,007  SoyBase              GWAS      marker on a4
+      904  SoyBase              QTL       SoyOmics interval lifted ZH13 gnm2 -> a4
+       86  SoyBase              QTL       cM interpolation on GmComposite1999
+      225  SoyBase              QTL       cM interpolation on GmComposite2003
+    3,062  SoyBase              QTL       markers on a4
+       79  SoyBase              QTL       not placed
+      411  SoyOmics             GWAS      lifted ZH13 gnm2 -> a4
+        1  SoyOmics             GWAS      not placed
+      657  SoyOmics             QTL       lifted ZH13 gnm2 -> a4
+qtl.csv 16,661 (16,304 placed on Wm82.a4; 8,987 GWAS), metaqtl 457, publications 1,888 (568 with records), multi-trait loci 449, candidate genes 165, maps 26, PGDD gene-record links 509,665
+[('Other', 3974), ('Seed oil and fatty acids', 2186), ('Plant morphology', 2002), ('Seed size and weight', 1275), ('Seed protein and amino acids', 1253), ('Phenology and maturity', 1083), ('Fungal and oomycete resistance', 1052), ('Nematode resistance', 882), ('Seed composition (other)', 741), ('Yield', 729), ('Abiotic stress tolerance', 580), ('Seed appearance', 511), ('Physiology', 425), ('Root and nodulation', 259), ('Insect resistance', 100), ('Viral and bacterial resistance', 66)]
+46935 genes
+605 blocks; Counter({2: 328, 1: 164, 0: 113}) anchors per event {0: 1500, 1: 16803, 2: 12732}
+8685 map loci
+Wm82.a2 -> Wm82.a4: 4,906 blocks; lowest chromosome coverage 81.9%
+ZH13 v2 -> Wm82.a4: 4,498 blocks; lowest chromosome coverage 85.2%
+{'ids': 165, 'absent_from_atlas': 6, 'genes': 156}
+15,493 intervals; median 61 genes; 1,998 with none
+15,493 intervals; 11,754 with >=1 gene of score >= 2; 7,627 distinct genes; json 1100 kB
+14,512 records placed from 470 studies
+{"window_mb": 1.0, "n_windows": 970, "n_perm": 1000, "fdr": 0.01, "threshold_studies": 18, "records_placed": 14512, "studies_placed": 470, "n_sig_windows": 78, "n_hotspots": 49, "genome_fraction": 0.0811, "fraction_records_in_hotspots": 0.264, "null_mean": 7.573, "null_p99": 14.0, "by_chromosome": {"Gm18": 5, "Gm19": 3, "Gm06": 4, "Gm08": 2, "Gm03": 2, "Gm05": 2, "Gm13": 4, "Gm15": 1, "Gm16": 4, "Gm12": 2, "Gm10": 2, "Gm11": 3, "Gm20": 1, "Gm02": 2, "Gm01": 1, "Gm04": 2, "Gm07": 3, "Gm09": 2, "Gm14": 2, "Gm17": 2}}
+SHS001 Gm18 1 2 48 48 Nematode resistance | Soybean cyst nematode resistance (13); Sudden death syndrome resistance (4); See | 
+SHS002 Gm19 45 50 95 39 Plant morphology | plant height (12); lodging (8); Seed weight (6); First flower (6); Seed oil (5); | 
+SHS003 Gm19 43 44 35 35 Phenology and maturity | First flower (5); Seed weight (4); Seed phytate (3); Seed oil (2); Seed length ( | 
+SHS004 Gm06 14 18 82 34 Plant morphology | Seed weight (10); Seed yield (9); First flower (7); plant height (7); Pod maturi | 
+SHS005 Gm18 54 57 57 29 Plant morphology | Seed oil (5); plant height (5); Seed weight (4); Pod maturity (3); Seed yield (2 | 
+SHS006 Gm08 8 10 53 29 Nematode resistance | Soybean cyst nematode resistance (8); Seed weight (5); seed coat color (4); Seed | 
+SHS007 Gm06 5 7 47 29 Seed protein and amino acids | Seed protein (5); Sudden death syndrome resistance (2); Seed stearic (2); Protei | 
+SHS008 Gm03 3 4 29 29 Plant morphology | Root length, primary (2); Seed oil (2); Iron efficiency (2); Japanese beetle res | 
+SHS009 Gm05 39 42 60 28 Seed oil and fatty acids | Seed oil (12); Seed isoflavone (4); Seed protein (4); Seed daidzein (3); Seed ge | 
+SHS010 Gm13 15 16 28 28 Seed protein and amino acids | Seed Cys (2); Seed Met (2); Phytophthora root and stem rot resistance (2); Seed  | 
+landscape.json 89 kB
+12 files -> public/data/downloads.json
+REBUILD DONE
+glyma 269 genes; 262 placed on the target annotation
+269 cloned genes; 257 inside at least one mapped interval of <= 10 Mb
+936 meta-QTL from 5,658 observations
+CI kb: median 345.2 mean 526.5 min 86.7 max 3131.7
+[('Other', 186), ('Seed oil and fatty acids', 102), ('Plant morphology', 100), ('Seed protein and amino acids', 95), ('Seed size and weight', 85), ('Phenology and maturity', 60), ('Yield', 60), ('Fungal and oomycete resistance', 58), ('Seed composition (other)', 52), ('Abiotic stress tolerance', 40), ('Nematode resistance', 39), ('Physiology', 31), ('Seed appearance', 14), ('Root and nodulation', 7), ('Insect resistance', 6), ('Viral and bacterial resistance', 1)]
