@@ -1,9 +1,9 @@
 {
-  "name": "wheat-qtl-db-v3",
+  "name": "soybeanqtldb",
   "private": true,
-  "version": "3.0.0",
+  "version": "1.0.0",
   "type": "module",
-  "description": "WheatQTLdb V3.0 — modern, static, open-source rebuild of wheatqtldb.net",
+  "description": "SoybeanQTLdb v1.0 — soybean QTL, GWAS associations and meta-QTL on Wm82.a4",
   "author": "Ankush Sharma <mr.ank2999@gmail.com>",
   "scripts": {
     "dev": "vite",
