@@ -1,5 +1,7 @@
 # SoybeanQTLdb
 
+[Open the database](https://lohanilab.github.io/soyQTLdb/) · [User guide](public/SoybeanQTLdb_User_Guide.docx) · [Report a correction](https://github.com/lohanilab/soyQTLdb/issues/new)
+
 A curated, open reference of the mapped loci of soybean (*Glycine max*): QTL,
 GWAS associations, meta-QTL and cloned genes, all placed on one genome —
 Williams 82 (Wm82.a4) — with the assembly and coordinates each was published
@@ -15,14 +17,14 @@ locus in other legumes.
 
 ## What is in it
 
-| | |
+| Resource | Coverage |
 | --- | --- |
-| QTL and GWAS records | 16,661 |
-| Publications | 1,888 |
+| QTL and GWAS records | 16,661 (7,674 QTL and 8,987 GWAS associations) |
+| Publications screened or linked to records | 1,888 |
 | Meta-QTL | 457 |
 | QTL hotspots | 49 |
 | Cloned genes | 269 |
-| Genetic maps | 26, carrying 8,685 mapped loci |
+| Genetic maps | 26, with 8,685 marker positions |
 | Trait categories | 16, from yield and seed composition to nematode resistance |
 | Years covered | 1990–2026 |
 | Reference assembly | Williams 82 Wm82.a4 |
@@ -60,12 +62,12 @@ JSON:
 | File | What it holds |
 | --- | --- |
 | `qtl.csv` | every QTL and GWAS record, all columns |
-| `metaqtl.csv` | meta-QTL with their intervals and member studies |
+| `metaqtl.csv` | published meta-QTL, intervals and source references |
 | `hotspots.csv`, `hotspot_windows.csv` | hotspots and the windows tested |
 | `cloned_genes.csv` | soybean genes whose function is established |
-| `candidate_genes.csv`, `putative_candidates.*` | genes ranked inside intervals |
+| `candidate_genes.csv`, `putative_candidates.*` | reported candidates and computationally ranked genes, respectively |
 | `maps.csv`, `map_loci.csv` | genetic maps and their markers |
-| `publications.csv` | the papers behind the records |
+| `publications.csv` | papers linked to records and the screened literature catalogue |
 | `gene_expression_atlas.csv.gz`, `expression/` | expression by tissue |
 
 The Downloads page offers the same files, and any search exports exactly the
@@ -74,7 +76,7 @@ rows it matched.
 ## Running it locally
 
 ```sh
-npm install
+npm ci
 npm run dev        # http://localhost:5173
 npm run build      # static site in dist/
 ```
@@ -82,22 +84,20 @@ npm run build      # static site in dist/
 The build also runs `scripts/plot_statistics.R` to produce the companion
 statistics report; install the R packages `plotly` and `htmltools` for a
 production build, or skip it for development. GitHub Actions installs them and
-regenerates the report on each deployment. The companion report shows the
-source trait labels; the dashboard groups traits into curated categories.
+regenerates the report on each deployment. Both views use the map parser to classify positions.
 
 ## Rebuilding the data
 
-The pipeline is in [`scripts/soy/`](scripts/soy) and runs top to bottom:
+The [soybean rebuild script](scripts/soy/rebuild_all.sh) lists the steps in dependency order. It requires raw source files, alignment files, a Python environment and external cloned-gene curation scripts. These are separate from the website build. Use the bundled tables to run the site locally.
+
+For a prepared curation environment, run the following from the repository root.
 
 ```sh
-python3 scripts/soy/build_records.py     # sources -> data/curated/loci.csv
-python3 scripts/soy/lift.py              # Wm82.a1 / a2 / ZH13 -> Wm82.a4
-python3 scripts/soy/analyses.py          # hotspots, meta-QTL, multi-trait loci
-python3 scripts/soy/export_site.py       # -> public/data/
+bash scripts/soy/rebuild_all.sh
 ```
 
 Literature mining (Europe PMC search, full-text fetch, table extraction) is in
-the same folder. The papers and journal supplements it downloads are **not**
+[scripts/soy](scripts/soy). The papers and journal supplements it downloads are **not**
 kept in this repository: they are re-fetchable with the scripts, and are not
 ours to redistribute.
 
