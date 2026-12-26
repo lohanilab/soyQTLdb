@@ -182,8 +182,8 @@ function NetworkView({ ped, centre, up, down, path, onPick }: {
 }
 
 /* ------------------------------------------------------------------ the rings */
-function Sunburst({ ped, centre, gens, onPick }: {
-  ped: Ped; centre: number; gens: number; onPick: (n: string) => void
+function Sunburst({ ped, centre, gens, onPick, onNetwork }: {
+  ped: Ped; centre: number; gens: number; onPick: (n: string) => void; onNetwork: () => void
 }) {
   const [hover, setHover] = useState<AncNode | null>(null)
   const svgRef = useRef<SVGSVGElement | null>(null)
@@ -236,6 +236,27 @@ function Sunburst({ ped, centre, gens, onPick }: {
   }
 
   const f = facts(ped, centre)
+  if (!arcs.length) {
+    const kids = childrenOf(ped, centre).length
+    return (
+      <div className="rounded-lg border border-dashed border-wheat-300 bg-wheat-50 p-6 text-center">
+        <p className="text-sm text-wheat-800">
+          No ancestry is recorded for <strong>{f?.name}</strong>: it is one of the lines the pedigree starts
+          from, so the rings, which only show ancestors, have nothing to draw.
+        </p>
+        <p className="mt-1 text-sm text-wheat-600">
+          {kids > 0
+            ? `What it does have is descendants — ${fmt(ped.g.desc[centre])} of them, ${kids} in the first generation.`
+            : 'It has no recorded descendants in this pedigree either.'}
+        </p>
+        {kids > 0 && (
+          <button className="btn mt-3 text-sm" onClick={onNetwork}>
+            <Share2 className="mr-1 inline h-3.5 w-3.5" />Show them on the network
+          </button>
+        )}
+      </div>
+    )
+  }
   return (
     <div>
       <svg ref={svgRef} viewBox={`0 0 ${size} ${size}`} className="mx-auto w-full max-w-xl" role="img"
@@ -835,7 +856,9 @@ export default function PedigreePage() {
     setParams(p, { replace: true })
   }
   const pick = (name: string) => {
-    set({ line: name, scale: 'line' })
+    const i = ped ? indexOf(ped, name) : -1
+    const hasAncestry = i >= 0 && (ped!.g.p1[i] >= 0 || ped!.g.p2[i] >= 0)
+    set({ line: name, scale: 'line', view: hasAncestry ? view : 'network' })
     topRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
@@ -911,7 +934,8 @@ export default function PedigreePage() {
                       </h3>
                       {view === 'network'
                         ? <NetworkView ped={ped} centre={a} up={up} down={down} path={path} onPick={(n) => set({ line: n })} />
-                        : <Sunburst ped={ped} centre={a} gens={gens} onPick={(n) => set({ line: n })} />}
+                        : <Sunburst ped={ped} centre={a} gens={gens} onPick={(n) => set({ line: n })}
+                                    onNetwork={() => set({ view: 'network', down: String(Math.max(1, down)) })} />}
                     </div>
                     <Facts ped={ped} i={a} onPick={(n) => set({ line: n })} />
                   </div>
