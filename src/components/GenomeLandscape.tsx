@@ -18,7 +18,7 @@ const ramp = (t: number, hue: 'qtl' | 'gene') => {
  * Genome landscape: the 20 chromosomes in 1-Mb bins. Upper strip of each chromosome = independent studies
  * with a QTL in the bin (all traits or one category); lower strip = gene density, or seed-preferential genes.
  * Hotspots are marked above. Click a bin to search that region. Data: public/data/landscape.json
- * (scripts/build_hotspots.py), same placement rules as the hotspot analysis.
+ * (scripts/soy/build_hotspots.py), same placement rules as the hotspot analysis.
  */
 export default function GenomeLandscape({ svgRef, genomeFilter = 'all', dark = false }: {
   svgRef?: RefObject<SVGSVGElement>; genomeFilter?: 'all' | 'A' | 'B' | 'D'; dark?: boolean
@@ -78,7 +78,7 @@ export default function GenomeLandscape({ svgRef, genomeFilter = 'all', dark = f
       <div className="relative overflow-x-auto">
         <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[900px]" role="img"
           aria-label={`QTL ${metric} per ${land.bin_mb}-Mb bin for ${catLabel}, with gene density`} style={{ background: dark ? '#1c1a17' : 'white' }}>
-          <text x={L} y={14} fontSize="11" fill={ink} fontWeight={600}>{metric === 'studies' ? 'Independent studies' : 'Records'} with a QTL ({catLabel}) per {land.bin_mb} Mb · lower strip: {geneTrack === 'genes' ? 'genes' : 'grain-preferential genes'} · ▼ hotspot</text>
+          <text x={L} y={14} fontSize="11" fill={ink} fontWeight={600}>{metric === 'studies' ? 'Independent studies' : 'Records'} with a QTL ({catLabel}) per {land.bin_mb} Mb · lower strip: {geneTrack === 'genes' ? 'genes' : 'seed-preferential genes'} · ▼ hotspot</text>
           {chrs.map((c, i) => {
             const d = land.chromosomes[c], y = T + i * rowH
             const q = d[metric][cat] ?? []
@@ -88,7 +88,7 @@ export default function GenomeLandscape({ svgRef, genomeFilter = 'all', dark = f
                 {d.genes.map((_, b) => {
                   const lo = b * bin, hi = Math.min(d.length, (b + 1) * bin)
                   const go = () => navigate(`/search?q=${encodeURIComponent(`${c}:${lo / 1e6}-${hi / 1e6} Mb`)}`)
-                  const tip = (e: React.MouseEvent) => setHover({ x: e.clientX, y: e.clientY, html: `${c}:${lo / 1e6}–${(hi / 1e6).toFixed(0)} Mb · ${q[b] ?? 0} ${metric} (${catLabel}) · ${d.genes[b]} genes, ${d.grain_pref[b]} grain-preferential · click to search` })
+                  const tip = (e: React.MouseEvent) => setHover({ x: e.clientX, y: e.clientY, html: `${c}:${lo / 1e6}–${(hi / 1e6).toFixed(0)} Mb · ${q[b] ?? 0} ${metric} (${catLabel}) · ${d.genes[b]} genes, ${d.grain_pref[b]} seed-preferential · click to search` })
                   return (
                     <g key={b} className="cursor-pointer" onClick={go} onMouseMove={tip} onMouseLeave={() => setHover(null)}>
                       <rect x={L + b * cw} y={y + 2} width={Math.max(1, cw * ((hi - lo) / bin) - 0.6)} height={13} fill={ramp(tq(q[b] ?? 0), 'qtl')} />
