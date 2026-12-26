@@ -4,14 +4,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 (public/data/expression/candidates.json). Run after build_expression.py and whenever
 candidate_genes.csv changes.
 
-Only IWGSC gene models are used: a gene symbol or a functional description cannot be
-placed on a gene model without guessing. RefSeq v1.1 ids (02G) are matched exactly;
-v1.0 ids (01G) are matched to the v1.1 id with the same number when that id exists in
-the expression data (IWGSC kept the number of every unchanged gene model) and are
-flagged. RefSeq v2.1 ids (03G) are numbered differently and are counted but not mapped. Low-confidence (LC) models and ids that are not in the data are counted and left out.
-
-Output: {"genes": {v11_id: [[trait, qtl_name, reference, doi, candidate_gene_id, matched_from_v10 0/1], ...]},
-         "summary": {...}}
+Only exact Glyma identifiers present in the Wm82.a4 expression atlas are indexed.
+The final entry field is reserved for compatibility and stays zero.
 """
 import csv, json, re, pathlib, collections
 
