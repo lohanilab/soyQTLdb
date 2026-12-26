@@ -1,17 +1,17 @@
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-"""Genomic hotspots of wheat QTL: 2-Mb windows on IWGSC RefSeq v1.0 where more independent studies map QTL
+"""Genomic hotspots of soybean QTL and GWAS: 1-Mb windows on Wm82.a4 where more independent studies map QTL
 than chance would give. Same method as CottonQTLome (analysis/hotspot_analysis.py there).
 
 - Placement: every QTL/MTA record with a physical interval (rules of src/lib/expression.ts recordRegion,
-  shared through wheat_regions.py) and at most 20 Mb wide is placed at the interval midpoint.
+  shared through regions.py) and at most 5 Mb wide is placed at the interval midpoint.
 - Study = the paper (DOI, else reference text). A study counts once per window, however many records it has.
 - Null: each study keeps its number of occupied windows, placed uniformly at random over the genome
   (N_PERM permutations, fixed seed); the empirical p of a window is its observed study count against the
   pooled null distribution, Benjamini-Hochberg q over all windows; significant = q < FDR.
 - Adjacent significant windows on a chromosome merge into one hotspot.
 Outputs: public/data/hotspots.csv, public/data/hotspot_windows.csv, public/data/hotspots_summary.json
-Needs scripts/.cache/trait_category.json (scripts/export_trait_categories.mts; run automatically)."""
+Trait categories are read from the exported soybean tables."""
 import csv, json, re, subprocess, sys, pathlib, collections
 import numpy as np
 from regions import LEN, record_region, ROOT
