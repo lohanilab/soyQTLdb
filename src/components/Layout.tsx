@@ -5,6 +5,7 @@ import {
   Map as MapIcon, Menu, Newspaper, Repeat, Search, Sprout, Table2, Users, X, Mail, Link2, Quote, Network, Shuffle, Activity,
 } from 'lucide-react'
 import { ExprDialogHost } from './ExprProfile'
+import { AssemblySelect } from '../lib/assemblyView'
 
 const BASE = import.meta.env.BASE_URL
 
@@ -108,6 +109,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           <img src={`${BASE}images/logos/soybeanqtldb-mark.svg`} alt="" className="h-10 w-10 rounded-lg" />
           <span className="text-xl font-extrabold sm:text-2xl tracking-tight text-wheat-900">Soybean<span className="text-green-600">QTL</span>db</span>
         </Link>
+        <AssemblySelect className="ml-auto" />
       </header>
 
       <div className="flex">
@@ -124,7 +126,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <div className="flex min-w-0 flex-1 flex-col">
           <main className="w-full flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-8 2xl:px-14">{children}</main>
           <footer className="border-t border-wheat-200 px-4 py-5 text-center text-xs text-wheat-500 sm:px-8">
-            SoybeanQTLdb · data from SoyBase (USDA-ARS) via the LegumeInfo datastore, SoyOmics, the SSBP meta-GWAS atlas (NJAU) and the publications listed ·{' '}
+            SoybeanQTLdb ·{' '}
             <Link to="/credits" className="underline hover:text-green-700">How to cite</Link> · © {new Date().getFullYear()} Ankush Sharma
           </footer>
         </div>

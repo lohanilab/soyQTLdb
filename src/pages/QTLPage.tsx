@@ -11,6 +11,7 @@ import CandidateGeneCell from '../components/CandidateGeneCell'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord } from '../lib/types'
 import { referenceUrl } from '../lib/externalLinks'
+import { Position } from '../lib/assemblyView'
 
 const columns: ColumnDef<QTLRecord, any>[] = [
   { accessorKey: 'id', header: 'ID' },
@@ -19,7 +20,11 @@ const columns: ColumnDef<QTLRecord, any>[] = [
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Parameter" term="parameter" /> },
   { accessorKey: 'qtl_name', header: () => <GlossaryHeader label="QTL / marker" term="mta" /> },
   { accessorKey: 'chromosome', header: () => <GlossaryHeader label="Chr" term="chromosome" /> },
-  { accessorKey: 'position_interval', header: () => <GlossaryHeader label="Position / Interval" term="position_interval" /> },
+  {
+    accessorKey: 'position_interval',
+    header: () => <GlossaryHeader label="Position / Interval" term="position_interval" />,
+    cell: ({ row }) => <Position chromosome={row.original.chromosome} interval={row.original.position_interval} />,
+  },
   {
     accessorKey: 'associated_markers',
     header: () => <GlossaryHeader label="Markers" term="associated_markers" />,

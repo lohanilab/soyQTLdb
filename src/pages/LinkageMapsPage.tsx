@@ -87,7 +87,7 @@ export default function LinkageMapsPage() {
       <PageHero
         eyebrow="Data"
         title="Genetic & linkage maps"
-        subtitle="The SoyBase genetic maps behind the mapped QTL, with every marker position: the consensus maps (GmComposite1999, GmComposite2003) and the population maps of individual studies. QTL given only in cM were placed on Wm82.a4 through these maps."
+        subtitle="The genetic maps behind the mapped QTL, with every marker position: the consensus maps (GmComposite1999, GmComposite2003) and the population maps of individual studies. QTL given only in cM were placed on Wm82.a4 through these maps."
         variant="side"
       />
 
@@ -98,9 +98,7 @@ export default function LinkageMapsPage() {
             <div className="text-sm text-wheat-700">
               <p className="font-semibold text-wheat-900">No maps to show.</p>
               <p className="mt-1">
-                The map table could not be loaded. The SoyBase maps are available directly from the{' '}
-                <a className="underline" href="https://data.legumeinfo.org/Glycine/max/maps/"
-                   target="_blank" rel="noreferrer">LIS datastore</a>.
+                The map table could not be loaded. Try again, or take the maps from the Downloads page.
               </p>
             </div>
           </div>

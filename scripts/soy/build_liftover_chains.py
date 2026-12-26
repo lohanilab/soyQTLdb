@@ -13,7 +13,7 @@ L = ROOT / 'data/liftover'
 OUT = ROOT / 'public/data/liftover'
 OUT.mkdir(parents=True, exist_ok=True)
 CHRS = [f'Gm{i:02d}' for i in range(1, 21)]
-PAIRS = {'Wm82a2_to_a4': 'Wm82.a2', 'ZH13v2_to_a4': 'ZH13 v2'}
+PAIRS = {'Wm82a1_to_a4': 'Wm82.a1', 'Wm82a2_to_a4': 'Wm82.a2', 'ZH13v2_to_a4': 'ZH13 v2'}
 TARGET = 'Wm82.a4'
 gm = lambda s: 'Gm%02d' % int(re.search(r'(\d+)$', s).group(1))
 

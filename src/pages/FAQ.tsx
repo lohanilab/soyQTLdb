@@ -26,11 +26,11 @@ const faqs = [
   },
   {
     q: 'Where do the records come from?',
-    a: 'From SoyBase QTL and GWAS collections (via the open LegumeInfo / SoyBase datastore), SoyOmics QTL and GWAS records, SSBP meta-GWAS loci (Liu et al. 2026, Mol Plant; converted from Wm82_NJAU to a4 by gene-anchor interpolation), loci curated from published papers, and published meta-QTL. A SoyOmics record that is the same QTL as a SoyBase record (same name and trait) is merged into it rather than counted twice; the record notes that it is also in SoyOmics.',
+    a: 'From public soybean genetics resources, from loci curated out of published papers, and from published meta-QTL analyses. Every record carries its own source, and the resources are listed in full on the Credits page. Where the same QTL reaches us twice (same name and trait), it is merged rather than counted twice, and the record says so.',
   },
   {
     q: 'Which genome are the positions on, and how were they converted?',
-    a: 'All positions are on Williams 82 assembly 4 (Wm82.a4), the soybean genome in PGDD 2.0. SoyBase QTL are placed from the a4 positions of their markers; when a QTL\'s markers have no physical position, its cM interval is interpolated on the genetic map, which is anchored to a4 through markers shared with the composite maps. Zhonghuang 13 v2 and Wm82.a2 positions are converted by whole-genome alignment (minimap2), checked on SNP50K markers, of which more than 99.9% land within 100 bp of their known a4 position. The Placement column says which method placed each record, and the published position is kept in its own column.',
+    a: 'All positions are on Williams 82 assembly 4 (Wm82.a4), the soybean genome in PGDD 2.0. QTL are placed from the a4 positions of their markers; when a QTL\'s markers have no physical position, its cM interval is interpolated on the genetic map, which is anchored to a4 through markers shared with the composite maps. Zhonghuang 13 v2 and Wm82.a2 positions are converted by whole-genome alignment (minimap2), checked on SNP50K markers, of which more than 99.9% land within 100 bp of their known a4 position. The Placement column says which method placed each record, and the published position is kept in its own column.',
   },
   {
     q: 'Why do some records have no position?',

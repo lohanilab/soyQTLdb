@@ -20,8 +20,9 @@ export default function About() {
             <p className="mt-2 text-sm leading-relaxed">
               SoybeanQTLdb holds QTL from linkage mapping in biparental populations, marker–trait associations from
               genome-wide association studies (GWAS), and published meta-QTL of <em>Glycine max</em>. Records come
-              from the SoyBase QTL and GWAS collections (distributed through the LIS datastore), from SoyOmics, from the SSBP meta-GWAS atlas of the USDA soybean collection (Liu et al. 2026, Molecular Plant; positions converted from the Wm82_NJAU assembly), and
-              from a curated literature catalogue; where a QTL appears in more than one of these, it is kept once.
+              from public soybean genetics resources and from a curated literature catalogue; a record's own source
+              is given on the record, and the full list is on the Credits page. Where the same QTL appears in more
+              than one source, it is kept once.
               Candidate genes are included where the original study named one.
             </p>
           </section>

@@ -41,9 +41,9 @@ export default function Team() {
       <div className="card">
         <h3 className="font-semibold text-wheat-900">The data behind it</h3>
         <p className="mt-2 text-sm leading-relaxed text-wheat-700">
-          Most records come from SoyBase, the USDA-ARS soybean genetics database, whose curators have catalogued
-          soybean QTL and GWAS studies for over two decades, and from SoyOmics. SoybeanQTLdb would not exist without
-          their work or the authors of the studies themselves; each record links to its source.
+          SoybeanQTLdb rests on the work of the curators who catalogued soybean QTL and GWAS studies over the past
+          two decades, and on the authors of the studies themselves. Each record links to its source, and the
+          resources behind them are listed on the Credits page.
         </p>
       </div>
     </div>

@@ -10,6 +10,7 @@ import { useCSV } from '../lib/useCSV'
 import { QTLRecord } from '../lib/types'
 import { isMultiTraitQTL, multiTraitList } from '../lib/map'
 import { referenceUrl } from '../lib/externalLinks'
+import { Position } from '../lib/assemblyView'
 
 // "Grain yield_M_17", "Grain yield_S_18" ... are one trait in several
 // environments; show and count the trait once.
@@ -57,7 +58,11 @@ const withinColumns: ColumnDef<WithinStudyRecord, any>[] = [
   { accessorKey: 'categories', header: () => <GlossaryHeader label="Trait category" term="trait" /> },
   { id: 'n_records', header: 'Records', accessorFn: (r) => Number(r.n_records) },
   { accessorKey: 'qtl_names', header: () => <GlossaryHeader label="QTL / marker" term="mta" /> },
-  { accessorKey: 'position_interval', header: () => <GlossaryHeader label="Position / Interval" term="position_interval" /> },
+  {
+    accessorKey: 'position_interval',
+    header: () => <GlossaryHeader label="Position / Interval" term="position_interval" />,
+    cell: ({ row }) => <Position chromosome={row.original.chromosome} interval={row.original.position_interval} />,
+  },
   { accessorKey: 'method', header: () => <GlossaryHeader label="Method" term="method" /> },
   { accessorKey: 'year', header: 'Year' },
   { accessorKey: 'reference', header: 'Reference', cell: ({ row }) => refCell(row.original) },
@@ -80,7 +85,11 @@ const columns: ColumnDef<MTRow, any>[] = [
   },
   { accessorKey: 'qtl_name', header: () => <GlossaryHeader label="QTL / marker" term="mta" /> },
   { accessorKey: 'chromosome', header: () => <GlossaryHeader label="Chr" term="chromosome" /> },
-  { accessorKey: 'position_interval', header: () => <GlossaryHeader label="Position / Interval" term="position_interval" /> },
+  {
+    accessorKey: 'position_interval',
+    header: () => <GlossaryHeader label="Position / Interval" term="position_interval" />,
+    cell: ({ row }) => <Position chromosome={row.original.chromosome} interval={row.original.position_interval} />,
+  },
   {
     accessorKey: 'associated_markers',
     header: () => <GlossaryHeader label="Markers" term="associated_markers" />,

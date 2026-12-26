@@ -235,15 +235,16 @@ function bareGene(id: string): string | null {
   const g = id.trim().replace(/^Glyma_/, '').replace(/\.Wm82\.a4\.v1$/i, '').replace(/\.\d+(\.p)?$/, '')
   return /^Glyma\.\d{2}G\d{6}$/.test(g) ? g : null
 }
-/** PGDD locus page of a Wm82.a4 gene. */
+/** PGDD locus page of a Wm82.a4 gene. PGDD 2.0 keys loci by the bare gene id
+ *  (Glyma.18G022500); the transcript form Glyma_<gene>.1 redirects to /results
+ *  and the locus API answers 404 for it. */
 export function pgddGeneUrl(id: string): string | null {
   const g = bareGene(id)
-  return g ? `${PGDD}/locus/gene/Glyma_${g}.1` : null
+  return g ? `${PGDD}/locus/gene/${g}` : null
 }
-/** PGDD id (Glyma_<gene>.1) of a Wm82.a4 gene id. */
+/** PGDD id of a Wm82.a4 gene id: the gene id itself. */
 export function pgddGeneId(id: string): string | null {
-  const g = bareGene(id)
-  return g ? `Glyma_${g}.1` : null
+  return bareGene(id)
 }
 export const pgddLocusUrl = (pgddId: string) => `${PGDD}/locus/gene/${encodeURIComponent(pgddId)}`
 

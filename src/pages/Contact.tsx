@@ -23,10 +23,10 @@ export default function Contact() {
           </p>
         </div>
         <div className="card space-y-2">
-          <h3 className="font-semibold text-wheat-900">Errors in SoyBase records</h3>
+          <h3 className="font-semibold text-wheat-900">Errors that come from a source database</h3>
           <p className="text-sm text-wheat-700">
-            Most QTL here come from SoyBase. If the error is in the original SoyBase entry, please also tell the SoyBase
-            curators (<a className="underline" href="https://www.soybase.org/" target="_blank" rel="noreferrer">soybase.org</a>), so it is fixed at the source.
+            Every record names the resource it came from. If the error is in that resource's own entry rather than in
+            our handling of it, tell us and we will pass it on, so that it is fixed at the source as well as here.
           </p>
         </div>
       </div>

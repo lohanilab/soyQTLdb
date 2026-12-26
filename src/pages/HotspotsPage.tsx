@@ -11,6 +11,7 @@ import { CHROMOSOMES } from '../lib/expression'
 import { HeatmapButton } from '../components/ExprProfile'
 import PgddPromo from '../components/PgddPromo'
 import { dataUrl } from '../lib/dataUrl'
+import { Position } from '../lib/assemblyView'
 
 type Hotspot = {
   hotspot_id: string; chromosome: string; start: string; end: string; size_mb: string
@@ -38,7 +39,11 @@ const clip = (n: number) => ({ getValue }: { getValue: () => unknown }) => {
 const columns: ColumnDef<Hotspot, any>[] = [
   { accessorKey: 'hotspot_id', header: () => <GlossaryHeader label="Hotspot" term="hotspot" /> },
   { accessorKey: 'chromosome', header: () => <GlossaryHeader label="Chr" term="chromosome" /> },
-  { id: 'region', header: 'Region (Mb, v1.0)', accessorFn: (r) => `${mb(r.start)}–${mb(r.end)}` },
+  {
+    id: 'region', header: 'Region (Mb)', accessorFn: (r) => `${mb(r.start)}–${mb(r.end)}`,
+    cell: ({ row }) => <Position chromosome={row.original.chromosome} interval={`${row.original.start}-${row.original.end}`}
+      fallback={`${mb(row.original.start)}–${mb(row.original.end)}`} />,
+  },
   {
     id: 'genes', header: () => <span title="Genes in the hotspot (Wm82.a4.v1) · seed-preferential · reported candidate genes. Opens the ranked list.">Genes · seed · cand.</span>,
     accessorFn: (r) => Number(r.n_genes),

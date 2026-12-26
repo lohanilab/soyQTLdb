@@ -11,6 +11,7 @@ import CandidateGeneCell from '../components/CandidateGeneCell'
 import { useCSV } from '../lib/useCSV'
 import { MetaQTLRecord } from '../lib/types'
 import { referenceUrl } from '../lib/externalLinks'
+import { Position } from '../lib/assemblyView'
 
 export const columns: ColumnDef<MetaQTLRecord, any>[] = [
   { accessorKey: 'id', header: 'ID' },
@@ -19,7 +20,11 @@ export const columns: ColumnDef<MetaQTLRecord, any>[] = [
   { accessorKey: 'parameter', header: () => <GlossaryHeader label="Parameter" term="parameter" /> },
   { accessorKey: 'mqtl_name', header: () => <GlossaryHeader label="MetaQTL" term="metaqtl" /> },
   { accessorKey: 'chromosome', header: () => <GlossaryHeader label="Chr" term="chromosome" /> },
-  { accessorKey: 'position_interval', header: () => <GlossaryHeader label="Position / Interval" term="position_interval" /> },
+  {
+    accessorKey: 'position_interval',
+    header: () => <GlossaryHeader label="Position / Interval" term="position_interval" />,
+    cell: ({ row }) => <Position chromosome={row.original.chromosome} interval={row.original.position_interval} />,
+  },
   {
     accessorKey: 'associated_markers',
     header: () => <GlossaryHeader label="Markers" term="associated_markers" />,

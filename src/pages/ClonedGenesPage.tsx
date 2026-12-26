@@ -7,6 +7,7 @@ import AsyncBoundary from '../components/AsyncBoundary'
 import PgddGeneBadge from '../components/PgddGeneBadge'
 import { useCSV } from '../lib/useCSV'
 import { SPECIES } from '../lib/species'
+import { Position } from '../lib/assemblyView'
 
 export interface ClonedGene {
   id: string; symbol: string; name: string; gene: string; chromosome: string; position: string; traits: string
@@ -49,7 +50,10 @@ const columns: ColumnDef<ClonedGene, any>[] = [
   {
     id: 'loc', header: 'Position', accessorFn: (r) => `${r.chromosome}:${r.position}`,
     cell: ({ row }) => row.original.chromosome
-      ? <Link className="underline" to={`/search?q=${encodeURIComponent(`${row.original.chromosome}:${row.original.position}`)}`}>{row.original.chromosome}:{Number(row.original.position.split('-')[0]).toLocaleString()}</Link>
+      ? <Link className="underline" to={`/search?q=${encodeURIComponent(`${row.original.chromosome}:${row.original.position}`)}`}>
+          {row.original.chromosome}:<Position chromosome={row.original.chromosome} interval={row.original.position}
+            fallback={Number(row.original.position.split('-')[0]).toLocaleString()} />
+        </Link>
       : <span className="text-wheat-500">not on {SPECIES.assembly.short}</span>,
   },
   { accessorKey: 'traits', header: 'Trait' },

@@ -1,6 +1,16 @@
 {
  "pairs": [
   {
+   "from": "Wm82.a1",
+   "to": "Wm82.a4",
+   "file": "Wm82.a1__Wm82.a4.tsv"
+  },
+  {
+   "from": "Wm82.a4",
+   "to": "Wm82.a1",
+   "file": "Wm82.a4__Wm82.a1.tsv"
+  },
+  {
    "from": "Wm82.a2",
    "to": "Wm82.a4",
    "file": "Wm82.a2__Wm82.a4.tsv"
@@ -23,6 +33,108 @@
  ],
  "method": "minimap2 -x asm5 whole-chromosome alignment; primary, MAPQ >= 5, blocks >= 10 kb, disjoint",
  "stats": {
+  "Wm82.a1": {
+   "Gm01": {
+    "blocks": 404,
+    "cov_src": 0.9626,
+    "cov_dst": 0.9301
+   },
+   "Gm02": {
+    "blocks": 372,
+    "cov_src": 0.9251,
+    "cov_dst": 0.9481
+   },
+   "Gm03": {
+    "blocks": 486,
+    "cov_src": 0.898,
+    "cov_dst": 0.9179
+   },
+   "Gm04": {
+    "blocks": 317,
+    "cov_src": 0.9341,
+    "cov_dst": 0.9011
+   },
+   "Gm05": {
+    "blocks": 305,
+    "cov_src": 0.9274,
+    "cov_dst": 0.9202
+   },
+   "Gm06": {
+    "blocks": 355,
+    "cov_src": 0.9201,
+    "cov_dst": 0.9176
+   },
+   "Gm07": {
+    "blocks": 329,
+    "cov_src": 0.9478,
+    "cov_dst": 0.9446
+   },
+   "Gm08": {
+    "blocks": 322,
+    "cov_src": 0.9562,
+    "cov_dst": 0.9518
+   },
+   "Gm09": {
+    "blocks": 373,
+    "cov_src": 0.9581,
+    "cov_dst": 0.8908
+   },
+   "Gm10": {
+    "blocks": 420,
+    "cov_src": 0.9526,
+    "cov_dst": 0.9408
+   },
+   "Gm11": {
+    "blocks": 266,
+    "cov_src": 0.9482,
+    "cov_dst": 0.9344
+   },
+   "Gm12": {
+    "blocks": 356,
+    "cov_src": 0.9431,
+    "cov_dst": 0.9116
+   },
+   "Gm13": {
+    "blocks": 323,
+    "cov_src": 0.9402,
+    "cov_dst": 0.9117
+   },
+   "Gm14": {
+    "blocks": 415,
+    "cov_src": 0.9624,
+    "cov_dst": 0.9597
+   },
+   "Gm15": {
+    "blocks": 408,
+    "cov_src": 0.9468,
+    "cov_dst": 0.9001
+   },
+   "Gm16": {
+    "blocks": 333,
+    "cov_src": 0.947,
+    "cov_dst": 0.9258
+   },
+   "Gm17": {
+    "blocks": 300,
+    "cov_src": 0.9453,
+    "cov_dst": 0.9484
+   },
+   "Gm18": {
+    "blocks": 459,
+    "cov_src": 0.8821,
+    "cov_dst": 0.94
+   },
+   "Gm19": {
+    "blocks": 377,
+    "cov_src": 0.9473,
+    "cov_dst": 0.9351
+   },
+   "Gm20": {
+    "blocks": 332,
+    "cov_src": 0.9307,
+    "cov_dst": 0.9094
+   }
+  },
   "Wm82.a2": {
    "Gm01": {
     "blocks": 261,

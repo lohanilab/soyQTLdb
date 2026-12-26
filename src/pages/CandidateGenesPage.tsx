@@ -23,6 +23,7 @@ const MODEL = new Set([
   'Glyma (Wm82.a4)', 'Other gene model',
 ])
 import { DEFAULT_ASSEMBLY } from '../lib/assemblies'
+import { Position } from '../lib/assemblyView'
 
 export const columns: ColumnDef<CandidateGeneRecord, any>[] = [
   { accessorKey: 'id', header: 'ID' },
@@ -88,7 +89,7 @@ export const columns: ColumnDef<CandidateGeneRecord, any>[] = [
       const url = bp ? ensemblPlantsUrl(r.chromosome, bp) : null
       return (
         <span className="inline-flex items-center gap-1.5">
-          {r.position || '—'}
+          {r.position ? <Position chromosome={r.chromosome} interval={r.position} /> : '—'}
           {url && (
             <a href={url} target="_blank" rel="noreferrer"
                title={`View ${r.chromosome}:${bp!.toLocaleString()} in Ensembl Plants (${DEFAULT_ASSEMBLY})`}
