@@ -1,6 +1,6 @@
 import { FormEvent, ReactNode, useEffect, useState } from 'react'
 import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom'
-import {
+import { GitBranch,
   BarChart3, BookOpen, Boxes, Download, Dna, FileText, Flame, GitMerge, HelpCircle, Home, Info, Layers,
   Map as MapIcon, Menu, Newspaper, Repeat, Search, Sprout, Table2, Users, X, Mail, Link2, Quote, Network, Shuffle, Activity,
 } from 'lucide-react'
@@ -20,6 +20,7 @@ const NAV: { title: string; items: Item[] }[] = [
     { to: '/expression', label: 'Genes & expression', icon: Dna },
     { to: '/synteny', label: 'Synteny search', icon: Shuffle },
     { to: '/pangenome', label: 'Pangenome', icon: Boxes },
+    { to: '/pedigree', label: 'Pedigree', icon: GitBranch },
     { to: '/data/multi-trait', label: 'Multi-trait loci', icon: GitMerge },
   ] },
   { title: 'Data tables', items: [

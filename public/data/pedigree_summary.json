@@ -1,0 +1,634 @@
+{
+ "n_lines": 16539,
+ "n_edges": 26872,
+ "n_rows_source": 13686,
+ "resolved": {
+  "parsed from the cross in the name": 2
+ },
+ "n_reported_both": 12861,
+ "n_unresolved": 2542,
+ "n_founders_labelled": 444,
+ "max_generations": 25,
+ "mean_generations": 7.98,
+ "n_genotyped": 400,
+ "groups": [
+  [
+   "Cultivar",
+   12949
+  ],
+  [
+   "Orphan",
+   2267
+  ],
+  [
+   "Unlabelled",
+   743
+  ],
+  [
+   "Founder",
+   444
+  ],
+  [
+   "Selection",
+   136
+  ]
+ ],
+ "decades": [
+  [
+   "1900",
+   4
+  ],
+  [
+   "1910",
+   11
+  ],
+  [
+   "1920",
+   33
+  ],
+  [
+   "1930",
+   64
+  ],
+  [
+   "1940",
+   60
+  ],
+  [
+   "1950",
+   90
+  ],
+  [
+   "1960",
+   64
+  ],
+  [
+   "1970",
+   120
+  ],
+  [
+   "1980",
+   209
+  ],
+  [
+   "1990",
+   224
+  ],
+  [
+   "2000",
+   139
+  ],
+  [
+   "2010",
+   9
+  ]
+ ],
+ "top_founders": [
+  {
+   "founder": "A.K.",
+   "summed": 1508.8,
+   "lines": 10976,
+   "mean": 0.1375
+  },
+  {
+   "founder": "PI36653",
+   "summed": 987.6,
+   "lines": 9052,
+   "mean": 0.1091
+  },
+  {
+   "founder": "PI71659",
+   "summed": 956.5,
+   "lines": 10071,
+   "mean": 0.095
+  },
+  {
+   "founder": "Richland",
+   "summed": 955.4,
+   "lines": 8965,
+   "mean": 0.1066
+  },
+  {
+   "founder": "PI 30593",
+   "summed": 560.4,
+   "lines": 8792,
+   "mean": 0.0637
+  },
+  {
+   "founder": "PI36846",
+   "summed": 367.4,
+   "lines": 9090,
+   "mean": 0.0404
+  },
+  {
+   "founder": "PI8424",
+   "summed": 329.4,
+   "lines": 9520,
+   "mean": 0.0346
+  },
+  {
+   "founder": "PI54610",
+   "summed": 305.6,
+   "lines": 9490,
+   "mean": 0.0322
+  },
+  {
+   "founder": "PI50523",
+   "summed": 304.7,
+   "lines": 6683,
+   "mean": 0.0456
+  },
+  {
+   "founder": "Nanking",
+   "summed": 288.3,
+   "lines": 7374,
+   "mean": 0.0391
+  },
+  {
+   "founder": "Peking",
+   "summed": 209.5,
+   "lines": 6083,
+   "mean": 0.0344
+  },
+  {
+   "founder": "PI37335",
+   "summed": 180.3,
+   "lines": 5041,
+   "mean": 0.0358
+  },
+  {
+   "founder": "PI88788",
+   "summed": 172.8,
+   "lines": 3599,
+   "mean": 0.048
+  },
+  {
+   "founder": "PI71587",
+   "summed": 170.9,
+   "lines": 5219,
+   "mean": 0.0327
+  },
+  {
+   "founder": "Strain171",
+   "summed": 161.0,
+   "lines": 4861,
+   "mean": 0.0331
+  },
+  {
+   "founder": "PI81041",
+   "summed": 141.5,
+   "lines": 6585,
+   "mean": 0.0215
+  },
+  {
+   "founder": "PI7218-2",
+   "summed": 136.3,
+   "lines": 6557,
+   "mean": 0.0208
+  },
+  {
+   "founder": "PI6396",
+   "summed": 97.6,
+   "lines": 5084,
+   "mean": 0.0192
+  },
+  {
+   "founder": "MON40-3-2",
+   "summed": 94.6,
+   "lines": 1184,
+   "mean": 0.0799
+  },
+  {
+   "founder": "PI71506",
+   "summed": 67.9,
+   "lines": 1234,
+   "mean": 0.055
+  },
+  {
+   "founder": "MON89788",
+   "summed": 64.2,
+   "lines": 207,
+   "mean": 0.3104
+  },
+  {
+   "founder": "PI43765",
+   "summed": 60.2,
+   "lines": 790,
+   "mean": 0.0763
+  },
+  {
+   "founder": "AP6",
+   "summed": 58.8,
+   "lines": 327,
+   "mean": 0.1798
+  },
+  {
+   "founder": "PI180501",
+   "summed": 52.1,
+   "lines": 1838,
+   "mean": 0.0283
+  },
+  {
+   "founder": "ST2250",
+   "summed": 51.3,
+   "lines": 482,
+   "mean": 0.1063
+  }
+ ],
+ "check_terminal_nodes": {
+  "n_lines": 137,
+  "recall": 1.0,
+  "n_complete": 137,
+  "worst": [
+   {
+    "line": "A02-337046",
+    "theirs": 30,
+    "found": 30
+   },
+   {
+    "line": "A14035-53",
+    "theirs": 54,
+    "found": 54
+   },
+   {
+    "line": "A14035-80",
+    "theirs": 54,
+    "found": 54
+   },
+   {
+    "line": "A14040-184",
+    "theirs": 59,
+    "found": 59
+   },
+   {
+    "line": "A14040-99",
+    "theirs": 59,
+    "found": 59
+   }
+  ]
+ },
+ "river_founders": [
+  "A.K.",
+  "PI36653",
+  "PI71659",
+  "Richland",
+  "PI 30593",
+  "PI36846",
+  "PI8424",
+  "PI54610",
+  "PI50523",
+  "Nanking"
+ ],
+ "genotyped_by_decade": [
+  {
+   "decade": "1900",
+   "n": 4,
+   "maturity_groups": [
+    [
+     "VI",
+     1
+    ],
+    [
+     "VII",
+     1
+    ],
+    [
+     "I",
+     1
+    ],
+    [
+     "IV",
+     1
+    ]
+   ]
+  },
+  {
+   "decade": "1910",
+   "n": 11,
+   "maturity_groups": [
+    [
+     "VIII",
+     3
+    ],
+    [
+     "I",
+     3
+    ],
+    [
+     "III",
+     2
+    ],
+    [
+     "IV",
+     2
+    ],
+    [
+     "VI",
+     1
+    ]
+   ]
+  },
+  {
+   "decade": "1920",
+   "n": 33,
+   "maturity_groups": [
+    [
+     "II",
+     14
+    ],
+    [
+     "III",
+     7
+    ],
+    [
+     "I",
+     4
+    ],
+    [
+     "VIII",
+     3
+    ],
+    [
+     "IV",
+     2
+    ],
+    [
+     "0",
+     1
+    ]
+   ]
+  },
+  {
+   "decade": "1930",
+   "n": 64,
+   "maturity_groups": [
+    [
+     "II",
+     13
+    ],
+    [
+     "III",
+     13
+    ],
+    [
+     "IV",
+     10
+    ],
+    [
+     "VI",
+     8
+    ],
+    [
+     "VII",
+     7
+    ],
+    [
+     "0",
+     6
+    ]
+   ]
+  },
+  {
+   "decade": "1940",
+   "n": 60,
+   "maturity_groups": [
+    [
+     "III",
+     9
+    ],
+    [
+     "IV",
+     9
+    ],
+    [
+     "0",
+     8
+    ],
+    [
+     "VI",
+     8
+    ],
+    [
+     "VII",
+     7
+    ],
+    [
+     "I",
+     7
+    ]
+   ]
+  },
+  {
+   "decade": "1950",
+   "n": 90,
+   "maturity_groups": [
+    [
+     "0",
+     19
+    ],
+    [
+     "IV",
+     18
+    ],
+    [
+     "V",
+     11
+    ],
+    [
+     "III",
+     10
+    ],
+    [
+     "II",
+     8
+    ],
+    [
+     "VIII",
+     7
+    ]
+   ]
+  },
+  {
+   "decade": "1960",
+   "n": 64,
+   "maturity_groups": [
+    [
+     "II",
+     15
+    ],
+    [
+     "0",
+     10
+    ],
+    [
+     "I",
+     10
+    ],
+    [
+     "III",
+     8
+    ],
+    [
+     "IV",
+     7
+    ],
+    [
+     "V",
+     5
+    ]
+   ]
+  },
+  {
+   "decade": "1970",
+   "n": 120,
+   "maturity_groups": [
+    [
+     "IV",
+     24
+    ],
+    [
+     "V",
+     17
+    ],
+    [
+     "II",
+     15
+    ],
+    [
+     "I",
+     15
+    ],
+    [
+     "III",
+     12
+    ],
+    [
+     "VI",
+     12
+    ]
+   ]
+  },
+  {
+   "decade": "1980",
+   "n": 209,
+   "maturity_groups": [
+    [
+     "III",
+     40
+    ],
+    [
+     "II",
+     36
+    ],
+    [
+     "0",
+     33
+    ],
+    [
+     "I",
+     31
+    ],
+    [
+     "IV",
+     23
+    ],
+    [
+     "V",
+     18
+    ]
+   ]
+  },
+  {
+   "decade": "1990",
+   "n": 224,
+   "maturity_groups": [
+    [
+     "IV",
+     43
+    ],
+    [
+     "II",
+     39
+    ],
+    [
+     "III",
+     38
+    ],
+    [
+     "I",
+     34
+    ],
+    [
+     "V",
+     18
+    ],
+    [
+     "VI",
+     16
+    ]
+   ]
+  },
+  {
+   "decade": "2000",
+   "n": 139,
+   "maturity_groups": [
+    [
+     "V",
+     29
+    ],
+    [
+     "0",
+     24
+    ],
+    [
+     "III",
+     22
+    ],
+    [
+     "IV",
+     22
+    ],
+    [
+     "II",
+     12
+    ],
+    [
+     "VI",
+     9
+    ]
+   ]
+  },
+  {
+   "decade": "2010",
+   "n": 9,
+   "maturity_groups": [
+    [
+     "V",
+     5
+    ],
+    [
+     "III",
+     2
+    ],
+    [
+     "IV",
+     1
+    ],
+    [
+     "VI",
+     1
+    ]
+   ]
+  }
+ ],
+ "soybase": {
+  "rows": 8147,
+  "parents_added": 464,
+  "parents_differ": 976,
+  "with_female_parent": 8147
+ },
+ "n_conflicting_rows": 8,
+ "n_cycles_dropped": 1,
+ "n_aliases": 1575,
+ "source": "Supplementary tables of the US soybean pedigree compilation (March 2025)"
+}

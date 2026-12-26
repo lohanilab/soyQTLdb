@@ -14,6 +14,12 @@ FILES = [
     ('Genes and markers', 'candidate_genes.csv', 'Reported candidate genes', 'Wm82.a4 genes named as candidates by the studies, with trait and record.'),
     ('Genes and markers', 'maps.csv', 'Genetic maps', 'SoyBase genetic maps used to place QTL by cM interpolation.'),
     ('Gene expression', 'gene_expression_atlas.csv.gz', 'Gene expression atlas', 'Mean TPM of Wm82.a4 genes in 29 tissues (Sreedasyam et al. 2023, Nucleic Acids Research), with position, tau, peak tissue group and seed-preferential call. Gzip-compressed CSV.'),
+    ('Pedigree', 'pedigree_lines.csv', 'Pedigree lines', 'Every line in the US soybean pedigree with its parents, how the parents were established, which was the female, release year, maturity group, generation depth, descendants, founder composition and the alternative spellings merged into it.'),
+    ('Pedigree', 'pedigree_edges.csv', 'Parent links', 'One row per parent link: line, parent, which parent, and the source the link came from.'),
+    ('Pedigree', 'pedigree_founders.csv', 'Founders', 'Lines with no recorded parent, with how many lines carry them and how much of each they account for.'),
+    ('Pedigree', 'pedigree_contrib.csv', 'Founder composition per line', "Each line's top founders and the share of its genome they account for, by the halving rule."),
+    ('Pedigree', 'pedigree_decades.csv', 'Founder composition by decade', 'Average founder composition of the genotyped lines released in each decade.'),
+    ('Pedigree', 'pedigree_aliases.csv', 'Line name spellings', 'Alternative spellings and synonyms, and the line each resolves to.'),
     ('Sources', 'publications.csv', 'Source publications', 'Every study behind the records, plus the screened catalogue of soybean mapping papers.'),
 ]
 out = []
