@@ -23,22 +23,7 @@ export function majorClassOf(category: string): TraitMajorClass {
 }
 
 
-// Every trait/parameter string in the data resolves to one of these (see
-// normalizeTrait). The former single "Abiotic stress" bucket (26,517 QTL +
-// 348 MetaQTL) is split into its dominant, individually well-represented
-// stresses - Drought (18,610), Heat (4,164), Salt (3,615), Waterlogging
-// (369) - plus "Frost tolerance", curated from a single dedicated source
-// ("Frost tolerance final_RishiMuni") covering freezing tolerance, winter
-// survival, LT50 and cold-acclimation gene expression - so nothing reads as
-// an opaque catch-all bucket. "Other" is kept only as the residual for
-// genuine data errors (e.g. a row with no trait/parameter text at all).
-//
-// At 21 categories, some hue closeness between adjacent swatches is
-// unavoidable in a single-channel qualitative palette (the dataviz skill's
-// own guidance puts ~16 as the practical ceiling for full colourblind-safe
-// separation) - every use of these colours is paired with a text label
-// (dropdown option, legend chip, category name), so identity never depends
-// on colour alone.
+// The legend uses the soybean categories assigned by the export pipeline.
 export const TRAIT_COLORS = SPECIES.traitColors as Record<TraitCategory, string>
 
 export const CENTROMERE_POSITIONS: Record<string, number> = SPECIES.centromeres
@@ -53,7 +38,7 @@ export function chromosomeLength(chromosome: string): number {
   return CHROMOSOME_LENGTHS[chromosome] ?? Math.max(...Object.values(CHROMOSOME_LENGTHS))
 }
 
-// One hue per subgenome where the species has named subgenomes (wheat A/B/D); a single hue otherwise.
+// One hue per subgenome where the species has named subgenomes; a single hue otherwise.
 const SUBGENOME_HUES = [
   'text-[#e8a33d] dark:text-[#8a6220]', 'text-[#4f8fc0] dark:text-[#2f5878]', 'text-[#5fa777] dark:text-[#355e42]',
   'text-[#b07cc6] dark:text-[#6a4a78]',
@@ -74,6 +59,7 @@ SPECIES.chromosomes.forEach((c) => {
   const n = c.match(/(\d+)\s*$/)
   if (n) {
     CHR_LOOKUP.set(String(parseInt(n[1], 10)), c)
+    CHR_LOOKUP.set(`GM${parseInt(n[1], 10)}`, c)
     CHR_LOOKUP.set(`CHR${n[1]}`, c)
     CHR_LOOKUP.set(`CHR${parseInt(n[1], 10)}`, c)
   }
@@ -105,13 +91,7 @@ export function parsePositionInterval(value: string): ParsedPosition {
   let v = (value || '').replace(/,/g, '').trim()
   if (!v || v === '-' || v === 'NA' || v === 'N/A') return none
 
-  // The sources write the same position many ways - "99.79Mb", "417502036 bp",
-  // "29 cM", "32.7—42.6", "510051474..510054986", "5BL: 528589968",
-  // "12.3/3.9-17.3" (peak / confidence interval). Each was unreadable here, so
-  // 4,000-odd records with a perfectly good position were reported as having
-  // none, and the megabase ones were missing from the physical map. Reduce
-  // them to the plain forms handled below; anything genuinely ambiguous
-  // ("610/748", "86.1-92.1/162.7-189.7") is still left unparsed, not guessed.
+  // Normalize units and range separators before parsing a soybean interval.
   let scale = 1
   const unit = v.match(/^(.*\d)\s*(mbp|mb|bp|cm)\**$/i)
   if (unit) {
@@ -119,7 +99,7 @@ export function parsePositionInterval(value: string): ParsedPosition {
     if (unit[2].toLowerCase().startsWith('mb')) scale = 1e6
   }
   v = v
-    .replace(/^[1-7][ABD][LS]?:\s*/i, '')          // "5BL: 528589968"
+    .replace(/^(?:Gm|Chr)(?:0?[1-9]|1\d|20):\s*/i, '')
     .replace(/\*+$/, '')
     .replace(/\s*(?:—|–|−|~|\.\.|\bto\b)\s*/g, '-')
     .trim()
@@ -181,34 +161,14 @@ function parsePlainPosition(v: string): ParsedPosition {
 }
 
 // Whole-word substring match - unlike String.includes(), doesn't fire on a
-// keyword that merely occurs INSIDE a longer, unrelated word (e.g. "heat"
-// inside "wheat", "nue" inside "continue").
+// keyword that merely occurs INSIDE a longer, unrelated word (e.g. "oil"
+// inside "soil", "nue" inside "continue").
 function hasWord(haystack: string, word: string): boolean {
   return new RegExp(`\\b${word}\\b`).test(haystack)
 }
 
 const has = (c: string, ...words: string[]) => words.some((w) => c.includes(w))
 
-/**
- * The classification rules, in priority order: a record takes the category of
- * the FIRST rule it satisfies. Each rule sees the lower-cased trait (t), the
- * parameter (p), and the two joined (c).
- *
- * THESE RULES DEFINE THE PUBLISHED TRAIT STATISTICS. The curators' trait table
- * (80,641 QTL: Yield 14,728, Drought tolerance 18,430, Heat 4,008, Salt 3,545,
- * Biofortification 7,502, Nutrient use efficiency 6,983, ...) was counted with
- * exactly this rule set, and scripts/audit/trait_overlap.ts checks every
- * category against that table on each data rebuild. A reordering or a new rule
- * moves records between categories and silently changes the published numbers
- * - which is what happened when classification was switched to "trait field
- * first": Yield fell to 9,813, Drought rose to 20,913 and a "Multiple abiotic
- * stress" category appeared that the table does not have.
- *
- * The order matters most for Yield, which is tested first on the parameter: a
- * QTL for grain yield or grain weight is counted as a yield QTL whichever
- * source file it was curated in, including when it was mapped under drought,
- * heat or salt stress.
- */
 // Records carry their category in `trait` (assigned by the data pipeline); free-text rules only as a fallback.
 export const TRAIT_RULES: [TraitCategory, (c: string, t: string, p: string) => boolean][] = []
 
@@ -256,20 +216,7 @@ export function normalizeSubTrait(_record: { trait?: string; parameter?: string 
   return null
 }
 
-// A QTL/MTA is "multi-trait" (pleiotropic) when one locus was reported against
-// two or more distinct traits.
-//
-// The decision is made in convert_datasets.py and shipped in the data, not
-// recomputed here, because it needs whole-dataset context that a single record
-// cannot supply. Two corrections it applies that a naive "parameter contains a
-// comma" test misses:
-//
-//   * trait x environment combinations collapse to one trait ("Grain
-//     yield_M_17, Grain yield_S_18" is one trait in two environments); and
-//   * a long parameter string repeated across many rows of one source is the
-//     list of traits that STUDY phenotyped, pasted onto every marker row -
-//     not a claim that each marker affects all of them. In the wheat data that
-//     single artefact accounted for 457 of 1,651 supposed pleiotropic records.
+// The multi-trait flag is supplied by scripts/soy/export_site.py.
 export function multiTraitList(record: Pick<QTLRecord, 'parameter'>): string[] {
   return (record.parameter || '')
     .split(/[,&]/)
@@ -329,7 +276,7 @@ export function isPhysicalPosition(pos: ParsedPosition): boolean {
  * Physical (bp) position of a QTL on its chromosome, or null if it has none.
  *
  * The position field is used when it is physical. Otherwise a coordinate
- * written into the marker name itself ("chr3B_559428575") is used - the same
+ * written into the marker name itself ("Gm18_1650000") is used - the same
  * rule the epistatic links already follow. A cM-only record returns null.
  */
 export function qtlPhysicalPoint(r: QTLRecord, chr: string): number | null {
@@ -391,20 +338,18 @@ export interface EpistaticLink {
 }
 
 /**
- * Extract a physical bp coordinate from marker names such as
- * "chr3B_559428575" or "chr3B_559428575/chr3B_628777199".
- * When the marker describes an interval, the midpoint is returned.
- * Only coordinates on the requested chromosome are considered.
+ * Extract explicitly labelled soybean coordinates (Gm18_1650000 or Chr18:1650000).
+ * Unlabelled marker IDs do not establish a physical position.
  */
 export function markerPosition(marker: string, chromosome: string): number | null {
   if (!marker) return null
-  const re = /chr([1-7][ABD])[_-](\d+)/gi
+  const target = normalizeChromosome(chromosome)
+  if (!target) return null
+  const re = /\b((?:Gm|Chr)\d{1,2})[_:](\d+)\b/gi
   const coords: number[] = []
-  let m: RegExpExecArray | null
-  while ((m = re.exec(marker)) !== null) {
-    if (m[1].toUpperCase() === chromosome.toUpperCase()) {
-      coords.push(parseInt(m[2], 10))
-    }
+  for (const m of marker.matchAll(re)) {
+    const bp = Number(m[2])
+    if (normalizeChromosome(m[1]) === target && bp > 0 && bp <= chromosomeLength(target)) coords.push(bp)
   }
   if (coords.length === 0) return null
   return (Math.min(...coords) + Math.max(...coords)) / 2
