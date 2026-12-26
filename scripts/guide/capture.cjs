@@ -133,6 +133,53 @@ const SECTIONS = [
   // because the answer is known (the Rhg1 copy-number locus: an amino acid transporter, alpha-SNAP and WI12),
   // so a reader can check the tools against it.
   {
+    id: 'metaqtl', title: 'Meta-QTL', url: '/data/metaqtl', height: 1080,
+    intro: 'A meta-QTL is one locus agreed on by several independent studies. Each is fitted from the QTL that overlap it, so its interval is narrower than any single study reported, and it carries the genes that fall inside it.',
+    callouts: [
+      { find: (p) => p.locator('tbody tr').first(), side: 'bottom', label: 'One meta-QTL', text: 'Its chromosome and interval on Wm82.a4, the number of QTL and of independent studies behind it, and the traits those studies measured.' },
+      { find: (p) => p.getByRole('button', { name: 'Columns' }), side: 'bottom', label: 'Columns', text: 'Show or hide columns: the confidence interval, the component QTL, the genes inside, the trait categories.' },
+      { find: (p) => p.getByRole('button', { name: /^Glyma\./ }).first(), side: 'left', label: 'Genes inside', text: 'The annotated genes in the interval. Click one for its expression profile and its collinear partners in PGDD 2.0.' },
+      { find: (p) => p.getByRole('button', { name: 'Export CSV' }), side: 'top', label: 'Export CSV', text: 'The meta-QTL as a table, with their members, for use elsewhere.' },
+    ],
+  },
+  {
+    id: 'manhattan', title: 'Manhattan plot', url: '/manhattan', height: 1020,
+    intro: 'Every GWAS association in the database on one axis, chromosome by chromosome. It answers a question a table cannot: where the signal is concentrated across the genome, and how strong it is relative to everything else reported.',
+    callouts: [
+      { find: (p) => p.locator('label', { hasText: 'Trait' }).first(), side: 'right', label: 'Trait', text: 'Draw one trait at a time, or all of them together to see which parts of the genome are busy whatever the trait.' },
+      { find: (p) => p.locator('label', { hasText: 'Source' }).first(), side: 'right', label: 'Source', text: 'Associations from the curated spreadsheet, from SoyBase, or from the papers read automatically, separately or together.' },
+      { find: (p) => p.locator('label', { hasText: 'Threshold' }).first(), side: 'bottom', label: 'Threshold', text: 'The significance line. The default, −log10 P = 7.3, is the conventional genome-wide 5×10⁻⁸; move it to see how many associations survive a stricter or looser bar.' },
+      { find: (p) => p.locator('svg').first(), side: 'top', label: 'The plot', text: 'One point per association, placed at its Wm82.a4 coordinate. Hover a point for the trait, the study and the P value.' },
+    ],
+  },
+  {
+    id: 'synteny', title: 'Synteny: the same locus in other legumes', url: '/synteny', height: 1040,
+    intro: 'A soybean QTL often has a counterpart in common bean, cowpea or peanut. This asks PGDD 2.0, live, which genes sit in the collinear block around a soybean gene, so a locus mapped here can be looked for there.',
+    callouts: [
+      { find: (p) => p.locator('label', { hasText: 'Gene id' }), side: 'right', label: 'Gene', text: 'A Glyma gene id, as PGDD 2.0 knows it. The examples below run a search in one click.' },
+      { find: (p) => p.locator('label', { hasText: 'Genome' }), side: 'right', label: 'Genome', text: 'Which genome to compare with: common bean, wild soybean, cowpea, peanut, Medicago and the rest of what PGDD holds for legumes.' },
+      { find: (p) => p.locator('label', { hasText: 'QTL window' }), side: 'bottom', label: 'Window', text: 'How far either side of the gene to look. A wider window finds more partners but less certainly collinear ones.' },
+      { find: (p) => p.getByRole('button', { name: /Common bean:/ }).first(), side: 'left', label: 'Worked example', text: 'Rhg1 in common bean: the gene, its block and the soybean genes around it, each linked into PGDD 2.0.' },
+    ],
+  },
+  {
+    id: 'cloned-genes', title: 'Cloned genes', url: '/data/cloned-genes', height: 1020,
+    intro: 'The soybean genes whose function has been established, with the trait they control and the paper that cloned them. These are the end point a QTL study aims at, and the check on a candidate: a gene already cloned for the trait is the first thing to look for inside an interval.',
+    callouts: [
+      { find: (p) => p.locator('tbody tr').first(), side: 'bottom', label: 'One gene', text: 'Its symbol, its Glyma identifier on Wm82.a4, the trait, how it was cloned and the reference.' },
+      { find: (p) => p.getByRole('button', { name: 'Columns' }), side: 'bottom', label: 'Columns', text: 'Add the position, the mutant phenotype or the method, and sort by any column.' },
+      { find: (p) => p.getByRole('button', { name: 'Export CSV' }), side: 'top', label: 'Export CSV', text: 'The whole list, to check against your own candidates.' },
+    ],
+  },
+  {
+    id: 'convert', title: 'Converting coordinates between assemblies', url: '/convert', height: 980,
+    intro: 'Soybean QTL have been published on Wm82.a1, a2, a4 and on ZH13. A position means nothing without its assembly, so this converts one to another using the alignments the database was built with, and says when it cannot.',
+    callouts: [
+      { find: (p) => p.getByRole('button', { name: 'Convert' }), side: 'top', label: 'Convert', text: 'Give a position or an interval and the assembly it is on; the answer is its place on the others.' },
+      { find: (p) => p.getByText('Method').first(), side: 'left', label: 'How it works', text: 'What was aligned to what, how a position is carried across, and what happens to an interval whose ends land on different chromosomes: it is reported as unresolved rather than forced.' },
+    ],
+  },
+  {
     id: 'example-trait', title: 'Worked example 1: find the QTL for a trait', url: '/search?q=cyst&chromosome=Gm18', height: 1000,
     prep: async (p) => { await p.getByText('QTL records match').waitFor({ timeout: 90000 }); await p.evaluate(() => window.scrollTo(0, 235)) },
     intro: 'Suppose you want the genes behind resistance to soybean cyst nematode (SCN), the pathogen that causes the largest yield losses of soybean in the United States. Type cyst in the search box and choose chromosome Gm18: the table lists every SCN QTL and GWAS association on that chromosome.',

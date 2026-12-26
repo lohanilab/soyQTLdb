@@ -1,108 +1,129 @@
-# WheatQTLdb V3.0
+# SoybeanQTLdb
 
-A modern, **open-source**, **static** rebuild of the original
-[WheatQTLdb](http://wheatqtldb.net) — a manually curated database of QTL,
-metaQTL and epistatic QTL in *Triticum aestivum* and related wheat species.
+A curated, open reference of the mapped loci of soybean (*Glycine max*): QTL,
+GWAS associations, meta-QTL and cloned genes, all placed on one genome —
+Williams 82 (Wm82.a4) — with the assembly and coordinates each was published
+on kept alongside.
 
-> Built so it can be hosted **for free on GitHub Pages**, with no server, no
-> MySQL and a transparent CSV-based data layer.
+It is a static site: CSV data, no server and no database engine, so it can be
+hosted free on GitHub Pages, cloned, run offline, or read straight out of
+`public/data/` with R, Python or a spreadsheet.
 
-## What's improved over V2.0
+Part of **PlantQTLome** on [PGDD 2.0](https://chibba.agtec.uga.edu), which the
+site links into for synteny, gene duplication and the collinear block around a
+locus in other legumes.
 
-- **Free, fast, static hosting** on GitHub Pages — automated CI/CD via Actions.
-- **Modern responsive UI** (React + TypeScript + Tailwind) with dark mode.
-- **Powerful tables** with column sort, full-text search, pagination, CSV export.
-- **Interactive Plotly charts** (totals, by species, trait category, chromosome, year).
-- **CSV-based data layer** in `public/data/` — community PRs welcome.
-- **Schema-typed** in `src/lib/types.ts` for editor autocomplete & validation.
-- **DOI auto-linking** in reference columns.
-- **Mobile-friendly**, accessible navigation.
-- **MIT licensed** — fork it, run it offline, embed it.
+## What is in it
 
-## Tech stack
+| | |
+| --- | --- |
+| QTL and GWAS records | 16,661 |
+| Publications | 1,888 |
+| Meta-QTL | 457 |
+| QTL hotspots | 49 |
+| Cloned genes | 269 |
+| Genetic maps | 26, carrying 8,685 mapped loci |
+| Trait categories | 16, from yield and seed composition to nematode resistance |
+| Years covered | 1990–2026 |
+| Reference assembly | Williams 82 Wm82.a4 |
 
-| Concern         | Choice                                        |
-| --------------- | --------------------------------------------- |
-| Build           | [Vite](https://vitejs.dev/) + TypeScript      |
-| UI              | React 18 + Tailwind CSS                       |
-| Routing         | react-router-dom                              |
-| Tables          | @tanstack/react-table                         |
-| Charts          | Plotly.js dashboard; R plotly companion report |
-| Icons           | lucide-react                                  |
-| CSV             | papaparse                                     |
-| Hosting         | GitHub Pages (via GitHub Actions)             |
+Records come from, in order of size: machine-read literature tables (5,461),
+SoyBase and the LegumeInfo datastore (5,455), SSBP (4,190), SoyOmics (1,069),
+hand-curated literature (375) and the inputs of published meta-QTL analyses
+(111). Every record keeps its source, its reference and the assembly it was
+published on; coordinates from Wm82.a1, a2 and ZH13 are converted to Wm82.a4
+through whole-genome alignments, and a position that cannot be carried across
+is reported as unresolved rather than forced.
 
-## Getting started
+## The pages
 
-```bash
+- **Search** — free text plus filters: trait, chromosome, record type, PVE
+  range. A region (`Gm18:1.5-1.8 Mb`) or a Glyma gene id finds the records
+  whose interval covers it. Every search is a URL you can share.
+- **Genome map** — Circos and ideogram views of where loci sit.
+- **Manhattan plot** — every GWAS association, with a movable significance
+  threshold.
+- **Hotspots and meta-QTL** — where independent studies agree.
+- **Gene expression** — the soybean expression atlas, used to rank candidate
+  genes inside an interval.
+- **Synteny and pangenome** — the same locus in common bean, cowpea, peanut and
+  the other legumes PGDD 2.0 holds.
+- **Assembly conversion** — a position on one assembly, given on the others.
+- **Tutorial** — annotated screenshots of each page and four worked examples,
+  also available as a Word guide.
+
+## The data
+
+Everything the site draws is in [`public/data/`](public/data), as plain CSV or
+JSON:
+
+| File | What it holds |
+| --- | --- |
+| `qtl.csv` | every QTL and GWAS record, all columns |
+| `metaqtl.csv` | meta-QTL with their intervals and member studies |
+| `hotspots.csv`, `hotspot_windows.csv` | hotspots and the windows tested |
+| `cloned_genes.csv` | soybean genes whose function is established |
+| `candidate_genes.csv`, `putative_candidates.*` | genes ranked inside intervals |
+| `maps.csv`, `map_loci.csv` | genetic maps and their markers |
+| `publications.csv` | the papers behind the records |
+| `gene_expression_atlas.csv.gz`, `expression/` | expression by tissue |
+
+The Downloads page offers the same files, and any search exports exactly the
+rows it matched.
+
+## Running it locally
+
+```sh
 npm install
-npm run dev      # http://localhost:5173
-npm run build    # production build into ./dist
-npm run preview  # serve the production build locally
+npm run dev        # http://localhost:5173
+npm run build      # static site in dist/
 ```
 
-## Adding / updating data
-
-Drop CSV files into `public/data/`:
-
-- `qtl.csv`
-- `metaqtl.csv`
-- `epistatic.csv`
-- `candidate_genes.csv`
-
-Schema and column lists are documented in
-[`public/data/README.md`](public/data/README.md). The site reloads them at
-runtime — no rebuild required for local dev.
-
-The Statistics dashboard reads these CSVs directly and redraws its Plotly
-figures when the data changes. `npm run build` also runs
-`scripts/plot_statistics.R`, producing `dist/statistics-r.html` and its
-dependencies from the current CSVs. Install R packages `plotly` and
-`htmltools` for a local production build. GitHub Actions installs them and
-regenerates the report on each deployment. The companion report displays
+The build also runs `scripts/plot_statistics.R` to produce the companion
+statistics report; install the R packages `plotly` and `htmltools` for a
+production build, or skip it for development. GitHub Actions installs them and
+regenerates the report on each deployment. The companion report shows the
 source trait labels; the dashboard groups traits into curated categories.
 
-## Deploy to GitHub Pages
+## Rebuilding the data
 
-1. Push this repository to GitHub.
-2. In **Settings → Pages**, set **Source** = **GitHub Actions**.
-3. Push to `main`. The workflow at
-   [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) will build
-   and publish the site to
-   `https://<your-user>.github.io/<repo-name>/`.
+The pipeline is in [`scripts/soy/`](scripts/soy) and runs top to bottom:
 
-The workflow automatically sets `VITE_BASE` to `/<repo-name>/` so asset paths
-and the SPA router work under a project-page sub-path. It also copies
-`dist/index.html` to `dist/404.html` so deep links survive a refresh.
+```sh
+python3 scripts/soy/build_records.py     # sources -> data/curated/loci.csv
+python3 scripts/soy/lift.py              # Wm82.a1 / a2 / ZH13 -> Wm82.a4
+python3 scripts/soy/analyses.py          # hotspots, meta-QTL, multi-trait loci
+python3 scripts/soy/export_site.py       # -> public/data/
+```
 
-> If you deploy to a **user/organisation** site (`<user>.github.io`), set
-> `VITE_BASE=/` in the workflow.
+Literature mining (Europe PMC search, full-text fetch, table extraction) is in
+the same folder. The papers and journal supplements it downloads are **not**
+kept in this repository: they are re-fetchable with the scripts, and are not
+ours to redistribute.
 
-## Custom domain
+## Deployment
 
-Add a file `public/CNAME` containing your domain (e.g. `wheatqtldb.org`). Set
-the matching DNS record (`CNAME` to `<user>.github.io`). Then set
-`VITE_BASE=/` in the workflow because custom domains serve from the root.
+1. In **Settings → Pages**, set **Source** = **GitHub Actions**.
+2. Push to `main`. [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)
+   builds the site and publishes it.
+
+The workflow sets `VITE_BASE` to `/<repo-name>/` so asset paths and the router
+work under a project-page sub-path, and copies `dist/index.html` to
+`dist/404.html` so deep links survive a refresh. Put a domain in `public/CNAME`
+to serve from `/` instead.
 
 ## Citing
 
-If you use this resource, please cite the original WheatQTLdb papers:
+Cite the original publication of any locus you use — it is on every record.
 
-- Singh, K., Saini, D.K., Saripalli, G. et al. *WheatQTLdb V2.0: a supplement
-  to the database for wheat QTL.* Mol Breeding 42, 56 (2022).
-  [doi:10.1007/s11032-022-01329-1](https://doi.org/10.1007/s11032-022-01329-1)
-- Singh K, Batra R, Sharma S, et al. *WheatQTLdb: a QTL database for wheat.*
-  Mol Genet Genomics 296, 1051–1056 (2021).
-  [doi:10.1007/s00438-021-01796-9](https://doi.org/10.1007/s00438-021-01796-9)
+For the resource itself: Sharma A, Lohani N. *SoybeanQTLdb: the mapped loci of
+soybean on one genome.* Manuscript in preparation.
 
-## Acknowledgements
+Sources: SoyBase (USDA-ARS) via the LegumeInfo datastore, SoyOmics, SSBP, and
+the publications listed on the Publications page. PGDD 2.0 for synteny and gene
+duplication.
 
-Original database conceived and curated by the Department of Genetics & Plant
-Breeding, **Ch. Charan Singh University, Meerut, India**, led by Prof. PK
-Gupta and team. V3.0 is an independent, community-driven modernisation; data
-remains the intellectual contribution of the original curators.
+## Licence
 
-## License
-
-[MIT](LICENSE) for the code. Data files retain the licensing of their
-original publications.
+MIT for the code. The curated data are released for research use; the
+underlying records belong to the studies cited.
