@@ -1,5 +1,6 @@
 import { ASSEMBLIES, DEFAULT_ASSEMBLY } from './assemblies'
 import { dataUrl } from './dataUrl'
+import { SPECIES } from './species'
 
 /**
  * Gene expression across soybean organs (scripts/soy/build_expression.py): Wm82.a4 atlas, 29 tissues.
@@ -56,7 +57,9 @@ function getJSON<T>(name: string): Promise<T> {
 
 export const exprMeta = () => getJSON<ExprMeta>('meta.json')
 
-export const CHROMOSOMES = Array.from({ length: 20 }, (_, i) => `Gm${String(i + 1).padStart(2, '0')}`)
+// The chromosomes this site's own species has, in the spelling its data files use. This was once
+// a hard-coded soybean list, which every ported site then showed as its own.
+export const CHROMOSOMES = SPECIES.chromosomes.map(String)
 
 export async function genesOn(chr: string): Promise<GeneExpr[]> {
   const [rows, meta] = await Promise.all([getJSON<Row[]>(`${chr}.json`), exprMeta()])

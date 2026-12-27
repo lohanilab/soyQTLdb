@@ -49,7 +49,7 @@ function Accumulation({ s }: { s: PanSummary }) {
         <text x={W - R} y={y(last.core_mean) - 8} fontSize="12" textAnchor="end" fill={GREEN}>core genes</text>
       </svg>
       <p className="text-xs text-wheat-500">
-        Mean over random genome orders, with the range shaded. The {s.n_genomes}th genome still adds about{' '}
+        Mean over random genome orders, with the range shaded. Adding the last of the {s.n_genomes} genomes still brings in about{' '}
         <strong className="font-semibold text-wheat-700">{fmt(slope)}</strong> pan-genes, so the pangenome is still
         open: more genomes would still find more genes.
       </p>

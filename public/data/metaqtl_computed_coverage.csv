@@ -1,0 +1,1166 @@
+trait,trait_ontology,records,studies,observations_placed,meta_qtl,reason_if_none
+Seed weight,,794,54,370,103,
+Seed oil,,407,50,283,80,
+Seed protein,,382,48,270,80,
+Soybean cyst nematode resistance,,327,46,191,42,
+plant height,,303,45,222,62,
+First flower,,223,24,137,30,
+Sudden death syndrome resistance,,215,29,105,27,
+Stearic content,,209,1,32,0,only 1 study has records for this trait
+Seed yield,,172,31,129,36,
+Sclerotinia stem rot (white mould) resistance,,171,7,92,15,
+Protein content,,171,2,56,2,
+Seed set,,169,7,85,18,
+Pod maturity,,165,30,119,26,
+Resistance to cyst nematode race 14,,160,1,81,0,only 1 study has records for this trait
+Palmitic content,,157,1,42,0,only 1 study has records for this trait
+Mottling score,,153,1,26,0,only 1 study has records for this trait
+Methionine content,,151,1,56,0,only 1 study has records for this trait
+Stem termination type,,142,2,30,1,
+Oleic content,,141,1,52,0,only 1 study has records for this trait
+Height,,135,2,32,2,
+Stem diameter,,134,1,54,0,only 1 study has records for this trait
+Seed coat luster,,133,2,18,1,
+Days to flower,,133,1,3,0,only 1 study has records for this trait
+Oil content,,131,2,57,3,
+Flowering date,,129,1,22,0,only 1 study has records for this trait
+Linolenic content,,128,1,45,0,only 1 study has records for this trait
+Iron efficiency,,124,6,57,19,
+Seed isoflavone,,121,11,92,19,
+Linoleic content,,116,1,47,0,only 1 study has records for this trait
+Resistance to cyst nematode race 3,,116,1,34,0,only 1 study has records for this trait
+Branch diameter,,113,1,51,0,only 1 study has records for this trait
+Arginine content,,113,1,34,0,only 1 study has records for this trait
+Pubescence density,,107,4,38,2,
+Maturity date,,96,2,30,2,
+Resistance sudden death syndrome,,96,1,30,0,only 1 study has records for this trait
+lodging,,95,24,69,11,
+Resistance to brown stem rot,,93,1,40,0,only 1 study has records for this trait
+Yield,,90,2,45,4,
+HSW,,87,5,75,11,
+Resistance to chlorosis,,84,1,37,0,only 1 study has records for this trait
+Leaflet shape,,80,4,52,8,
+Valine content,,80,1,38,0,only 1 study has records for this trait
+Pod number,,78,15,61,12,
+Seed glycitein,,77,11,72,15,
+RPL,,76,2,63,1,
+Leaflet width,,75,7,50,6,
+Leaflet length,,74,7,44,3,
+Seed genistein,,74,11,68,17,
+-log10(P) > 4 a If multiple SNPs were identified,,72,1,63,0,only 1 study has records for this trait
+Stem termination score,,70,1,17,0,only 1 study has records for this trait
+genome‐wide association (GWA) analyses,,69,1,65,0,only 1 study has records for this trait
+Resistance lodging,,69,1,30,0,only 1 study has records for this trait
+Resistance to cyst nematode race 5,,69,1,35,0,only 1 study has records for this trait
+Seed daidzein,,68,11,63,9,
+Internode length,,68,3,34,1,
+Canopy wilt,,65,4,42,10,
+Seed linolenic,,65,13,56,8,
+Phytophthora root and stem rot resistance,,65,11,55,14,
+SOC,,63,2,56,1,
+Fattyacids content,,63,1,30,0,only 1 study has records for this trait
+Early shattering score,,62,1,34,0,only 1 study has records for this trait
+CW scores averaged,,58,1,45,0,only 1 study has records for this trait
+Lysine content,,53,1,27,0,only 1 study has records for this trait
+PH,,52,9,49,9,
+Seed shape of glycine max,,52,1,34,0,only 1 study has records for this trait
+Seed long-chain fatty acid,,51,1,17,0,only 1 study has records for this trait
+SW,,50,7,44,4,
+QTL for SPC,,50,1,21,0,only 1 study has records for this trait
+six root-related traits at two growth stages,,49,1,38,0,only 1 study has records for this trait
+seed coat color,,48,9,32,4,
+SPC,,48,1,43,0,only 1 study has records for this trait
+stem rot disease resistance,,47,1,7,0,only 1 study has records for this trait
+OC,,45,2,40,1,
+Resistance to phytophthora rot race 1,,45,1,6,0,only 1 study has records for this trait
+averaged,,44,1,36,0,only 1 study has records for this trait
+Late shattering score,,44,1,18,0,only 1 study has records for this trait
+Reproductive stage length,,43,7,33,6,
+resistance to Phytophthora sojae isolate 40468,,43,1,24,0,only 1 study has records for this trait
+PC,,43,3,39,4,
+-log10(P) > 4 for the GWAS of canopy wilting aIf multiple SNPs were identified,,43,1,39,0,only 1 study has records for this trait
+Maturity group,,43,1,20,0,only 1 study has records for this trait
+Seed oleic,,41,10,36,3,
+Seed linoleic,,41,10,35,5,
+oil content of soybean and known QTLs overlapping with peak SNP,,41,1,36,0,only 1 study has records for this trait
+odds,,41,2,35,4,
+Seed length,,40,4,33,2,
+PH via mrMLM,,40,1,30,0,only 1 study has records for this trait
+Seed stearic,,39,10,33,4,
+protein and oil content under different planting densities,,38,1,27,0,only 1 study has records for this trait
+Seed palmitic,,37,10,33,5,
+Leaflet area,,37,8,33,5,
+seed coat deficiency (SCD),,37,1,19,0,only 1 study has records for this trait
+Node number,,36,8,26,3,
+Petureide content,,36,1,26,0,only 1 study has records for this trait
+Branching,,35,6,27,3,
+Days to flowering,,35,3,17,0,the studies do not map this trait to the same place
+Seed width (SW),,35,1,29,0,only 1 study has records for this trait
+NN via mrMLM,,34,1,24,0,only 1 study has records for this trait
+Flood tolerance,,33,5,31,1,
+ST,,33,4,23,0,the studies do not map this trait to the same place
+Seed length width ratio (SLW),,33,1,27,0,only 1 study has records for this trait
+Seed width,,32,3,27,1,
+Maturity,,32,2,27,3,
+tolerance to biomass reduction under SCN infestation,,32,1,26,0,only 1 study has records for this trait
+Soybean mosaic virus,,31,2,16,0,the studies do not map this trait to the same place
+soybean oil composition,,31,1,7,0,only 1 study has records for this trait
+essential amino acids,,30,1,10,0,only 1 study has records for this trait
+GR,,30,2,21,2,
+significant SNPs associated with dark green color index (DGCI),,30,1,28,0,only 1 study has records for this trait
+Seed length (SL),,30,1,28,0,only 1 study has records for this trait
+Isoleucine content,,30,1,11,0,only 1 study has records for this trait
+photochemical reflectance index (pri) value,,29,1,13,0,only 1 study has records for this trait
+QTN for flowering time (R1) and maturity (R7 and R8) detected,,29,1,24,0,only 1 study has records for this trait
+Seed sucrose,,28,4,23,1,
+Leaf carotenoid content,,28,1,14,0,only 1 study has records for this trait
+soybean cyst nematode damage,,28,3,16,1,
+protein and oil content,,28,1,11,0,only 1 study has records for this trait
+Linolenic,,28,1,14,0,only 1 study has records for this trait
+Cysteine content,,28,1,9,0,only 1 study has records for this trait
+Corn earworm,,27,5,23,3,
+Leaflet chlorophyll,,27,4,24,3,
+seed height,,27,3,17,1,
+Pod wall width,,27,1,21,0,only 1 study has records for this trait
+Frogeye leaf spot resistance (damaged leaf area),,27,1,0,0,only 1 study has records for this trait
+SA,,27,4,19,2,
+alkaline and salt tolerance traits,,27,1,24,0,only 1 study has records for this trait
+pod shattering tolerance,,27,1,8,0,only 1 study has records for this trait
+Seed thickness (ST),,27,1,24,0,only 1 study has records for this trait
+Pod dehiscence,,26,5,18,1,
+Genistein,,26,3,10,0,the studies do not map this trait to the same place
+alkaline and salt tolerance indices,,26,1,24,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 7,,26,1,4,0,only 1 study has records for this trait
+Reproductive period,,25,2,23,1,
+Seed amino acids,,24,1,9,0,only 1 study has records for this trait
+PPP,,24,2,23,0,the studies do not map this trait to the same place
+Grain Yield,,24,1,14,0,only 1 study has records for this trait
+QTL associated with plant height,,24,1,10,0,only 1 study has records for this trait
+quantitative trait locus (QTL),,24,1,17,0,only 1 study has records for this trait
+oil content and composition,,24,1,10,0,only 1 study has records for this trait
+seed thickness,,23,2,13,0,the studies do not map this trait to the same place
+Nodule number,,23,5,19,1,
+Salt tolerance,,23,9,13,2,
+"Seed tocopherol, gamma",,23,3,23,5,
+seed size traits,,23,2,15,1,
+DZI,,23,2,17,0,the studies do not map this trait to the same place
+GNI,,23,2,16,0,the studies do not map this trait to the same place
+Resistance to phytophthora rot race 17,,23,1,6,0,only 1 study has records for this trait
+R8 Full maturity,,22,6,15,1,
+Daidzein,,22,3,12,0,the studies do not map this trait to the same place
+RL,,22,1,11,0,only 1 study has records for this trait
+four-seed pod numbers detected by multiple methods or multiple environments,,22,1,18,0,only 1 study has records for this trait
+putative genes detected,,22,1,8,0,only 1 study has records for this trait
+AIL,,22,1,22,0,only 1 study has records for this trait
+OAC,,22,1,22,0,only 1 study has records for this trait
+Seed length thickness ratio (SLT),,22,1,21,0,only 1 study has records for this trait
+Flatness index (FI),,22,1,20,0,only 1 study has records for this trait
+"protein content over 4 years, chromosome (Chr",,22,1,21,0,only 1 study has records for this trait
+Brown stem rot resistance,,21,5,9,2,
+OA,,21,2,18,0,the studies do not map this trait to the same place
+the resistance of soybean to the FLS physiological Race 7,,21,1,15,0,only 1 study has records for this trait
+SDW-DTIv,,21,1,12,0,only 1 study has records for this trait
+Seed width thickness ratio (SWT),,21,1,19,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 25,,21,1,5,0,only 1 study has records for this trait
+MDZI,,20,2,18,0,the studies do not map this trait to the same place
+MGNI,,20,2,14,0,the studies do not map this trait to the same place
+Lodging and related traits,,20,1,3,0,only 1 study has records for this trait
+soybean for vine growth habit (VGH),,20,1,7,0,only 1 study has records for this trait
+"Root weight, dry, variable P",,19,2,9,0,the studies do not map this trait to the same place
+Seed Met,,19,5,18,4,
+seed volume,,19,3,11,0,the studies do not map this trait to the same place
+Photoperiod insensitivity,,19,3,12,1,
+hilum color,,19,3,11,1,
+Pod wall weight,,19,1,14,0,only 1 study has records for this trait
+branch number,,19,2,11,0,the studies do not map this trait to the same place
+ADZI,,19,2,17,0,the studies do not map this trait to the same place
+Root DM,,19,1,18,0,only 1 study has records for this trait
+LA,,19,2,12,1,
+CW,,19,1,9,0,only 1 study has records for this trait
+Leaf chlorophyll content undernon-SCN infestation,,19,1,18,0,only 1 study has records for this trait
+DMI_BLUP,,19,1,16,0,only 1 study has records for this trait
+Resistance to frogeye race 2,,19,1,8,0,only 1 study has records for this trait
+Al tolerance,,18,3,15,0,the studies do not map this trait to the same place
+Seed oligosaccharide,,18,2,13,0,the studies do not map this trait to the same place
+pubescence color,,18,3,7,2,
+plant severity score,,18,1,16,0,only 1 study has records for this trait
+WSL,,18,1,10,0,only 1 study has records for this trait
+NDVI,,18,1,15,0,only 1 study has records for this trait
+GNDVI,,18,1,12,0,only 1 study has records for this trait
+EC,,18,1,11,0,only 1 study has records for this trait
+GLE,,18,1,12,0,only 1 study has records for this trait
+Threonine content,,18,1,6,0,only 1 study has records for this trait
+Seed Cys,,17,5,16,2,
+Seed length to width ratio,,17,3,14,0,the studies do not map this trait to the same place
+"Shoot weight, dry",,17,6,16,1,
+Javanese root-knot nematode resistance,,17,3,6,1,
+flower color,,17,5,6,1,
+Days to maturity,,17,2,3,0,the studies do not map this trait to the same place
+resistance to the HG Type 0 and HG Type 1,,17,1,16,0,only 1 study has records for this trait
+GNE,,17,2,15,0,the studies do not map this trait to the same place
+AGNI,,17,2,15,0,the studies do not map this trait to the same place
+Shoot DM,,17,1,17,0,only 1 study has records for this trait
+Tot. Nod. DM,,17,1,15,0,only 1 study has records for this trait
+Mean Nod. DM,,17,1,16,0,only 1 study has records for this trait
+Lunasin_DF03,,17,1,15,0,only 1 study has records for this trait
+Lunasin_DF21,,17,1,16,0,only 1 study has records for this trait
+Seed protein content,,17,1,12,0,only 1 study has records for this trait
+paternal (Williams 82) genotype,,17,1,2,0,only 1 study has records for this trait
+Leucine content,,17,1,8,0,only 1 study has records for this trait
+Seed weight per plant,,16,5,15,0,the studies do not map this trait to the same place
+"Plant weight, dry, variable P",,16,2,11,0,the studies do not map this trait to the same place
+Seed agglutinin,,16,1,12,0,only 1 study has records for this trait
+Seed yield to Plant height ratio,,16,2,10,0,the studies do not map this trait to the same place
+Row spacing response,,16,1,15,0,only 1 study has records for this trait
+TI,,16,2,15,0,the studies do not map this trait to the same place
+main stem node rate,,16,1,13,0,only 1 study has records for this trait
+Shoot N Content,,16,1,14,0,only 1 study has records for this trait
+LNA,,16,2,7,0,the studies do not map this trait to the same place
+phenotypic variance explained by the QTL,,16,1,2,0,only 1 study has records for this trait
+NSR,,16,1,10,0,only 1 study has records for this trait
+DSF_19DT,,16,1,12,0,only 1 study has records for this trait
+δ-Tocopherol,,16,1,8,0,only 1 study has records for this trait
+VG and PH,,16,1,4,0,only 1 study has records for this trait
+Seed coat hardness,,15,2,10,1,
+"Leaflet weight, specific",,15,2,12,0,the studies do not map this trait to the same place
+"Seed tocopherol, total",,15,3,12,1,
+100-seed weight,,15,3,14,0,the studies do not map this trait to the same place
+target spot resistance with each of two C,,15,1,13,0,only 1 study has records for this trait
+DZE,,15,2,10,0,the studies do not map this trait to the same place
+Heterodera glycine (Hg) female index (FI) and cysts per gram root (CGR),,15,1,15,0,only 1 study has records for this trait
+the QTL for saponin contents detected,,15,1,7,0,only 1 study has records for this trait
+SYP,,15,2,14,0,the studies do not map this trait to the same place
+Decrease in chlorophyll content,,15,1,14,0,only 1 study has records for this trait
+KS4895 and Jackson which were evaluated at Pine Tree and Rohwer,,15,1,10,0,only 1 study has records for this trait
+QTL associated with soybean seed protein concentration,,15,1,7,0,only 1 study has records for this trait
+Peanut root-knot nematode,,14,2,4,0,the studies do not map this trait to the same place
+"Seed tocopherol, alpha",,14,3,13,3,
+Seed hardness,,14,2,11,0,the studies do not map this trait to the same place
+Seed coat cracking,,14,3,13,0,the studies do not map this trait to the same place
+Glycitein,,14,2,7,0,the studies do not map this trait to the same place
+multiple disease resistance,,14,1,10,0,only 1 study has records for this trait
+BN_mean,,14,1,7,0,only 1 study has records for this trait
+seed protein and oil content and mapped on chromosome 20,,14,1,0,0,only 1 study has records for this trait
+the genes and SNPs were based on the Glyma,,14,1,14,0,only 1 study has records for this trait
+SW N+,,14,1,13,0,only 1 study has records for this trait
+DF_BLUP,,14,1,11,0,only 1 study has records for this trait
+DF_19YC6,,14,1,10,0,only 1 study has records for this trait
+DPB_19JP,,14,1,11,0,only 1 study has records for this trait
+Lower leaflet aspect,,14,1,3,0,only 1 study has records for this trait
+Resistance to cyst nematode race 4,,14,1,8,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 4,,14,1,4,0,only 1 study has records for this trait
+Seed quality,,14,1,7,0,only 1 study has records for this trait
+Seed number,,13,5,8,0,the studies do not map this trait to the same place
+"Root nodule weight, dry",,13,3,10,0,the studies do not map this trait to the same place
+"Seed tocopherol, delta",,13,3,11,2,
+Pods per node,,13,3,10,3,
+Pod wall to Pod weight ratio,,13,1,11,0,only 1 study has records for this trait
+Seed oil plus protein,,13,1,10,0,only 1 study has records for this trait
+inoculated root rot score,,13,1,2,0,only 1 study has records for this trait
+NN,,13,3,11,1,
+PC of soybean and known QTL overlapped with peak SNP,,13,1,12,0,only 1 study has records for this trait
+PA,,13,2,7,1,
+SL,,13,3,13,1,
+QTLs associated with plant height,,13,1,10,0,only 1 study has records for this trait
+Leaf chlorophyll conent for SCN-infested plants,,13,1,12,0,only 1 study has records for this trait
+SLT,,13,2,13,0,the studies do not map this trait to the same place
+QTLs for seed shape and size traits,,13,1,7,0,only 1 study has records for this trait
+DPB_BLUP,,13,1,10,0,only 1 study has records for this trait
+total soluble sugar content identified by GWAS,,13,1,13,0,only 1 study has records for this trait
+Stachyose content,,13,1,6,0,only 1 study has records for this trait
+Shoot weight,,12,3,10,0,the studies do not map this trait to the same place
+"Shoot weight, dry, variable P",,12,2,5,0,the studies do not map this trait to the same place
+"Root length, primary",,12,5,11,3,
+"Nodule weight per plant, dry",,12,1,10,0,only 1 study has records for this trait
+Somatic emb per explant,,12,3,11,0,the studies do not map this trait to the same place
+"Leaflet shape, UV-B induced",,12,2,10,1,
+Flower number,,12,1,11,0,only 1 study has records for this trait
+Water use efficiency,,12,3,7,1,
+Oil Content-21,,12,1,11,0,only 1 study has records for this trait
+SNPs with high effect values,,12,1,11,0,only 1 study has records for this trait
+hypocotyl elongation (HE) trait,,12,1,11,0,only 1 study has records for this trait
+K,,12,1,9,0,only 1 study has records for this trait
+S,,12,1,9,0,only 1 study has records for this trait
+DMI_18YC,,12,1,11,0,only 1 study has records for this trait
+DPB_19YC6,,12,1,9,0,only 1 study has records for this trait
+Seed length to thickness ratio,,11,2,8,0,the studies do not map this trait to the same place
+"Root weight, dry",,11,4,10,1,
+Plant height to Lodging ratio,,11,2,8,2,
+Seed total isoflavone,,11,1,11,0,only 1 study has records for this trait
+MGLI,,11,2,10,0,the studies do not map this trait to the same place
+MLM,,11,1,11,0,only 1 study has records for this trait
+hundred-seed weight,,11,1,8,0,only 1 study has records for this trait
+Flowering time,,11,1,9,0,only 1 study has records for this trait
+SWPP and the evaluation of beneficial alleles,,11,1,11,0,only 1 study has records for this trait
+soybean and known QTL overlapped with peak SNP aE1: at Harbin,,11,1,11,0,only 1 study has records for this trait
+plant height detected by MCIM method,,11,1,7,0,only 1 study has records for this trait
+SDWM,,11,1,2,0,only 1 study has records for this trait
+Linoleic,,11,1,5,0,only 1 study has records for this trait
+DSF_19JP,,11,1,9,0,only 1 study has records for this trait
+two or more years,,11,1,5,0,only 1 study has records for this trait
+Resistance to northern stem canker,,11,1,1,0,only 1 study has records for this trait
+Seeds per plant,,10,3,6,0,the studies do not map this trait to the same place
+Plant P,,10,3,9,0,the studies do not map this trait to the same place
+Drought index,,10,1,9,0,only 1 study has records for this trait
+Seed glycinin plus beta-conglycinin,,10,1,9,0,only 1 study has records for this trait
+"Plant damage, UV-B induced",,10,2,8,1,
+"P use efficiency, variable P",,10,1,7,0,only 1 study has records for this trait
+Chlorimuron sensitivity,,10,1,6,0,only 1 study has records for this trait
+Canopy width,,10,2,6,0,the studies do not map this trait to the same place
+Total growth duration,,10,2,8,1,
+Leaflet ash,,10,1,7,0,only 1 study has records for this trait
+Tobacco ringspot virus,,10,1,2,0,only 1 study has records for this trait
+Whitefly resistance,,10,1,9,0,only 1 study has records for this trait
+reaction to tobacco ringspot virus infection,,10,1,2,0,only 1 study has records for this trait
+S/R ratio,,10,1,8,0,only 1 study has records for this trait
+SFW-DTIv,,10,1,5,0,only 1 study has records for this trait
+MD,,10,1,10,0,only 1 study has records for this trait
+RT-qPCR analysis,,10,1,8,0,only 1 study has records for this trait
+PDI,,10,1,8,0,only 1 study has records for this trait
+VER8,,10,2,10,1,
+100-seed weights (100SW),,10,1,7,0,only 1 study has records for this trait
+QTLs for plant height,,10,1,8,0,only 1 study has records for this trait
+QTL,,10,1,9,0,only 1 study has records for this trait
+SPP,,10,2,8,0,the studies do not map this trait to the same place
+DSF_BLUP,,10,1,7,0,only 1 study has records for this trait
+DSF_19YC6,,10,1,9,0,only 1 study has records for this trait
+Sucrose content,,10,1,5,0,only 1 study has records for this trait
+Seed Thr,,9,2,8,0,the studies do not map this trait to the same place
+Southern root-knot nematode,,9,2,4,0,the studies do not map this trait to the same place
+"Petiole color, UV-B induced",,9,1,7,0,only 1 study has records for this trait
+Seed abortion,,9,1,7,0,only 1 study has records for this trait
+"Plant height, variable P",,9,1,5,0,only 1 study has records for this trait
+"Stem shape, main",,9,1,3,0,only 1 study has records for this trait
+Iron deficiency chlorosis,,9,1,1,0,only 1 study has records for this trait
+leaf lamina pubescence density,,9,1,3,0,only 1 study has records for this trait
+populations grown,,9,1,7,0,only 1 study has records for this trait
+LNaK,,9,1,7,0,only 1 study has records for this trait
+BN.JZ.2020.Mean,,9,1,3,0,only 1 study has records for this trait
+Protein Content-21,,9,1,8,0,only 1 study has records for this trait
+Protein content-22,,9,1,9,0,only 1 study has records for this trait
+FD,,9,1,9,0,only 1 study has records for this trait
+NOSPP,,9,1,8,0,only 1 study has records for this trait
+significantly associated single‐nucleotide polymorphisms (SNPs) for seed yield,,9,1,7,0,only 1 study has records for this trait
+NMS,,9,1,9,0,only 1 study has records for this trait
+field and greenhouse screening,,9,1,8,0,only 1 study has records for this trait
+soybean FPH,,9,1,9,0,only 1 study has records for this trait
+LAC,,9,1,9,0,only 1 study has records for this trait
+PFW,,9,1,9,0,only 1 study has records for this trait
+normalized decrease,,9,1,9,0,only 1 study has records for this trait
+NSW,,9,1,8,0,only 1 study has records for this trait
+partial resistance to sclerotinia stem rot (SSR) identified by mrMLM model,,9,1,9,0,only 1 study has records for this trait
+100-SW,,9,1,9,0,only 1 study has records for this trait
+DMI_19DT,,9,1,5,0,only 1 study has records for this trait
+DMI_19YC7,,9,1,6,0,only 1 study has records for this trait
+DPB_19YC7,,9,1,9,0,only 1 study has records for this trait
+DSF_18YC,,9,1,8,0,only 1 study has records for this trait
+Leaflet shape of glycine soja,,9,1,1,0,only 1 study has records for this trait
+Japanese beetle resistance,,8,1,7,0,only 1 study has records for this trait
+Nodule size,,8,1,7,0,only 1 study has records for this trait
+"Seed conglycinin, beta",,8,2,8,0,the studies do not map this trait to the same place
+"Chlorosis, leaflet UV-B induced",,8,2,6,1,
+"P concentration, variable P",,8,1,7,0,only 1 study has records for this trait
+"Neutral detergent fiber, R6",,8,1,5,0,only 1 study has records for this trait
+Bean pyralid,,8,1,8,0,only 1 study has records for this trait
+"Stem strength, main",,8,1,7,0,only 1 study has records for this trait
+linoleic acid content,,8,1,3,0,only 1 study has records for this trait
+ratio of four seed per pod,,8,1,8,0,only 1 study has records for this trait
+GLI,,8,2,8,0,the studies do not map this trait to the same place
+DS,,8,2,8,1,
+LSS,,8,1,7,0,only 1 study has records for this trait
+LSC,,8,1,5,0,only 1 study has records for this trait
+Protein Content-20,,8,1,8,0,only 1 study has records for this trait
+100 Seed wt-20,,8,1,8,0,only 1 study has records for this trait
+nCT,,8,1,6,0,only 1 study has records for this trait
+NLA,,8,1,8,0,only 1 study has records for this trait
+NSP,,8,2,8,1,
+TSW,,8,2,8,0,the studies do not map this trait to the same place
+the defense response at fdr p-value <0,,8,1,6,0,only 1 study has records for this trait
+USDA94-type,,8,1,6,0,only 1 study has records for this trait
+NNMS,,8,1,5,0,only 1 study has records for this trait
+SLW,,8,2,7,0,the studies do not map this trait to the same place
+SWT,,8,2,8,0,the studies do not map this trait to the same place
+Ca,,8,1,7,0,only 1 study has records for this trait
+DF_19DT,,8,1,6,0,only 1 study has records for this trait
+DF_19JP,,8,1,6,0,only 1 study has records for this trait
+DPB_18JP,,8,1,7,0,only 1 study has records for this trait
+DPB_18YC,,8,1,7,0,only 1 study has records for this trait
+RLS,,8,1,8,0,only 1 study has records for this trait
+LSUP,,8,1,7,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 10,,8,1,1,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 12,,8,1,5,0,only 1 study has records for this trait
+Seed Met plus Cys,,7,3,7,0,the studies do not map this trait to the same place
+Hypocotyl length,,7,3,6,1,
+Seed yield to weight ratio,,7,1,5,0,only 1 study has records for this trait
+Seed N at R7,,7,1,6,0,only 1 study has records for this trait
+Seed N at R5,,7,1,6,0,only 1 study has records for this trait
+Seed Glu,,7,1,7,0,only 1 study has records for this trait
+Seed Leu,,7,1,7,0,only 1 study has records for this trait
+"Acid phosphatase activity, variable P",,7,1,5,0,only 1 study has records for this trait
+"Crude protein, R6",,7,1,6,0,only 1 study has records for this trait
+Soybean aphid resistance (Rag),,7,3,7,1,
+Seed starch,,7,1,7,0,only 1 study has records for this trait
+"Foxglove aphid, primary damage, choice",,7,1,4,0,only 1 study has records for this trait
+fat and essential oil content,,7,2,6,0,the studies do not map this trait to the same place
+lesion length,,7,1,5,0,only 1 study has records for this trait
+ratio of fa18 and fa16,,7,1,3,0,only 1 study has records for this trait
+l tyr content,,7,1,6,0,only 1 study has records for this trait
+SWPP,,7,2,7,0,the studies do not map this trait to the same place
+disease incidence identified by a FarmCPU model [threshold: −Log10 (P) ≥ 3,,7,1,6,0,only 1 study has records for this trait
+CC,,7,1,5,0,only 1 study has records for this trait
+BIN.JZ.2020.Mean,,7,1,2,0,only 1 study has records for this trait
+Seed Germination (NA-14),,7,1,2,0,only 1 study has records for this trait
+candidate genes,,7,1,7,0,only 1 study has records for this trait
+salt tolerance identified by GWAS,,7,1,7,0,only 1 study has records for this trait
+VER2,,7,2,7,0,the studies do not map this trait to the same place
+IDC,,7,1,7,0,only 1 study has records for this trait
+Pucbescence color,,7,1,2,0,only 1 study has records for this trait
+loci associated with seed coat color identified via association mapping,,7,1,7,0,only 1 study has records for this trait
+R1_HA_2012,,7,1,7,0,only 1 study has records for this trait
+ST-GP,,7,1,6,0,only 1 study has records for this trait
+ST-GR,,7,1,6,0,only 1 study has records for this trait
+QTLs associated with protein and oil contents,,7,1,6,0,only 1 study has records for this trait
+DF_19YC7,,7,1,5,0,only 1 study has records for this trait
+DMI_19YC6,,7,1,6,0,only 1 study has records for this trait
+DPB_19DT,,7,1,5,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 3,,7,1,5,0,only 1 study has records for this trait
+Resistance to soybean mosaic virus strain G1,,7,1,1,0,only 1 study has records for this trait
+Seed phytate,,6,3,6,2,
+Root area,,6,3,6,0,the studies do not map this trait to the same place
+Seed width to thickness ratio,,6,1,6,0,only 1 study has records for this trait
+"Root density, lateral",,6,3,6,0,the studies do not map this trait to the same place
+Seed winter hardiness,,6,1,3,0,only 1 study has records for this trait
+"Stem weight, dry",,6,1,5,0,only 1 study has records for this trait
+"Root nodule number, big",,6,1,3,0,only 1 study has records for this trait
+Seed glycinin,,6,2,6,0,the studies do not map this trait to the same place
+Seed glycinin to beta-conglycinin ratio,,6,1,6,0,only 1 study has records for this trait
+Seed Ser,,6,1,1,0,only 1 study has records for this trait
+Seed Ala,,6,1,6,0,only 1 study has records for this trait
+Seed Phe,,6,1,5,0,only 1 study has records for this trait
+Seed Trp,,6,1,5,0,only 1 study has records for this trait
+"Plant weight, dry",,6,1,6,0,only 1 study has records for this trait
+"P aquisition efficiency, variable P",,6,1,5,0,only 1 study has records for this trait
+Phomopsis seed decay,,6,2,3,0,the studies do not map this trait to the same place
+Rhizoctonia root and hypocotyl rot,,6,1,3,0,only 1 study has records for this trait
+SDS root retention,,6,1,0,0,only 1 study has records for this trait
+fa18 content,,6,1,3,0,only 1 study has records for this trait
+fa18 ratio,,6,1,3,0,only 1 study has records for this trait
+l ser content,,6,1,6,0,only 1 study has records for this trait
+total aa subgroup 2 content,,6,1,6,0,only 1 study has records for this trait
+Cys,,6,2,6,0,the studies do not map this trait to the same place
+HGW,,6,1,6,0,only 1 study has records for this trait
+TY,,6,1,6,0,only 1 study has records for this trait
+LCaC,,6,1,4,0,only 1 study has records for this trait
+Met,,6,2,6,0,the studies do not map this trait to the same place
+100 Seed wt-21,,6,1,6,0,only 1 study has records for this trait
+SVI-II (NA-14),,6,1,3,0,only 1 study has records for this trait
+RVI-II (NA-14),,6,1,3,0,only 1 study has records for this trait
+DtF,,6,1,6,0,only 1 study has records for this trait
+SV,,6,1,4,0,only 1 study has records for this trait
+PR to SBR identified by FarmCPU,,6,1,6,0,only 1 study has records for this trait
+SPAD AUC N−,,6,1,6,0,only 1 study has records for this trait
+YP,,6,2,6,1,
+R2R4,,6,1,6,0,only 1 study has records for this trait
+USDA110-type,,6,1,4,0,only 1 study has records for this trait
+R1_HRB_2012,,6,1,6,0,only 1 study has records for this trait
+Seed weighta,,6,1,5,0,only 1 study has records for this trait
+ST-IR,,6,1,3,0,only 1 study has records for this trait
+p < 0,,6,1,6,0,only 1 study has records for this trait
+P,,6,1,4,0,only 1 study has records for this trait
+Cys/Met/Cys + Met,,6,1,5,0,only 1 study has records for this trait
+Cys + Met,,6,1,6,0,only 1 study has records for this trait
+DF_18JP,,6,1,4,0,only 1 study has records for this trait
+DF_18YC,,6,1,6,0,only 1 study has records for this trait
+Total-Tocopherols,,6,1,5,0,only 1 study has records for this trait
+the studied traits,,6,1,6,0,only 1 study has records for this trait
+Tryptophan content,,6,1,5,0,only 1 study has records for this trait
+Plant weight,,5,2,5,0,the studies do not map this trait to the same place
+Seed Lys,,5,2,4,0,the studies do not map this trait to the same place
+Root morphology,,5,1,5,0,only 1 study has records for this trait
+Fusarium lesion length,,5,1,5,0,only 1 study has records for this trait
+Common cutworm,,5,2,5,1,
+Root length,,5,2,4,0,the studies do not map this trait to the same place
+"Stem length, main",,5,1,4,0,only 1 study has records for this trait
+Root volume,,5,2,5,0,the studies do not map this trait to the same place
+Carbon isotope discrimination,,5,1,5,0,only 1 study has records for this trait
+Seed Tyr,,5,1,4,0,only 1 study has records for this trait
+Seed Gly,,5,1,4,0,only 1 study has records for this trait
+Seed Ile,,5,1,5,0,only 1 study has records for this trait
+P use efficiency,,5,1,5,0,only 1 study has records for this trait
+"Seed, beginning",,5,3,3,0,the studies do not map this trait to the same place
+Seed width to height ratio,,5,1,2,0,only 1 study has records for this trait
+"Branch number, main stem",,5,1,1,0,only 1 study has records for this trait
+"Pod maturity, beginning",,5,1,5,0,only 1 study has records for this trait
+"Pod, beginning",,5,1,5,0,only 1 study has records for this trait
+seed yield trait,,5,1,2,0,only 1 study has records for this trait
+leaf shape,,5,1,5,0,only 1 study has records for this trait
+number of four seed per pod,,5,1,5,0,only 1 study has records for this trait
+fa16 ratio,,5,1,2,0,only 1 study has records for this trait
+l glu(gln) content,,5,1,5,0,only 1 study has records for this trait
+Aglycone,,5,1,2,0,only 1 study has records for this trait
+Total seed isoflavones,,5,1,2,0,only 1 study has records for this trait
+Ala,,5,2,5,0,the studies do not map this trait to the same place
+Lys,,5,1,5,0,only 1 study has records for this trait
+Pod-filling,,5,1,3,0,only 1 study has records for this trait
+CLB severity identified by a FarmCPU model [threshold: −Log10 (P) ≥ 3,,5,1,5,0,only 1 study has records for this trait
+ten SNPs with LOD (-log(P-value)) greater than 5,,5,1,5,0,only 1 study has records for this trait
+N/R ratio,,5,1,5,0,only 1 study has records for this trait
+main stem node number,,5,1,4,0,only 1 study has records for this trait
+Oil Content-20,,5,1,5,0,only 1 study has records for this trait
+Oil content-22,,5,1,5,0,only 1 study has records for this trait
+RVI-I (NA-12),,5,1,3,0,only 1 study has records for this trait
+Shattering,,5,1,2,0,only 1 study has records for this trait
+DtM,,5,1,5,0,only 1 study has records for this trait
+RGE,,5,1,4,0,only 1 study has records for this trait
+RPHt,,5,1,3,0,only 1 study has records for this trait
+DI(P1),,5,1,5,0,only 1 study has records for this trait
+15,,5,1,5,0,only 1 study has records for this trait
+ST-GRc,,5,1,2,0,only 1 study has records for this trait
+U-type,,5,1,5,0,only 1 study has records for this trait
+R1_HA_2011,,5,1,5,0,only 1 study has records for this trait
+SDW,,5,1,5,0,only 1 study has records for this trait
+A,,5,1,5,0,only 1 study has records for this trait
+seed coat cracking rate detected,,5,1,2,0,only 1 study has records for this trait
+Oleic,,5,1,3,0,only 1 study has records for this trait
+Palmitic,,5,1,5,0,only 1 study has records for this trait
+Stearic,,5,1,3,0,only 1 study has records for this trait
+additive QTLs for SCN resistance detected,,5,1,3,0,only 1 study has records for this trait
+resistance to soybean rust,,5,1,5,0,only 1 study has records for this trait
+"PPP, SPP",,5,1,5,0,only 1 study has records for this trait
+Resistance to bacterial pustule,,5,1,4,0,only 1 study has records for this trait
+Resistance to cyst nematode race 1,,5,1,5,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 5,,5,1,4,0,only 1 study has records for this trait
+Resistance to velvetbean caterpillar,,5,1,5,0,only 1 study has records for this trait
+Seed fill,,4,3,2,0,the studies do not map this trait to the same place
+Pod weight,,4,2,4,0,the studies do not map this trait to the same place
+Root weight,,4,2,3,0,the studies do not map this trait to the same place
+"Seeds per plant, variable P",,4,1,2,0,only 1 study has records for this trait
+"Seed weight per plant, variable P",,4,1,3,0,only 1 study has records for this trait
+Drought tolerance,,4,1,4,0,only 1 study has records for this trait
+Seed viability,,4,1,4,0,only 1 study has records for this trait
+"Shoot weight, fresh",,4,1,4,0,only 1 study has records for this trait
+"Necrosis, root Mn induced",,4,1,4,0,only 1 study has records for this trait
+"Leaf Damage, ozone, 5th trifoliate leaf",,4,1,4,0,only 1 study has records for this trait
+Root diameter,,4,1,2,0,only 1 study has records for this trait
+Root diameter change,,4,1,4,0,only 1 study has records for this trait
+pH sensitivity,,4,1,1,0,only 1 study has records for this trait
+Flower form,,4,1,4,0,only 1 study has records for this trait
+Chlorophyll flourescence TRo/ABS,,4,1,3,0,only 1 study has records for this trait
+Seed acidic fraction,,4,1,4,0,only 1 study has records for this trait
+Seed Val,,4,1,3,0,only 1 study has records for this trait
+Seed Pro,,4,1,2,0,only 1 study has records for this trait
+Seed Asp,,4,1,4,0,only 1 study has records for this trait
+Asian Soybean Rust,,4,1,4,0,only 1 study has records for this trait
+Sprout yield,,4,1,2,0,only 1 study has records for this trait
+Flooding yield index,,4,1,3,0,only 1 study has records for this trait
+Seed calcium,,4,1,3,0,only 1 study has records for this trait
+Vegetative period,,4,1,4,0,only 1 study has records for this trait
+Interbranch length,,4,1,4,0,only 1 study has records for this trait
+Seed alpha-linolenic acid,,4,1,2,0,only 1 study has records for this trait
+pod shattering,,4,1,1,0,only 1 study has records for this trait
+plant wilt score,,4,1,4,0,only 1 study has records for this trait
+oleic acid content,,4,1,3,0,only 1 study has records for this trait
+alpha-linolenic acid content,,4,1,2,0,only 1 study has records for this trait
+full bloom date,,4,1,4,0,only 1 study has records for this trait
+number of one seed per pod,,4,1,3,0,only 1 study has records for this trait
+fa18:3 content,,4,1,2,0,only 1 study has records for this trait
+Daidzin,,4,1,2,0,only 1 study has records for this trait
+Genistin,,4,1,3,0,only 1 study has records for this trait
+Glucoside,,4,1,2,0,only 1 study has records for this trait
+Arg,,4,2,4,0,the studies do not map this trait to the same place
+SDPP,,4,1,4,0,only 1 study has records for this trait
+high protein identified,,4,1,3,0,only 1 study has records for this trait
+Sucrose,,4,1,4,0,only 1 study has records for this trait
+LCC,,4,1,3,0,only 1 study has records for this trait
+the sucrose content,,4,1,4,0,only 1 study has records for this trait
+"the GmLHCA4a, GmPRR1a, and GmMDE04 genes",,4,1,2,0,only 1 study has records for this trait
+BL_mean,,4,1,1,0,only 1 study has records for this trait
+100 Seed wt-22,,4,1,4,0,only 1 study has records for this trait
+PH-DTIv,,4,1,3,0,only 1 study has records for this trait
+lodging angle,,4,1,2,0,only 1 study has records for this trait
+Oil content (g kg−1),,4,1,4,0,only 1 study has records for this trait
+Lodging score (1–5),,4,1,4,0,only 1 study has records for this trait
+AUDPC,,4,1,4,0,only 1 study has records for this trait
+frogeye leaf spot resistance,,4,1,4,0,only 1 study has records for this trait
+"QTLs for pod dehiscence, hard seededness and seed weight",,4,1,3,0,only 1 study has records for this trait
+DX(P1),,4,1,4,0,only 1 study has records for this trait
+DX(P2),,4,1,4,0,only 1 study has records for this trait
+6,,4,1,4,0,only 1 study has records for this trait
+9,,4,1,4,0,only 1 study has records for this trait
+11,,4,1,4,0,only 1 study has records for this trait
+12,,4,1,4,0,only 1 study has records for this trait
+16,,4,1,4,0,only 1 study has records for this trait
+64,,4,1,3,0,only 1 study has records for this trait
+72,,4,1,4,0,only 1 study has records for this trait
+75,,4,1,4,0,only 1 study has records for this trait
+78,,4,1,4,0,only 1 study has records for this trait
+ST-IRa,,4,1,2,0,only 1 study has records for this trait
+R4R8,,4,1,4,0,only 1 study has records for this trait
+U-type-type,,4,1,4,0,only 1 study has records for this trait
+R1_GZL_2011,,4,1,4,0,only 1 study has records for this trait
+R1_JN_2011,,4,1,4,0,only 1 study has records for this trait
+ST-GI,,4,1,2,0,only 1 study has records for this trait
+branch numbers,,4,1,4,0,only 1 study has records for this trait
+SFW,,4,1,4,0,only 1 study has records for this trait
+Maturity-OHW14-MLMM,,4,1,4,0,only 1 study has records for this trait
+IN,,4,1,3,0,only 1 study has records for this trait
+NPH,,4,1,4,0,only 1 study has records for this trait
+seed weight or sucrose concentration,,4,1,2,0,only 1 study has records for this trait
+Cys/Cys + Met,,4,1,4,0,only 1 study has records for this trait
+DSF_18JP,,4,1,4,0,only 1 study has records for this trait
+DSF_19YC7,,4,1,3,0,only 1 study has records for this trait
+Total-Toopherol,,4,1,4,0,only 1 study has records for this trait
+LSDOWN,,4,1,4,0,only 1 study has records for this trait
+ESP-related QTLs,,4,1,3,0,only 1 study has records for this trait
+Pod length,,4,1,4,0,only 1 study has records for this trait
+Resistance to soybean looper,,4,1,2,0,only 1 study has records for this trait
+"Stem diameter, main",,3,2,1,0,the studies do not map this trait to the same place
+Canopy height,,3,2,3,0,the studies do not map this trait to the same place
+"Root length, variable P",,3,1,2,0,only 1 study has records for this trait
+"Root area, variable P",,3,1,2,0,only 1 study has records for this trait
+"Shoot P, variable P",,3,1,3,0,only 1 study has records for this trait
+Shoot P,,3,1,3,0,only 1 study has records for this trait
+Root to Shoot weight ratio,,3,2,3,0,the studies do not map this trait to the same place
+Pod borer,,3,1,2,0,only 1 study has records for this trait
+"Nodule weight, dry",,3,1,3,0,only 1 study has records for this trait
+Shoot fresh to dry weight ratio,,3,1,3,0,only 1 study has records for this trait
+Hypocotyl weight,,3,1,3,0,only 1 study has records for this trait
+Chlorophyll flourescence ETo/TRo,,3,1,3,0,only 1 study has records for this trait
+Chlorophyll flourescence PIabs,,3,1,3,0,only 1 study has records for this trait
+Seed height to width ratio,,3,1,3,0,only 1 study has records for this trait
+Fusarium root rot,,3,1,3,0,only 1 study has records for this trait
+Seed N at R6,,3,1,2,0,only 1 study has records for this trait
+Seed oil to protein ratio,,3,2,1,0,the studies do not map this trait to the same place
+"Crude fat, R6",,3,1,2,0,only 1 study has records for this trait
+"Foxglove aphid, primary damage, no choice",,3,1,2,0,only 1 study has records for this trait
+"Foxglove aphid, total damage, choice",,3,1,2,0,only 1 study has records for this trait
+Reproductive to vegetative period ratio,,3,1,3,0,only 1 study has records for this trait
+total seed number,,3,1,1,0,only 1 study has records for this trait
+stearic acid content,,3,1,2,0,only 1 study has records for this trait
+beginning bloom date,,3,1,3,0,only 1 study has records for this trait
+stem shape,,3,1,3,0,only 1 study has records for this trait
+branch shape,,3,1,3,0,only 1 study has records for this trait
+number of three seed per pod,,3,1,2,0,only 1 study has records for this trait
+ratio of two seed per pod,,3,1,2,0,only 1 study has records for this trait
+l thr content,,3,1,3,0,only 1 study has records for this trait
+Glycitin,,3,1,1,0,only 1 study has records for this trait
+Pro,,3,1,3,0,only 1 study has records for this trait
+Ser,,3,2,3,0,the studies do not map this trait to the same place
+Maturity (greenhouse),,3,1,1,0,only 1 study has records for this trait
+ER,,3,1,3,0,only 1 study has records for this trait
+SR,,3,1,3,0,only 1 study has records for this trait
+AD_D2,,3,1,3,0,only 1 study has records for this trait
+LAD_COM,,3,1,3,0,only 1 study has records for this trait
+Glu/(Arg+His),,3,1,3,0,only 1 study has records for this trait
+Ala/(Leu+Val),,3,1,2,0,only 1 study has records for this trait
+BIL_mean,,3,1,2,0,only 1 study has records for this trait
+BL.JZ.2020.Mean,,3,1,1,0,only 1 study has records for this trait
+Seed Germination (NA-12),,3,1,1,0,only 1 study has records for this trait
+SVI-I (NA-14),,3,1,3,0,only 1 study has records for this trait
+RVI-II (AA-19),,3,1,2,0,only 1 study has records for this trait
+RVI-II (AA-21),,3,1,1,0,only 1 study has records for this trait
+RVI-II (NA-12),,3,1,1,0,only 1 study has records for this trait
+LA-DTIv,,3,1,2,0,only 1 study has records for this trait
+significant marker‐trait associations identified,,3,1,3,0,only 1 study has records for this trait
+Protein content (g kg−1),,3,1,3,0,only 1 study has records for this trait
+NDRE,,3,1,2,0,only 1 study has records for this trait
+QTL resistance to Rotylenchulus reniformis (RN) mapped on chromosomes,,3,1,3,0,only 1 study has records for this trait
+loci identified,,3,1,3,0,only 1 study has records for this trait
+Candidate Gene Analysis,,3,1,3,0,only 1 study has records for this trait
+RGR,,3,1,3,0,only 1 study has records for this trait
+RPPC,,3,1,2,0,only 1 study has records for this trait
+FT,,3,1,3,0,only 1 study has records for this trait
+1,,3,1,3,0,only 1 study has records for this trait
+2,,3,1,3,0,only 1 study has records for this trait
+4,,3,1,3,0,only 1 study has records for this trait
+5,,3,1,3,0,only 1 study has records for this trait
+28,,3,1,3,0,only 1 study has records for this trait
+30,,3,1,3,0,only 1 study has records for this trait
+31,,3,1,3,0,only 1 study has records for this trait
+32,,3,1,3,0,only 1 study has records for this trait
+33,,3,1,3,0,only 1 study has records for this trait
+36,,3,1,3,0,only 1 study has records for this trait
+39,,3,1,3,0,only 1 study has records for this trait
+40,,3,1,3,0,only 1 study has records for this trait
+41,,3,1,3,0,only 1 study has records for this trait
+44,,3,1,3,0,only 1 study has records for this trait
+45,,3,1,3,0,only 1 study has records for this trait
+48,,3,1,3,0,only 1 study has records for this trait
+49,,3,1,3,0,only 1 study has records for this trait
+50,,3,1,3,0,only 1 study has records for this trait
+51,,3,1,3,0,only 1 study has records for this trait
+54,,3,1,3,0,only 1 study has records for this trait
+66,,3,1,2,0,only 1 study has records for this trait
+67,,3,1,3,0,only 1 study has records for this trait
+69,,3,1,3,0,only 1 study has records for this trait
+70,,3,1,3,0,only 1 study has records for this trait
+77,,3,1,3,0,only 1 study has records for this trait
+a genome-wide association study (GWAS) for seed oil content,,3,1,3,0,only 1 study has records for this trait
+R2R8,,3,1,3,0,only 1 study has records for this trait
+QTLs linked to P,,3,1,3,0,only 1 study has records for this trait
+R8_HA_2011,,3,1,3,0,only 1 study has records for this trait
+R1_JN_2012,,3,1,3,0,only 1 study has records for this trait
+R1_HRB_2011,,3,1,2,0,only 1 study has records for this trait
+R1_MDJ_2012,,3,1,3,0,only 1 study has records for this trait
+R1_NJ_2011,,3,1,3,0,only 1 study has records for this trait
+HG 2.5.7 SCN resistance,,3,1,3,0,only 1 study has records for this trait
+Met-OHC15,,3,1,3,0,only 1 study has records for this trait
+Met-ALL,,3,1,3,0,only 1 study has records for this trait
+Met-OHC15-MLMM,,3,1,3,0,only 1 study has records for this trait
+NRW,,3,1,3,0,only 1 study has records for this trait
+the QTL identified for primary root length (PRL),,3,1,2,0,only 1 study has records for this trait
+FI,,3,1,3,0,only 1 study has records for this trait
+DLC,,3,1,3,0,only 1 study has records for this trait
+DMI_18JP,,3,1,2,0,only 1 study has records for this trait
+DMI_19JP,,3,1,2,0,only 1 study has records for this trait
+Fe Content,,3,1,2,0,only 1 study has records for this trait
+Iodinenum content,,3,1,3,0,only 1 study has records for this trait
+Lower leaflet area,,3,1,3,0,only 1 study has records for this trait
+Resistance to mexican bean beetle damage,,3,1,1,0,only 1 study has records for this trait
+Resistance to phytophthora rot race 30T,,3,1,1,0,only 1 study has records for this trait
+Net photosyn rate,,2,1,2,0,only 1 study has records for this trait
+"Root P, variable P",,2,1,2,0,only 1 study has records for this trait
+"Plant P, variable P",,2,1,2,0,only 1 study has records for this trait
+Root P,,2,1,2,0,only 1 study has records for this trait
+"Root width, primary",,2,2,2,0,the studies do not map this trait to the same place
+Seed fragrance,,2,2,2,1,
+"Root weight, fresh",,2,1,1,0,only 1 study has records for this trait
+"Leaflet trigonelline, fresh",,2,1,2,0,only 1 study has records for this trait
+"Leaflet trigonelline, dry",,2,1,2,0,only 1 study has records for this trait
+"Chlorosis, leaflet Mn induced",,2,1,2,0,only 1 study has records for this trait
+"Leaf Damage, ozone, 3rd-5th trifoliate leaves",,2,1,2,0,only 1 study has records for this trait
+"Leaf Damage, ozone, 6th trifoliate leaf",,2,1,2,0,only 1 study has records for this trait
+Pubescence length,,2,1,2,0,only 1 study has records for this trait
+Seed cadmium,,2,2,2,0,the studies do not map this trait to the same place
+Root length development,,2,1,1,0,only 1 study has records for this trait
+Root area development,,2,1,1,0,only 1 study has records for this trait
+"Root nodule number, small + Rhizobia",,2,1,1,0,only 1 study has records for this trait
+"Root area, fine - Rhizobia",,2,1,2,0,only 1 study has records for this trait
+"Root area, medium",,2,1,2,0,only 1 study has records for this trait
+"Root volume, medium",,2,1,2,0,only 1 study has records for this trait
+Leaflet P,,2,1,2,0,only 1 study has records for this trait
+Chlorophyll flourescence REo/Eto,,2,1,2,0,only 1 study has records for this trait
+Chlorophyll flourescence ABS/RC,,2,1,2,0,only 1 study has records for this trait
+Seed palmitic plus stearic,,2,1,2,0,only 1 study has records for this trait
+Seed arabinose plus galactose,,2,1,2,0,only 1 study has records for this trait
+Seed basic fraction,,2,1,2,0,only 1 study has records for this trait
+"Acid detergent fiber, R6",,2,1,2,0,only 1 study has records for this trait
+Somatic embryogenesis,,2,1,2,0,only 1 study has records for this trait
+"Seedling, abnormal",,2,1,0,0,only 1 study has records for this trait
+"Foxglove aphid, total damage, no choice",,2,1,1,0,only 1 study has records for this trait
+Seed nickel,,2,1,2,0,only 1 study has records for this trait
+SDS dry matter retention,,2,1,0,0,only 1 study has records for this trait
+soybean leaflet shape trait,,2,1,1,0,only 1 study has records for this trait
+soybean pubescence color trait,,2,1,2,0,only 1 study has records for this trait
+seed palmitic acid content,,2,1,2,0,only 1 study has records for this trait
+pod maturity date,,2,1,2,0,only 1 study has records for this trait
+reproduction stage length,,2,1,2,0,only 1 study has records for this trait
+stem node number,,2,1,2,0,only 1 study has records for this trait
+ratio of one seed per pod,,2,1,2,0,only 1 study has records for this trait
+ratio of three seed per pod,,2,1,1,0,only 1 study has records for this trait
+stem pod density,,2,1,2,0,only 1 study has records for this trait
+ratio of fa18:3 and fa18:2,,2,1,2,0,only 1 study has records for this trait
+ratio of sfa and usfa,,2,1,1,0,only 1 study has records for this trait
+Seed protein plus oil,,2,1,2,0,only 1 study has records for this trait
+Asp,,2,1,2,0,only 1 study has records for this trait
+Glu,,2,1,2,0,only 1 study has records for this trait
+Gly,,2,1,2,0,only 1 study has records for this trait
+His,,2,2,2,0,the studies do not map this trait to the same place
+Leu,,2,1,2,0,only 1 study has records for this trait
+Thr,,2,1,2,0,only 1 study has records for this trait
+GH,,2,1,2,0,only 1 study has records for this trait
+LL,,2,1,2,0,only 1 study has records for this trait
+Stachyose,,2,1,2,0,only 1 study has records for this trait
+significant SNPs detected by different statistic models,,2,1,2,0,only 1 study has records for this trait
+protein and sucrose content,,2,1,2,0,only 1 study has records for this trait
+LAD_D2,,2,1,2,0,only 1 study has records for this trait
+AD_COM,,2,1,2,0,only 1 study has records for this trait
+LPC,,2,1,2,0,only 1 study has records for this trait
+Lan,,2,1,2,0,only 1 study has records for this trait
+Hpro,,2,1,2,0,only 1 study has records for this trait
+Alys/Met,,2,1,2,0,only 1 study has records for this trait
+Lys/(Ile+Thr),,2,1,2,0,only 1 study has records for this trait
+Alys/Ile,,2,1,1,0,only 1 study has records for this trait
+Lan/Ser_Total,,2,1,2,0,only 1 study has records for this trait
+(Gly+Ala)/(Group 1+Group 2),,2,1,2,0,only 1 study has records for this trait
+(Gly+Ala)/Group 1,,2,1,2,0,only 1 study has records for this trait
+Ile+Tyr (=Group 2),,2,1,2,0,only 1 study has records for this trait
+Lys/Gly,,2,1,2,0,only 1 study has records for this trait
+Group1,,2,1,1,0,only 1 study has records for this trait
+four SNPs with LOD [−log(p-value)] greater than 5,,2,1,1,0,only 1 study has records for this trait
+BIL.JZ.2019.Mean,,2,1,2,0,only 1 study has records for this trait
+BIL.JZ.2020.Mean,,2,1,1,0,only 1 study has records for this trait
+BIN_mean,,2,1,1,0,only 1 study has records for this trait
+BN.SQ.2021.Mean,,2,1,2,0,only 1 study has records for this trait
+lodging traits detected at different planting densities,,2,1,2,0,only 1 study has records for this trait
+SVI-I (NA-12),,2,1,1,0,only 1 study has records for this trait
+SVI-II (AA-21),,2,1,1,0,only 1 study has records for this trait
+Plant height (cm),,2,1,2,0,only 1 study has records for this trait
+Maturity (R8),,2,1,1,0,only 1 study has records for this trait
+"DtF, DtM",,2,1,1,0,only 1 study has records for this trait
+"ST, SA, HSW",,2,1,1,0,only 1 study has records for this trait
+"ST, SA, SV, HSW",,2,1,1,0,only 1 study has records for this trait
+"ST, HSW",,2,1,1,0,only 1 study has records for this trait
+"SL, SA, SV, HSW",,2,1,1,0,only 1 study has records for this trait
+"SW, SV",,2,1,1,0,only 1 study has records for this trait
+Methionine,,2,1,2,0,only 1 study has records for this trait
+Threonine,,2,1,2,0,only 1 study has records for this trait
+Lysine,,2,1,2,0,only 1 study has records for this trait
+RPFW,,2,1,1,0,only 1 study has records for this trait
+RPDW,,2,1,2,0,only 1 study has records for this trait
+RPC,,2,1,1,0,only 1 study has records for this trait
+RAPA,,2,1,1,0,only 1 study has records for this trait
+"lodging score (four year average) aChr, chromosome",,2,1,2,0,only 1 study has records for this trait
+SS,,2,1,2,0,only 1 study has records for this trait
+3,,2,1,2,0,only 1 study has records for this trait
+10,,2,1,2,0,only 1 study has records for this trait
+17,,2,1,2,0,only 1 study has records for this trait
+20,,2,1,2,0,only 1 study has records for this trait
+24,,2,1,2,0,only 1 study has records for this trait
+29,,2,1,2,0,only 1 study has records for this trait
+35,,2,1,2,0,only 1 study has records for this trait
+42,,2,1,2,0,only 1 study has records for this trait
+53,,2,1,2,0,only 1 study has records for this trait
+55,,2,1,2,0,only 1 study has records for this trait
+57,,2,1,2,0,only 1 study has records for this trait
+58,,2,1,2,0,only 1 study has records for this trait
+62,,2,1,2,0,only 1 study has records for this trait
+65,,2,1,2,0,only 1 study has records for this trait
+68,,2,1,2,0,only 1 study has records for this trait
+71,,2,1,2,0,only 1 study has records for this trait
+74,,2,1,2,0,only 1 study has records for this trait
+76,,2,1,2,0,only 1 study has records for this trait
+Black/Brown,,2,1,2,0,only 1 study has records for this trait
+ST-GIb,,2,1,2,0,only 1 study has records for this trait
+Stearic acid,,2,1,1,0,only 1 study has records for this trait
+HFB,,2,1,2,0,only 1 study has records for this trait
+NFN,,2,1,2,0,only 1 study has records for this trait
+R7_NJ_2011,,2,1,2,0,only 1 study has records for this trait
+R7_HA_2011,,2,1,2,0,only 1 study has records for this trait
+OL_MDJ_2011,,2,1,2,0,only 1 study has records for this trait
+OL_JN_2012,,2,1,2,0,only 1 study has records for this trait
+PR_JN_2011,,2,1,2,0,only 1 study has records for this trait
+OL_HRB_2012,,2,1,2,0,only 1 study has records for this trait
+Thr-NC15,,2,1,2,0,only 1 study has records for this trait
+Thr-ALL,,2,1,2,0,only 1 study has records for this trait
+Protein-ALL-MLMM,,2,1,2,0,only 1 study has records for this trait
+Opposite-OHW15-MTMM,,2,1,2,0,only 1 study has records for this trait
+Opposite-OHC15-MTMM,,2,1,2,0,only 1 study has records for this trait
+Protein-OHW15-CMLM,,2,1,1,0,only 1 study has records for this trait
+Opposite-ALL-MTMM,,2,1,1,0,only 1 study has records for this trait
+Met-OHC15-CMLM,,2,1,2,0,only 1 study has records for this trait
+Cys-ALL-MLMM,,2,1,2,0,only 1 study has records for this trait
+Met-ALL-MLMM,,2,1,2,0,only 1 study has records for this trait
+Thr-OHW14-MLMM,,2,1,2,0,only 1 study has records for this trait
+RRE,,2,1,2,0,only 1 study has records for this trait
+the marker on the chromosome according to the G,,2,1,2,0,only 1 study has records for this trait
+resistance to soybean cyst nematode race 1 detected,,2,1,2,0,only 1 study has records for this trait
+NPL,,2,1,2,0,only 1 study has records for this trait
+PC1,,2,1,2,0,only 1 study has records for this trait
+USLD,,2,1,1,0,only 1 study has records for this trait
+QTLs for soybean 100-seed weight,,2,1,2,0,only 1 study has records for this trait
+DLS,,2,1,2,0,only 1 study has records for this trait
+significant SNPs from NAM analysis for SCN resistance against TN 22 (HG type 1,,2,1,2,0,only 1 study has records for this trait
+resistance to seed coat mottling identified by QTL analysis,,2,1,2,0,only 1 study has records for this trait
+PH-W,,2,1,1,0,only 1 study has records for this trait
+BIOMASS-W,,2,1,0,0,only 1 study has records for this trait
+the palmitic acid content of the RIL population,,2,1,1,0,only 1 study has records for this trait
+"HSW, SPP",,2,1,2,0,only 1 study has records for this trait
+"HSW, PPP",,2,1,2,0,only 1 study has records for this trait
+Resistance to leaf hopper injury,,2,1,2,0,only 1 study has records for this trait
+"Leaflet area, specific",,1,1,1,0,only 1 study has records for this trait
+"Leaflet N, specific",,1,1,1,0,only 1 study has records for this trait
+"Lateral root size, variable P",,1,1,1,0,only 1 study has records for this trait
+"Root to Shoot weight ratio, variable P",,1,1,1,0,only 1 study has records for this trait
+"Seed set, 4 per pod",,1,1,1,0,only 1 study has records for this trait
+"Seed set, 1 per pod",,1,1,1,0,only 1 study has records for this trait
+"Seed set, 2 per pod",,1,1,1,0,only 1 study has records for this trait
+"Seed set, 3 per pod",,1,1,1,0,only 1 study has records for this trait
+"Seed set, 2 or 3 per pod",,1,1,1,0,only 1 study has records for this trait
+Shoot length,,1,1,1,0,only 1 study has records for this trait
+"Leaf Damage, ozone, 2nd trifoliate leaf",,1,1,1,0,only 1 study has records for this trait
+"Leaf Damage, ozone, 4th trifoliate leaf",,1,1,1,0,only 1 study has records for this trait
+"Leaf Damage, ozone, 3rd trifoliate leaf",,1,1,1,0,only 1 study has records for this trait
+Root nodule number 4-1,,1,1,1,0,only 1 study has records for this trait
+"Root length, + Rhizobia",,1,1,1,0,only 1 study has records for this trait
+"Root length, fine",,1,1,1,0,only 1 study has records for this trait
+"Root length, fine + Rhizobia",,1,1,1,0,only 1 study has records for this trait
+"Root length, medium",,1,1,1,0,only 1 study has records for this trait
+"Root length, coarse",,1,1,1,0,only 1 study has records for this trait
+"Root area, coarse",,1,1,1,0,only 1 study has records for this trait
+"Root volume, fine",,1,1,1,0,only 1 study has records for this trait
+"Root volume, fine + Rhizobia",,1,1,1,0,only 1 study has records for this trait
+"Root volume, coarse",,1,1,1,0,only 1 study has records for this trait
+Seed length to height ratio,,1,1,1,0,only 1 study has records for this trait
+Seed pectin,,1,1,1,0,only 1 study has records for this trait
+Seed galactose,,1,1,1,0,only 1 study has records for this trait
+Seed fucose,,1,1,1,0,only 1 study has records for this trait
+Seed glucose,,1,1,1,0,only 1 study has records for this trait
+Cellwall polysacch composition,,1,1,1,0,only 1 study has records for this trait
+Seed conglycinin,,1,1,1,0,only 1 study has records for this trait
+"Seed conglycinin, alpha-prime",,1,1,1,0,only 1 study has records for this trait
+Seed Arg,,1,1,1,0,only 1 study has records for this trait
+Seed His,,1,1,1,0,only 1 study has records for this trait
+Somatic embryogen effic,,1,1,1,0,only 1 study has records for this trait
+Seed anthocyanin content,,1,1,1,0,only 1 study has records for this trait
+Pod color,,1,1,0,0,only 1 study has records for this trait
+Seed antioxidant content,,1,1,1,0,only 1 study has records for this trait
+Indo soy dwarf virus,,1,1,1,0,only 1 study has records for this trait
+R/V photo-thermal sensitivity,,1,1,1,0,only 1 study has records for this trait
+Reproductive period photo-thermal sensitivity,,1,1,1,0,only 1 study has records for this trait
+Tobacco ring spot virus,,1,1,1,0,only 1 study has records for this trait
+soybean first flower trait,,1,1,1,0,only 1 study has records for this trait
+velvetbean caterpillar,,1,1,1,0,only 1 study has records for this trait
+seed protein composition trait,,1,1,1,0,only 1 study has records for this trait
+primary branch number,,1,1,1,0,only 1 study has records for this trait
+soybean number of seeds trait,,1,1,1,0,only 1 study has records for this trait
+soybean pod number trait,,1,1,1,0,only 1 study has records for this trait
+potato leafhopper,,1,1,1,0,only 1 study has records for this trait
+inoculated root weight,,1,1,1,0,only 1 study has records for this trait
+number of days from flowering to maturity,,1,1,1,0,only 1 study has records for this trait
+soybean looper,,1,1,1,0,only 1 study has records for this trait
+reaction to soybean mosaic virus infection,,1,1,1,0,only 1 study has records for this trait
+disease severity index,,1,1,1,0,only 1 study has records for this trait
+stem grow habit,,1,1,1,0,only 1 study has records for this trait
+stem node density,,1,1,1,0,only 1 study has records for this trait
+branch density,,1,1,1,0,only 1 study has records for this trait
+chlorophyll content,,1,1,1,0,only 1 study has records for this trait
+leaf length,,1,1,1,0,only 1 study has records for this trait
+leaf width,,1,1,1,0,only 1 study has records for this trait
+leaf area,,1,1,1,0,only 1 study has records for this trait
+seed shape 2,,1,1,1,0,only 1 study has records for this trait
+seed shape 3,,1,1,1,0,only 1 study has records for this trait
+fa16 content,,1,1,1,0,only 1 study has records for this trait
+fa18:3 ratio,,1,1,1,0,only 1 study has records for this trait
+sfa content,,1,1,1,0,only 1 study has records for this trait
+l gly content,,1,1,1,0,only 1 study has records for this trait
+l phe content,,1,1,1,0,only 1 study has records for this trait
+total aa subgroup 1 content,,1,1,1,0,only 1 study has records for this trait
+total aa and fa content,,1,1,1,0,only 1 study has records for this trait
+Phe,,1,1,1,0,only 1 study has records for this trait
+Val,,1,1,1,0,only 1 study has records for this trait
+Fat,,1,1,1,0,only 1 study has records for this trait
+DF,,1,1,1,0,only 1 study has records for this trait
+DM,,1,1,1,0,only 1 study has records for this trait
+PT,,1,1,1,0,only 1 study has records for this trait
+HC,,1,1,1,0,only 1 study has records for this trait
+Mat_2020,,1,1,1,0,only 1 study has records for this trait
+RV_D2,,1,1,1,0,only 1 study has records for this trait
+sucrose content on chromosome 8,,1,1,1,0,only 1 study has records for this trait
+Orn,,1,1,1,0,only 1 study has records for this trait
+Tau,,1,1,1,0,only 1 study has records for this trait
+Alys,,1,1,1,0,only 1 study has records for this trait
+Hlys,,1,1,1,0,only 1 study has records for this trait
+Tyr,,1,1,1,0,only 1 study has records for this trait
+Glu/Val,,1,1,1,0,only 1 study has records for this trait
+Arg/Pro,,1,1,1,0,only 1 study has records for this trait
+Glu/Ala,,1,1,1,0,only 1 study has records for this trait
+Asp/(Ile+Thr+Met+Tau),,1,1,1,0,only 1 study has records for this trait
+(Cys+Ser+Lan)/Ser_Total,,1,1,1,0,only 1 study has records for this trait
+Val/Pyr_Total,,1,1,1,0,only 1 study has records for this trait
+Leu/BCAA,,1,1,1,0,only 1 study has records for this trait
+Tau/Asp_Total,,1,1,1,0,only 1 study has records for this trait
+Alys/Asp_Total,,1,1,1,0,only 1 study has records for this trait
+Ser/Trp,,1,1,1,0,only 1 study has records for this trait
+Ile/Thr,,1,1,1,0,only 1 study has records for this trait
+Pro/(Arg+His),,1,1,1,0,only 1 study has records for this trait
+Ile/(Met+Tau),,1,1,1,0,only 1 study has records for this trait
+Glu/His,,1,1,1,0,only 1 study has records for this trait
+Asp/(Lys+Alys+Hlys),,1,1,1,0,only 1 study has records for this trait
+Asp/Thr,,1,1,1,0,only 1 study has records for this trait
+Val/BCAA,,1,1,1,0,only 1 study has records for this trait
+Alys/(Ile+Thr+Met+Tau),,1,1,1,0,only 1 study has records for this trait
+Alys/(Met+Tau),,1,1,1,0,only 1 study has records for this trait
+(Lys+Alys)/Met,,1,1,1,0,only 1 study has records for this trait
+Arg/(Pro+Hpro),,1,1,1,0,only 1 study has records for this trait
+Asp/Hlys,,1,1,1,0,only 1 study has records for this trait
+Met/(Ile+Thr),,1,1,1,0,only 1 study has records for this trait
+Lys/Thr,,1,1,1,0,only 1 study has records for this trait
+Hlys/Tau,,1,1,1,0,only 1 study has records for this trait
+Glu/Alys,,1,1,1,0,only 1 study has records for this trait
+Asp/(Ile+Thr),,1,1,1,0,only 1 study has records for this trait
+His/(Pro+Hpro),,1,1,1,0,only 1 study has records for this trait
+Ile/(Leu+Val),,1,1,1,0,only 1 study has records for this trait
+(Lys+Alys+Thr)/(Group 1+Group 2),,1,1,1,0,only 1 study has records for this trait
+(Lys+Alys+Thr)/Ala,,1,1,1,0,only 1 study has records for this trait
+BIN.JZ.2019.Mean,,1,1,1,0,only 1 study has records for this trait
+BIN.SY.2019.Mean,,1,1,1,0,only 1 study has records for this trait
+BL.JZ.2019.Mean,,1,1,1,0,only 1 study has records for this trait
+BN.JZ.2019.Mean,,1,1,1,0,only 1 study has records for this trait
+LA-STIv,,1,1,1,0,only 1 study has records for this trait
+Maturity (DAP),,1,1,1,0,only 1 study has records for this trait
+SNPP,,1,1,1,0,only 1 study has records for this trait
+AUDPCA,,1,1,1,0,only 1 study has records for this trait
+RSS,,1,1,1,0,only 1 study has records for this trait
+Carbohydrate,,1,1,1,0,only 1 study has records for this trait
+Cysteine,,1,1,1,0,only 1 study has records for this trait
+100-RSW,,1,1,1,0,only 1 study has records for this trait
+GmRCAβ,,1,1,1,0,only 1 study has records for this trait
+DS(P1),,1,1,1,0,only 1 study has records for this trait
+DI(P2),,1,1,1,0,only 1 study has records for this trait
+TRL,,1,1,1,0,only 1 study has records for this trait
+RDT2,,1,1,1,0,only 1 study has records for this trait
+RDL3,,1,1,1,0,only 1 study has records for this trait
+Flowering,,1,1,1,0,only 1 study has records for this trait
+"CiLP-E1, CiNP-E2",,1,1,1,0,only 1 study has records for this trait
+"CoLP-E1, PCLP-E2, PupLP-E2, PCLP-E1, PupLP-E1, PCLP-E3",,1,1,1,0,only 1 study has records for this trait
+"RSNP-E2, TDWNP-E2, CCNP-E1, CCLP-E5",,1,1,1,0,only 1 study has records for this trait
+"SDWLP-E1, PCNP-E1, PupNP-E1, CCNP-E1, TDWLP-E1",,1,1,1,0,only 1 study has records for this trait
+"TDWLP-E2, CCNP-E2, CCLP-E1, CCLP-E2",,1,1,1,0,only 1 study has records for this trait
+CCNP-E1,,1,1,1,0,only 1 study has records for this trait
+"PCNP-E2, PupNP-E2",,1,1,1,0,only 1 study has records for this trait
+"PCNP-E4, PupNP-E2",,1,1,1,0,only 1 study has records for this trait
+"RDWLP-E1, SDWNP-E2, SDWLP-E1, SDWNP-E1, RDWNP-E1, RDWNP-E2, TDWNP-E1, TDWNP-E2, SDWLP-E2, TDWLP-E2, CCNP-E1",,1,1,1,0,only 1 study has records for this trait
+"CCLP-E3, SDWLP-E2",,1,1,1,0,only 1 study has records for this trait
+"PCNP-E1, PupNP-E1, PupNP-E2",,1,1,1,0,only 1 study has records for this trait
+"CCLP-E1, CCLP-E2, PCLP-E3",,1,1,1,0,only 1 study has records for this trait
+"BYLP-E5, PUELP-E4, PCLP-E5, PupLP-E5, PUELP-E5",,1,1,1,0,only 1 study has records for this trait
+PnNP-E1,,1,1,1,0,only 1 study has records for this trait
+CCLP–E4,,1,1,1,0,only 1 study has records for this trait
+"PCNP-E1, PupNP-E1, PCNP-E3",,1,1,1,0,only 1 study has records for this trait
+"PCNP-E5, BYNP-E3, BYNP-E4, BYNP-E5, PupNP-E5, PUENP-E5, BYLP-E3, BYLP-E5, PupLP-E5",,1,1,1,0,only 1 study has records for this trait
+"CCNP-E1, PnNP-E1, CoNP-E2, PnLP-E1, PnLP-E2, CoLP-E2, CCNP-E2, CCLP-E1, CCLP-E2",,1,1,1,0,only 1 study has records for this trait
+"PnNP-E2, CCLP-E3",,1,1,1,0,only 1 study has records for this trait
+"CCNP-E2, SDWNP-E1, SDWNP-E2, RDWNP-E2, TDWNP-E1, TDWNP-E2",,1,1,1,0,only 1 study has records for this trait
+TDWLP-E1,,1,1,1,0,only 1 study has records for this trait
+"PCLP-E1, PupLP-E1, PCNP-E2, PupNP-E2, PCNP-E4, PupNP-E4, PUENP-E4, PupNP-E1, PCNP-E1, CiNP-E2, PCNP-E3, CiLP-E1, PCLP-E4, PupLP-E4, PUELP-E4, PupLP-E5, PnLP-E2, PCLP-E5, PUELP-E5, PCNP-E5, BYNP-E3, BYNP-E4, BYNP-E5, PupNP-E5, PUENP-E5, BYLP-E3, BYLP-E4, BYLP-E5",,1,1,1,0,only 1 study has records for this trait
+"CoNP-E2, RSLP-E2",,1,1,1,0,only 1 study has records for this trait
+"SDWLP-E1, SDWNP-E2, RDWNP-E2, TDWLP-E1, TDWNP-E1, TDWNP-E2, CoLP-E1, SDWNP-E1, RDWNP-E1, TrNP-E1, TrNP-E2, CiNP-E1, SDWLP-E2, TDWLP-2, PUELP-E2, PCLP-E3, PupLP-E3, PUELP-E3",,1,1,1,0,only 1 study has records for this trait
+"PupNP-E3, PupNP-E4, PupLP-E4, PUELP-E4",,1,1,1,0,only 1 study has records for this trait
+"CCLP-E5, CCLP-E3, CCLP-E3, CCLP-E4, CCLP-E5",,1,1,1,0,only 1 study has records for this trait
+RDWLP-E1,,1,1,1,0,only 1 study has records for this trait
+"PCLP-E2, PupLP-E2",,1,1,1,0,only 1 study has records for this trait
+"PUELP-E1, PUELP-E2, BYNP-E3, BYNP-E4, PCLP-E5, BYLP-E3, BYLP-E4, PupLP-E5, CCNP-E3, CCNP-E4, CCNP-E5, PCNP-E5, BYNP-E5, PupNP-E5, BYLP-E5, PUELP-E5, PCLP-E1, PCLP-E2, PupLP-E1, PupLP-E2, PCLP-E3, PCLP-E4, PUELP-E3, PUELP-E4, CiLP-E2, PUENP-E5, TrLP-E1, TrLP-E2",,1,1,1,0,only 1 study has records for this trait
+8,,1,1,1,0,only 1 study has records for this trait
+14,,1,1,1,0,only 1 study has records for this trait
+18,,1,1,1,0,only 1 study has records for this trait
+21,,1,1,1,0,only 1 study has records for this trait
+22,,1,1,1,0,only 1 study has records for this trait
+23,,1,1,1,0,only 1 study has records for this trait
+25,,1,1,1,0,only 1 study has records for this trait
+26,,1,1,1,0,only 1 study has records for this trait
+27,,1,1,1,0,only 1 study has records for this trait
+34,,1,1,1,0,only 1 study has records for this trait
+38,,1,1,1,0,only 1 study has records for this trait
+47,,1,1,1,0,only 1 study has records for this trait
+52,,1,1,1,0,only 1 study has records for this trait
+56,,1,1,1,0,only 1 study has records for this trait
+59,,1,1,1,0,only 1 study has records for this trait
+60,,1,1,1,0,only 1 study has records for this trait
+61,,1,1,1,0,only 1 study has records for this trait
+63,,1,1,1,0,only 1 study has records for this trait
+73,,1,1,1,0,only 1 study has records for this trait
+Green/Yellow,,1,1,1,0,only 1 study has records for this trait
+"Green/Black, Green/Brown, Yellow/Black, Yellow/Brown",,1,1,1,0,only 1 study has records for this trait
+GLC,,1,1,1,0,only 1 study has records for this trait
+TIC,,1,1,1,0,only 1 study has records for this trait
+DAC,,1,1,1,0,only 1 study has records for this trait
+WSPC,,1,1,1,0,only 1 study has records for this trait
+R1_MDJ_2011,,1,1,1,0,only 1 study has records for this trait
+R7_NJ_2012,,1,1,1,0,only 1 study has records for this trait
+R8_JN_2011,,1,1,1,0,only 1 study has records for this trait
+R1_NJ_2012,,1,1,1,0,only 1 study has records for this trait
+R7_GZL_2012,,1,1,1,0,only 1 study has records for this trait
+R7_HA_2012,,1,1,1,0,only 1 study has records for this trait
+R8_GZL_2011,,1,1,1,0,only 1 study has records for this trait
+R1_GZL_2012,,1,1,1,0,only 1 study has records for this trait
+R7_JN_2011,,1,1,1,0,only 1 study has records for this trait
+R7_GZL_2011,,1,1,1,0,only 1 study has records for this trait
+OL_JN_2011,,1,1,1,0,only 1 study has records for this trait
+OL_MDJ_2012,,1,1,1,0,only 1 study has records for this trait
+PR_MDJ_2012,,1,1,1,0,only 1 study has records for this trait
+OL_HA_2012,,1,1,1,0,only 1 study has records for this trait
+PR_HA_2012,,1,1,1,0,only 1 study has records for this trait
+MCFS,,1,1,1,0,only 1 study has records for this trait
+Met-IL15,,1,1,1,0,only 1 study has records for this trait
+Cys-IL15,,1,1,1,0,only 1 study has records for this trait
+Thr-OHC15,,1,1,1,0,only 1 study has records for this trait
+Thr-IL15,,1,1,1,0,only 1 study has records for this trait
+Met-NC15,,1,1,1,0,only 1 study has records for this trait
+Thr-OHW14,,1,1,1,0,only 1 study has records for this trait
+Lys-OHW14,,1,1,1,0,only 1 study has records for this trait
+Lys-ALL,,1,1,1,0,only 1 study has records for this trait
+Oil-IL15-CMLM,,1,1,1,0,only 1 study has records for this trait
+Oil-OHW14-MLMM,,1,1,1,0,only 1 study has records for this trait
+Protein-NC15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Oil-ALL-MLMM,,1,1,1,0,only 1 study has records for this trait
+Oil-OHW15-CMLM,,1,1,1,0,only 1 study has records for this trait
+Maturity-OHW14-CMLM,,1,1,1,0,only 1 study has records for this trait
+Maturity-NC15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Maturity-NC15-CMLM,,1,1,1,0,only 1 study has records for this trait
+Cys-IL15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Thr-ALL-CMLM,,1,1,1,0,only 1 study has records for this trait
+Met-OHW14-MLMM,,1,1,1,0,only 1 study has records for this trait
+Thr-OHC15-CMLM,,1,1,1,0,only 1 study has records for this trait
+Cys-OHW14-MLMM,,1,1,1,0,only 1 study has records for this trait
+Met-IL15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Thr-OHW15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Lys-OHC15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Thr-OHC15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Thr-NC15-CMLM,,1,1,1,0,only 1 study has records for this trait
+Thr-IL15-MLMM,,1,1,1,0,only 1 study has records for this trait
+Lys-OHW14-MLMM,,1,1,1,0,only 1 study has records for this trait
+Cys-NC15-CMLM,,1,1,1,0,only 1 study has records for this trait
+Thr-OHW14-CMLM,,1,1,1,0,only 1 study has records for this trait
+Met-OHW15-MLMM,,1,1,1,0,only 1 study has records for this trait
+AAC,,1,1,1,0,only 1 study has records for this trait
+SSC resistance identified,,1,1,1,0,only 1 study has records for this trait
+"LW4_2019_SE, LW4_2019_SE",,1,1,1,0,only 1 study has records for this trait
+"LL_2019_BG, 100-SW_2019_WD",,1,1,1,0,only 1 study has records for this trait
+"100SW_2019_SE, CC_2018_WD, CC_2019_WD",,1,1,1,0,only 1 study has records for this trait
+"LA_2019_BG, CC_2018_BG, CC_2019_BG",,1,1,1,0,only 1 study has records for this trait
+"CC_2018_WD, CC_2019_WD, LW_2019_WD 100SW_2019_BG",,1,1,1,0,only 1 study has records for this trait
+"100SW_2019_BG, LA_2018_WD, CC_2019_BG, 100SW_2018_BG, L/W_2018_WD",,1,1,1,0,only 1 study has records for this trait
+"LW_2019_BG, LA_2018_BG, LL_2019_BG, LA_2019_BG, LA_2018_WD, CC_2018_BG",,1,1,1,0,only 1 study has records for this trait
+"LA_2019_SE, LW_2019_SE, LA_2018_SE",,1,1,1,0,only 1 study has records for this trait
+"L/W_2019_WD, CC_2018_SE",,1,1,1,0,only 1 study has records for this trait
+"L/W_2019_WD, CC_2018_BG",,1,1,1,0,only 1 study has records for this trait
+"L/W_2018_WD, LW_2019_WD, LA_2019_WD, L/W_2019_WD",,1,1,1,0,only 1 study has records for this trait
+"CC_2018_BG, CC_2019_BG, LL_2019_BG",,1,1,1,0,only 1 study has records for this trait
+"LW_2018_WD, LW_2019_WD, LA_2019_WD",,1,1,1,0,only 1 study has records for this trait
+"LA_2018_WD, LL_2018_WD",,1,1,1,0,only 1 study has records for this trait
+LL_2018_WD,,1,1,1,0,only 1 study has records for this trait
+"LA_2018_WD, LW_2018_WD, L/W_2018_WD, LW_2018_SE, LA_2019_SE",,1,1,1,0,only 1 study has records for this trait
+"100SW_2018_BG, 100SW_2019_BG",,1,1,1,0,only 1 study has records for this trait
+"CC_2018_BG, CC_2019_BG, L/W_2018_SE",,1,1,1,0,only 1 study has records for this trait
+"CC_2019_WD, 100-SW_2019_WD",,1,1,1,0,only 1 study has records for this trait
+"LL_2018_SE, LW_2018_SE, LW_2018_BG, LL_2019_SE, CC_2018_BG, LL_2018_BG",,1,1,1,0,only 1 study has records for this trait
+"100-SW_2018_WD, LL_2018_BG",,1,1,1,0,only 1 study has records for this trait
+"100-SW_2018_WD, 100SW_2018_SE, 100SW_2019_SE",,1,1,1,0,only 1 study has records for this trait
+"CC_2018_WD, CC_2019_WD",,1,1,1,0,only 1 study has records for this trait
+"LA_2018_SE, LW_2018_WD, LA_2018_WD, L/W_2018_WD, L/W_2019_SE",,1,1,1,0,only 1 study has records for this trait
+"LL_2019_BG, CC_2018_SE, CC_2019_SE, LL_2018_WD, LW_2019_WD, LA_2019_WD, L/W_2019_WD, LA_2019_SE, LW_2018_SE, L/W_2018_SE, LL_2019_SE, LW_2019_SE, L/W_2019_SE, LA_2018_BG, LW_2019_BG, LA_2019_BG, LW_2018_BG, LL_2018_BG, LW_2018_WD, L/W_2018_WD, LL_2019_WD",,1,1,1,0,only 1 study has records for this trait
+SPR,,1,1,1,0,only 1 study has records for this trait
+Met/Cys + Met,,1,1,1,0,only 1 study has records for this trait
+LSLD,,1,1,1,0,only 1 study has records for this trait
+ALD,,1,1,1,0,only 1 study has records for this trait
+BN,,1,1,1,0,only 1 study has records for this trait
+DI,,1,1,1,0,only 1 study has records for this trait
+"DPB_6; DMI_1,2,3,5",,1,1,1,0,only 1 study has records for this trait
+"DMI_1,4,7",,1,1,1,0,only 1 study has records for this trait
+"DF_7; DPB_1,4,5; DSF_4",,1,1,1,0,only 1 study has records for this trait
+"DF_2,3,6",,1,1,1,0,only 1 study has records for this trait
+"DF_1,2,4,5,6,7; DPB_1,2,3,4,5,6;",,1,1,1,0,only 1 study has records for this trait
+"DPB_6; DSF_1,4; DMI_1,3,4",,1,1,1,0,only 1 study has records for this trait
+"DF_1,4,5,6; DPB_1,5;",,1,1,1,0,only 1 study has records for this trait
+"DF_1,6,7; DPB_1",,1,1,1,0,only 1 study has records for this trait
+2018 CIM QTL with LOD Scores > 2.5,,1,1,1,0,only 1 study has records for this trait
+2018 CIM QTL with LOD Scores 2.0 < LOD < 2.5,,1,1,1,0,only 1 study has records for this trait
+2020 CIM QTL with LOD Scores > 2.5,,1,1,1,0,only 1 study has records for this trait
+2020 CIM QTL with LOD Scores 2.0 < LOD < 2.5,,1,1,1,0,only 1 study has records for this trait
+Seed Fe Content,,1,1,1,0,only 1 study has records for this trait
+Zn Content,,1,1,1,0,only 1 study has records for this trait
+significant SNP-trait associations identified by GWAS,,1,1,1,0,only 1 study has records for this trait
+LA-W,,1,1,0,0,only 1 study has records for this trait
+LA-D,,1,1,1,0,only 1 study has records for this trait
+RECL-W,,1,1,0,0,only 1 study has records for this trait
+RECL-D,,1,1,1,0,only 1 study has records for this trait
+RWCL-D,,1,1,1,0,only 1 study has records for this trait
+PH-D,,1,1,0,0,only 1 study has records for this trait
+NNMS-W,,1,1,1,0,only 1 study has records for this trait
+NNMS-D,,1,1,1,0,only 1 study has records for this trait
+BN-W,,1,1,0,0,only 1 study has records for this trait
+BN-D,,1,1,1,0,only 1 study has records for this trait
+BIOMASS-D,,1,1,0,0,only 1 study has records for this trait
+"HSW, SYP",,1,1,1,0,only 1 study has records for this trait
+Resistance to soybean rust tan,,1,1,1,0,only 1 study has records for this trait

@@ -157,7 +157,13 @@ export default function HotspotsPage() {
               {[
                 [s.n_hotspots, 'hotspots', `on ${Object.keys(s.by_chromosome).length} of 20 chromosomes`],
                 [s.n_sig_windows, 'significant 1-Mb windows', `${(s.genome_fraction * 100).toFixed(1)}% of the genome`],
-                [`${s.threshold_studies ?? '–'}+`, 'studies per window', `needed for q < ${s.fdr}; chance gives ${s.null_mean.toFixed(1)} on average`],
+                // With too few independent studies the test clears no window at all, and there is
+                // no threshold to show: saying so is clearer than printing a dash and a plus sign.
+                [s.threshold_studies ? `${s.threshold_studies}+` : 'none reached',
+                 'studies per window',
+                 s.threshold_studies
+                   ? `needed for q < ${s.fdr}; chance gives ${s.null_mean.toFixed(1)} on average`
+                   : `no window is above chance at q < ${s.fdr}; ${s.studies_placed} studies have placed records`],
                 [`${(s.fraction_records_in_hotspots * 100).toFixed(0)}%`, 'of placed records', `in hotspots (${s.records_placed.toLocaleString()} records, ${s.studies_placed} studies placed)`],
               ].map(([v, l, d]) => (
                 <div key={String(l)} className="rounded-lg border border-wheat-200 bg-white p-3">

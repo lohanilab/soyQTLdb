@@ -11,7 +11,7 @@ import { Link } from 'react-router-dom'
 import { ExternalLink, Flame, X } from 'lucide-react'
 import { loadCSV } from '../lib/csv'
 import { QTLRecord, MetaQTLRecord } from '../lib/types'
-import { normalizeTrait, parsePositionInterval } from '../lib/map'
+import { isPhysicalPosition, normalizeTrait, parsePositionInterval } from '../lib/map'
 import { referenceUrl } from '../lib/externalLinks'
 import { openGene, openRegionHeatmap } from './ExprProfile'
 import { loadPutative } from './PutativeCell'
@@ -51,8 +51,10 @@ export const openLocus = (id: string) => push?.(id)
 const mb = (n: number) => `${(n / 1e6).toFixed(2)} Mb`
 const num = (n: number) => n.toLocaleString()
 
+/** Only a physical interval has a span; a cM position is a different coordinate system. */
 function span(r: { chromosome?: string; position_interval?: string }): { start: number; end: number } | null {
   const p = parsePositionInterval(r.position_interval || '')
+  if (!isPhysicalPosition(p)) return null
   if (p.start != null && p.end != null) return { start: p.start, end: p.end }
   if (p.point != null) return { start: p.point, end: p.point }
   return null
@@ -143,7 +145,11 @@ function Card({ id, onClose }: { id: string; onClose: () => void }) {
               {here?.s
                 ? <>{r.chromosome}:{num(here.s.start)}–{num(here.s.end)} ({mb(here.s.start)}–{mb(here.s.end)}
                   {here.s.end > here.s.start ? `, ${((here.s.end - here.s.start) / 1e6).toFixed(2)} Mb wide` : ''})</>
-                : <span className="text-wheat-500">{r.position_interval || 'not placed on the physical map'}</span>}
+                : <span className="text-wheat-500">
+                    {r.position_interval
+                      ? `${r.position_interval} — a genetic (cM) position, not placed on the physical map`
+                      : 'no position on record'}
+                  </span>}
             </Row>
             <Row label="As published">{r.published_position || <span className="text-wheat-400">—</span>}</Row>
             <Row label="How it was placed">{r.placement || <span className="text-wheat-400">—</span>}</Row>

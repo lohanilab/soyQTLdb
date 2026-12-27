@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import PageHero from '../components/PageHero'
 import AsyncBoundary from '../components/AsyncBoundary'
 
-type FileEntry = { group: string; title: string; path: string; description: string; rows: number; columns: number; bytes: number }
+type FileEntry = { group: string; title: string; path: string; description: string; rows: number | null; columns: number; bytes: number }
 
 const size = (b: number) => (b >= 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} kB`)
 
@@ -49,7 +49,10 @@ export default function DownloadsPage() {
                             <a className="underline" href={`${base}${f.path}`} download={`soybeanqtldb_${f.path}`}>{f.title}</a>
                           </td>
                           <td className="py-2 pr-4 text-wheat-700">{f.description}</td>
-                          <td className="py-2 pr-4 text-right tabular-nums">{f.rows.toLocaleString()}</td>
+                          <td className="py-2 pr-4 text-right tabular-nums">{
+                        // a JSON file has no rows to count; the dash says so
+                        typeof f.rows === 'number' ? f.rows.toLocaleString() : '–'
+                      }</td>
                           <td className="py-2 text-right tabular-nums text-wheat-600">{size(f.bytes)}</td>
                         </tr>
                       ))}

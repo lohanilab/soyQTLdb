@@ -23,11 +23,21 @@ const CONF: Record<string, string> = {
   '1': 'Weak evidence',
 }
 
-function refs(s: string) {
-  return s.split('; ').filter(Boolean).map((r, i) => {
+function refs(s: string | undefined) {
+  // a source that lists no reference for a gene leaves this column empty
+  return (s ?? '').split('; ').filter(Boolean).map((r, i) => {
     const m = r.match(/^(.*) doi:(\S+)$/)
     return m ? <a key={i} className="mr-2 underline" href={`https://doi.org/${m[2]}`} target="_blank" rel="noreferrer">{m[1] || m[2]}</a> : <span key={i}>{r}</span>
   })
+}
+
+const posOf = (r: ClonedGene): string => {
+  const g = r as ClonedGene & { start_bp?: string; end_bp?: string }
+  const p = String(g.position ?? '').trim()
+  if (p) return p
+  const a = String(g.start_bp ?? '').trim()
+  const b = String(g.end_bp ?? '').trim()
+  return a && b ? `${a}-${b}` : a || ''
 }
 
 const columns: ColumnDef<ClonedGene, any>[] = [
@@ -48,11 +58,14 @@ const columns: ColumnDef<ClonedGene, any>[] = [
     },
   },
   {
-    id: 'loc', header: 'Position', accessorFn: (r) => `${r.chromosome}:${r.position}`,
-    cell: ({ row }) => row.original.chromosome
-      ? <Link className="underline" to={`/search?q=${encodeURIComponent(`${row.original.chromosome}:${row.original.position}`)}`}>
-          {row.original.chromosome}:<Position chromosome={row.original.chromosome} interval={row.original.position}
-            fallback={Number(row.original.position.split('-')[0]).toLocaleString()} />
+    // Some sources give the gene one `position` interval, others a start and an end in their own
+    // columns. Either is read here, and a gene with neither is shown as not placed rather than
+    // crashing the table.
+    id: 'loc', header: 'Position', accessorFn: (r) => `${r.chromosome}:${posOf(r)}`,
+    cell: ({ row }) => row.original.chromosome && posOf(row.original)
+      ? <Link className="underline" to={`/search?q=${encodeURIComponent(`${row.original.chromosome}:${posOf(row.original)}`)}`}>
+          {row.original.chromosome}:<Position chromosome={row.original.chromosome} interval={posOf(row.original)}
+            fallback={Number(posOf(row.original).split('-')[0]).toLocaleString()} />
         </Link>
       : <span className="text-wheat-500">not on {SPECIES.assembly.short}</span>,
   },
