@@ -6,7 +6,7 @@ import { RotateCcw, Download, Image as ImageIcon, FileImage, Search, SlidersHori
 import PageHero from '../components/PageHero'
 import IdeogramMap from '../components/IdeogramMap'
 import CircosMap from '../components/CircosMap'
-import GeneticMap, { GeneticItem } from '../components/GeneticMap'
+import { CM_AXIS_MAX, GeneticItem } from '../components/GeneticMap'
 import AsyncBoundary from '../components/AsyncBoundary'
 import { useCSV } from '../lib/useCSV'
 import { QTLRecord, MetaQTLRecord, EpistaticRecord } from '../lib/types'
@@ -44,11 +44,36 @@ export default function Map() {
     return qtl.data.flatMap((r) => {
       const chr = normalizeChromosome(r.chromosome)
       if (!chr || placed.has(r.id)) return []
+      // Some records carry their genetic position in its own column, because the source gave a cM
+      // interval on a named map and no assembly position at all. Those belong on this view too.
+      const cmField = parsePositionInterval((r as { position_cm?: string }).position_cm || '')
+      if (cmField.point !== null) {
+        return [{ id: r.id, chromosome: chr, cm: cmField.point, trait: normalizeTrait(r), name: r.qtl_name || r.id, raw: r }]
+      }
       const pos = parsePositionInterval(r.position_interval || '')
       if (pos.point === null || isPhysicalPosition(pos)) return []
       return [{ id: r.id, chromosome: chr, cm: pos.point, trait: normalizeTrait(r), name: r.qtl_name || r.id, raw: r }]
     })
   }, [qtl.data, allItems])
+  // The linkage view is the ideogram read in centimorgans: the same bars, trait colours, density
+  // lane and hover. A linkage group is only as long as the furthest QTL mapped on it.
+  const geneticAsItems = useMemo<MapItem[]>(
+    () => geneticItems.map((g) => ({
+      id: g.id, type: 'qtl' as const, chromosome: g.chromosome,
+      point: g.cm, trait: g.trait, name: g.name, raw: g.raw,
+    })),
+    [geneticItems],
+  )
+  const geneticLengths = useMemo(() => {
+    const out: Record<string, number> = {}
+    for (const g of geneticItems) {
+      if (g.cm > CM_AXIS_MAX) continue
+      out[g.chromosome] = Math.max(out[g.chromosome] ?? 0, g.cm)
+    }
+    for (const k of Object.keys(out)) out[k] = Math.max(25, Math.ceil(out[k] / 25) * 25)
+    return out
+  }, [geneticItems])
+
   const links = useMemo(() => prepareEpistaticLinks(epi.data), [epi.data])
 
   // prepareItems/prepareEpistaticLinks only plot records with a genuine
@@ -408,12 +433,20 @@ export default function Map() {
               genomeColor={genomeColor}
             />
           ) : view === 'genetic' ? (
-            <GeneticMap
-              items={geneticItems}
+            <IdeogramMap
+              items={geneticAsItems}
+              showQTL={showQTL}
+              showMetaQTL={false}
               selectedTraits={selectedTraits}
               search={search}
               svgRef={svgRef}
+              compact={compact}
+              showLabels={showLabels}
+              showItemLabels={showItemLabels}
               genomeFilter={genomeFilter}
+              genomeColor={genomeColor}
+              unit="cM"
+              lengths={geneticLengths}
             />
           ) : (
             <CircosMap
@@ -459,7 +492,7 @@ export default function Map() {
                 <div>
                   <p className="font-medium text-wheat-800 dark:text-wheat-100">Trait highlights</p>
                   <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">
-                    Click a trait button (or press keys 1–9) to highlight one or several traits. Use the search box to narrow results further.
+                    Click a trait button (or press keys 1–9) to highlight one or several traits. Use the search box or genome filter to narrow results further.
                   </p>
                 </div>
               </div>
@@ -467,19 +500,19 @@ export default function Map() {
               <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
                 <div>
                   <p className="font-medium text-wheat-800 dark:text-wheat-100">Read it from the outside in</p>
-                  <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">The outer ring shows Gm01–Gm20 in megabases. Dark ticks indicate approximate centromeres. The inner tracks show hotspots, gene density, QTL density and trait-specific QTL and meta-QTL.</p>
+                  <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">Mb scale, chromosomes (the dark tick is the centromere; homoeologous groups 1–7 are separated by wider gaps), hotspots in red, gene density, QTL density, one ring per trait for QTL and then MetaQTL, and links in the centre.</p>
                 </div>
                 <div>
                   <p className="font-medium text-wheat-800 dark:text-wheat-100">Is a QTL cluster just gene density?</p>
                   <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">Compare the green gene-density histogram with the QTL rings and hotspots: QTL that pile up where genes do are expected; a hotspot in a gene-poor region stands out.</p>
                 </div>
                 <div>
-                  <p className="font-medium text-wheat-800 dark:text-wheat-100">Do duplicated regions share traits?</p>
-                  <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">Ribbons connect duplicated regions of the Wm82.a4 genome. Colour them by duplication event or by shared meta-QTL trait to see where both copies contain meta-QTL for the same trait.</p>
+                  <p className="font-medium text-wheat-800 dark:text-wheat-100">Conserved across subgenomes?</p>
+                  <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">The centre ribbons join collinear A–B–D blocks. Choose “Colour blocks by shared MetaQTL trait” to colour a block only when the same trait has MetaQTL on both homoeologues: candidate homoeologous (conserved) loci. Red ribbons are the 4A–5A–7B translocation.</p>
                 </div>
                 <div>
                   <p className="font-medium text-wheat-800 dark:text-wheat-100">Focus and zoom</p>
-                  <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">Click a chromosome to focus its links. Double-click to list its QTL, or click a hotspot to search that region.</p>
+                  <p className="text-sm leading-relaxed text-wheat-700 dark:text-wheat-300">Pick a homoeologous group to draw three chromosomes at full size. Click a chromosome to fade everything not on it; double-click to list its QTL; click a hotspot to open the region in Search. Turn on “Epistatic links” above for interacting QTL pairs.</p>
                 </div>
               </div>
             )}

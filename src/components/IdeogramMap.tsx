@@ -31,7 +31,19 @@ interface IdeogramMapProps {
   genomeFilter?: string
   /** Colour bars by subgenome (A/B/D); off falls back to a neutral wheat tone. */
   genomeColor?: boolean
+  /**
+   * Draw the same ideogram in genetic rather than physical coordinates. A linkage map has no
+   * assembly behind it, so the chromosome lengths come from the data and no centromere is drawn.
+   */
+  unit?: 'bp' | 'cM'
+  /** Chromosome lengths in the unit above; defaults to the assembly's. */
+  lengths?: Record<string, number>
 }
+
+const UNIT = {
+  bp: { per: 1_000_000, label: 'Mb', tick: 100, dp: 1, itemDp: 2 },
+  cM: { per: 1, label: 'cM', tick: 50, dp: 0, itemDp: 1 },
+} as const
 
 const MARGIN = { top: 24, right: 90, bottom: 40, left: 48 }
 const COMPACT_MARGIN = { top: 18, right: 70, bottom: 32, left: 38 }
@@ -82,7 +94,11 @@ export default function IdeogramMap({
   showItemLabels = false,
   genomeFilter = 'all',
   genomeColor = true,
+  unit = 'bp',
+  lengths,
 }: IdeogramMapProps) {
+  const U = UNIT[unit]
+  const lenOf = (chr: string) => (lengths ? lengths[chr] ?? 0 : chromosomeLength(chr))
   const containerRef = useRef<HTMLDivElement>(null)
   const [hover, setHover] = useState<Hover | null>(null)
 
@@ -90,7 +106,7 @@ export default function IdeogramMap({
   // other chromosomes out entirely instead of leaving empty columns. All
   // chromosomes are plotted in a single row, side by side.
   const chromosomes = useMemo(() => {
-    const all = Object.keys(CHROMOSOME_LENGTHS).sort((a, b) => chromosomeSortKey(a) - chromosomeSortKey(b))
+    const all = Object.keys(lengths ?? CHROMOSOME_LENGTHS).sort((a, b) => chromosomeSortKey(a) - chromosomeSortKey(b))
     return genomeFilter === 'all' ? all : all.filter((c) => c.endsWith(genomeFilter))
   }, [genomeFilter])
 
@@ -121,7 +137,7 @@ export default function IdeogramMap({
       if (item.type !== 'qtl') return
       const bins = byChr.get(item.chromosome)
       if (!bins) return
-      const len = chromosomeLength(item.chromosome)
+      const len = lenOf(item.chromosome)
       const idx = Math.min(QTL_BINS - 1, Math.max(0, Math.floor((item.point / len) * QTL_BINS)))
       const bin = bins[idx]
       bin.count++
@@ -174,16 +190,16 @@ export default function IdeogramMap({
   const metaLaneWidth = compact ? COMPACT_META_LANE_WIDTH : META_LANE_WIDTH
 
   const pxPerMb = useMemo(() => {
-    const longestMb = Math.max(...chromosomes.map((c) => chromosomeLength(c) / 1_000_000))
-    return maxBarHeight / longestMb
+    const longest = Math.max(...chromosomes.map((c) => lenOf(c) / U.per), 1)
+    return maxBarHeight / longest
   }, [chromosomes, maxBarHeight])
 
   const svgWidth = margin.left + chromosomes.length * colGap + margin.right
   const svgHeight = margin.top + maxBarHeight + margin.bottom
 
   const yFor = (chr: string, value: number) => {
-    const len = chromosomeLength(chr)
-    const h = (len / 1_000_000) * pxPerMb
+    const len = lenOf(chr)
+    const h = (len / U.per) * pxPerMb
     const ratio = Math.max(0, Math.min(1, value / len))
     return h - ratio * h
   }
@@ -200,15 +216,19 @@ export default function IdeogramMap({
     )
   }
 
-  const scaleTicks = []
-  for (let mb = 0; mb <= 900; mb += SCALE_STEP_MB) scaleTicks.push(mb)
+  const scaleTicks: number[] = []
+  {
+    const step = unit === 'cM' ? U.tick : SCALE_STEP_MB
+    const top = Math.max(...chromosomes.map((c) => lenOf(c) / U.per), 1)
+    for (let v = 0; v <= top + step; v += step) scaleTicks.push(v)
+  }
 
   return (
     <div className="card overflow-hidden">
       <div className="mb-4 flex flex-col gap-2 lg:flex-row lg:items-start lg:justify-between">
         <div className="flex items-center gap-2">
           <MapIcon className="h-5 w-5 text-wheat-600 dark:text-wheat-400" />
-          <h3 className="text-lg font-semibold text-wheat-900 dark:text-wheat-50">Ideogram view</h3>
+          <h3 className="whitespace-nowrap text-lg font-semibold text-wheat-900 dark:text-wheat-50">{unit === 'cM' ? 'Linkage map view' : 'Ideogram view'}</h3>
           <span className="text-sm text-wheat-600 dark:text-wheat-400">
             — {chromosomes.length} chromosome{chromosomes.length === 1 ? '' : 's'}{SPECIES.subgenomes.length ? ', coloured by subgenomes' : ''}
           </span>
@@ -278,16 +298,16 @@ export default function IdeogramMap({
               textAnchor="end"
               className="fill-current text-[9px] font-semibold text-wheat-500 dark:text-wheat-400"
             >
-              Mb
+              {U.label}
             </text>
           </g>
 
           {chromosomes.map((chr, idx) => {
             const cx = margin.left + idx * colGap + colGap / 2
-            const len = chromosomeLength(chr)
-            const h = (len / 1_000_000) * pxPerMb
+            const len = lenOf(chr)
+            const h = (len / U.per) * pxPerMb
             const rowTop = margin.top + (maxBarHeight - h)
-            const cPos = centromerePosition(chr)
+            const cPos = unit === 'cM' ? -1 : centromerePosition(chr)
             const half = chromWidth / 2
             const cyTop = rowTop + h * (1 - cPos) - 6
             const cyBottom = rowTop + h * (1 - cPos) + 6
@@ -480,7 +500,11 @@ export default function IdeogramMap({
             </span>
           ))}
         <span className="text-wheat-500 dark:text-wheat-400">
-          Bars: real physical length ({SPECIES.assembly.short}){genomeColor && SPECIES.subgenomes.length ? ', coloured by subgenomes' : ''}. Beside each bar: QTL density strip (length ∝ local count) and MetaQTL brackets, both coloured by trait.
+          {unit === 'cM' ? (
+            'Bars: each linkage group is drawn to the furthest position mapped on it, in centimorgans. Genetic and physical distance do not scale together, so these bars are not comparable with the ideogram’s.'
+          ) : (
+            <>Bars: real physical length ({SPECIES.assembly.short}){genomeColor && SPECIES.subgenomes.length ? ', coloured by subgenomes' : ''}. Beside each bar: QTL density strip (length ∝ local count) and MetaQTL brackets, both coloured by trait.</>
+          )}
         </span>
       </div>
 
@@ -493,7 +517,7 @@ export default function IdeogramMap({
             <>
               <div className="font-semibold text-wheat-900 dark:text-wheat-50">Chromosome {hover.chr}</div>
               <div className="text-wheat-700 dark:text-wheat-300">
-                {(chromosomeLength(hover.chr) / 1_000_000).toFixed(1)} Mb{genomeOf(hover.chr) ? ` · ${genomeOf(hover.chr)} genome` : ''}
+                {(lenOf(hover.chr) / U.per).toFixed(U.dp)} {U.label}{genomeOf(hover.chr) ? ` · ${genomeOf(hover.chr)} genome` : ''}
               </div>
             </>
           )}
@@ -511,7 +535,7 @@ export default function IdeogramMap({
                 {hover.item.type === 'metaqtl' && (
                   <div>
                     <span className="font-medium">Interval:</span>{' '}
-                    {(hover.item.start / 1_000_000).toFixed(2)} – {(hover.item.end / 1_000_000).toFixed(2)} Mb
+                    {(hover.item.start / U.per).toFixed(U.itemDp)} – {(hover.item.end / U.per).toFixed(U.itemDp)} {U.label}
                   </div>
                 )}
                 <div><span className="font-medium">Position:</span> {(hover.item.point / 1_000_000).toFixed(2)} Mb</div>

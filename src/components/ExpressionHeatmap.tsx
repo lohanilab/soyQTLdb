@@ -60,7 +60,7 @@ export default function ExpressionHeatmap({ genes, meta, filename, notes, candid
   const csv = () => downloadCSV(filename, shown.map((g) => {
     const o: Record<string, unknown> = { gene_id: g.id, chromosome: g.chr, start: g.start, end: g.end, strand: g.strand }
     meta.tissues.forEach((t, i) => { o[`tpm_${t.replace(/[^a-z0-9]+/gi, '_')}`] = g.tpm[i] })
-    o.max_tpm = g.max; o.peak_group = g.peak ?? ''; o.tau = g.tau ?? ''; o.seed_preferential = g.grainPref ? 1 : 0
+    o.max_tpm = g.max; o.peak_group = g.peak ?? ''; o.tau = g.tau ?? ''; o.grain_preferential = g.grainPref ? 1 : 0
     if (notes?.[g.id]) o.note = notes[g.id]
     const c = cand(g.id)
     if (candidates) o.reported_candidate_for = c ? c.map((e) => `${e[0]}${e[1] ? ` (${e[1]})` : ''} - ${e[2]}`).join(' | ') : ''
@@ -148,7 +148,7 @@ export default function ExpressionHeatmap({ genes, meta, filename, notes, candid
                     ))}
                     <td className="whitespace-nowrap pl-2 text-wheat-700 tabular-nums">
                       {g.max.toLocaleString()} · <span className="text-wheat-900">{g.peak ?? 'not expressed'}</span>
-                      {g.grainPref && <span className="ml-1 rounded bg-green-100 px-1 text-green-800">seed-pref.</span>}
+                      {g.grainPref && <span className="ml-1 rounded bg-green-100 px-1 text-green-800">grain-pref.</span>}
                       <span className="ml-2 text-wheat-500">{g.chr}:{(g.start / 1e6).toFixed(2)} Mb</span>
                       {cand(g.id) && (
                         <span className="ml-2 cursor-help rounded border border-amber-300 bg-amber-50 px-1 text-amber-900" title={candText(cand(g.id)!)}>

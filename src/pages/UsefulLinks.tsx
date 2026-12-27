@@ -55,9 +55,9 @@ const resources: Resource[] = [
     category: 'Database'
   },
   {
-    name: 'SoybeanQTLdb on GitHub',
-    url: 'https://github.com/lohanilab/soyQTLdb',
-    desc: 'Browse the soybean source tables and code, report a correction or suggest a study.',
+    name: 'WheatQTLdb v3.0',
+    url: 'https://wheatqtldbv3.org/',
+    desc: 'The wheat database this site is built from: the same QTL-to-gene-to-synteny workflow for bread wheat and its relatives.',
     logo: '',
     category: 'Database'
   },

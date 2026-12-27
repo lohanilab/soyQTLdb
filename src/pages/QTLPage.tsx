@@ -1,4 +1,5 @@
 import { ColumnDef } from '@tanstack/react-table'
+import { CrossCell } from '../components/CrossCell'
 import PutativeCell from '../components/PutativeCell'
 import { LocusLink } from '../components/LocusCard'
 import PageHero from '../components/PageHero'
@@ -48,7 +49,7 @@ const columns: ColumnDef<QTLRecord, any>[] = [
     cell: ({ row }) => <PutativeCell id={row.original.id} />,
   },
   { accessorKey: 'method', header: () => <GlossaryHeader label="Method" term="method" /> },
-  { accessorKey: 'cross', header: () => <GlossaryHeader label="Cross" term="cross" /> },
+  { accessorKey: 'cross', header: () => <GlossaryHeader label="Cross" term="cross" />, cell: ({ getValue }) => <CrossCell value={getValue()} /> },
   { accessorKey: 'population', header: () => <GlossaryHeader label="Population" term="population" /> },
   {
     accessorKey: 'reference',

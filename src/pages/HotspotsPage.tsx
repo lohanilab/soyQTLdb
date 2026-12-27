@@ -29,7 +29,7 @@ type Summary = {
 }
 
 const HOT = '#7044c0'
-const TRACK = '#28805b'
+const SUB: Record<string, string> = { A: '#2a78d6', B: '#1baf7a', D: '#eb6834' }
 const mb = (v: string | number) => (Number(v) / 1e6).toFixed(0)
 const clip = (n: number) => ({ getValue }: { getValue: () => unknown }) => {
   const s = String(getValue() ?? '')
@@ -61,7 +61,7 @@ const columns: ColumnDef<Hotspot, any>[] = [
     },
   },
   { accessorKey: 'n_studies', header: () => <span title="Independent studies with a QTL or GWAS hit inside the hotspot">Studies</span>, accessorFn: (r) => Number(r.n_studies) },
-  { accessorKey: 'peak_window_studies', header: () => <span title="Most studies in a single 1-Mb window of the hotspot">Peak / 1 Mb</span>, accessorFn: (r) => Number(r.peak_window_studies) },
+  { accessorKey: 'peak_window_studies', header: () => <span title="Most studies in a single 2-Mb window of the hotspot">Peak / 2 Mb</span>, accessorFn: (r) => Number(r.peak_window_studies) },
   { accessorKey: 'n_records', header: 'Records', accessorFn: (r) => Number(r.n_records) },
   { accessorKey: 'n_traits', header: 'Traits', accessorFn: (r) => Number(r.n_traits) },
   { accessorKey: 'dominant_category', header: 'Main category' },
@@ -72,7 +72,7 @@ const columns: ColumnDef<Hotspot, any>[] = [
   { accessorKey: 'min_q', header: () => <span title="Lowest Benjamini-Hochberg q of the hotspot's windows">Min q</span>, accessorFn: (r) => Number(r.min_q), cell: ({ getValue }) => Number(getValue()).toExponential(1) },
 ]
 
-/** Study support along one chromosome: one bar per 1-Mb window, hotspot windows in purple. */
+/** Study support along one chromosome: one bar per 2-Mb window, hotspot windows in orange. */
 function WindowProfile({ wins, chr, thr }: { wins: Win[]; chr: string; thr: number | null }) {
   const rows = wins.filter((w) => w.chromosome === chr)
   const W = 900, H = 180, P = { l: 36, r: 8, t: 10, b: 28 }
@@ -80,7 +80,7 @@ function WindowProfile({ wins, chr, thr }: { wins: Win[]; chr: string; thr: numb
   const maxY = Math.max(4, ...rows.map((w) => Number(w.n_studies)))
   const x = (v: number) => P.l + (v / maxX) * (W - P.l - P.r)
   const y = (v: number) => H - P.b - (v / maxY) * (H - P.t - P.b)
-  const ticks = Array.from({ length: Math.floor(maxX / 10e6) + 1 }, (_, i) => i * 10e6)
+  const ticks = Array.from({ length: Math.floor(maxX / 100e6) + 1 }, (_, i) => i * 100e6)
   const [hover, setHover] = useState<Win | null>(null)
   return (
     <div className="relative">
@@ -93,7 +93,7 @@ function WindowProfile({ wins, chr, thr }: { wins: Win[]; chr: string; thr: numb
           return (
             <rect key={w.start} x={x(Number(w.start))} width={Math.max(1, x(Number(w.end)) - x(Number(w.start)) - 0.5)}
               y={y(Number(w.n_studies))} height={y(0) - y(Number(w.n_studies))}
-              fill={s ? HOT : TRACK} opacity={s ? 1 : 0.55} onMouseEnter={() => setHover(w)} onMouseLeave={() => setHover(null)} />
+              fill={s ? HOT : SUB[chr[1]]} opacity={s ? 1 : 0.55} onMouseEnter={() => setHover(w)} onMouseLeave={() => setHover(null)} />
           )
         })}
         {thr != null && <g><line x1={P.l} x2={W - P.r} y1={y(thr)} y2={y(thr)} stroke={HOT} strokeDasharray="4 3" /><text x={W - P.r} y={y(thr) - 3} fontSize="10" textAnchor="end" fill={HOT}>significance threshold: {thr} studies</text></g>}
@@ -125,7 +125,7 @@ function HotspotKaryotype({ hs, wins, chr, onPick }: { hs: Hotspot[]; wins: Win[
         return (
           <g key={c} onClick={() => onPick(c)} className="cursor-pointer">
             <text x={L - 6} y={yy + 10} fontSize="10" textAnchor="end" fontWeight={c === chr ? 700 : 400} fill="#3b352c">{c}</text>
-            <rect x={L} y={yy + 3} width={w} height={8} rx={4} fill={TRACK} opacity={c === chr ? 0.45 : 0.22} />
+            <rect x={L} y={yy + 3} width={w} height={8} rx={4} fill={SUB[c[1]]} opacity={c === chr ? 0.45 : 0.22} />
             {hs.filter((h) => h.chromosome === c).map((h) => (
               <rect key={h.hotspot_id} x={L + (Number(h.start) / maxL) * (W - L - 10)} y={yy + 1}
                 width={Math.max(3, ((Number(h.end) - Number(h.start)) / maxL) * (W - L - 10))} height={12} fill={HOT}>
@@ -192,7 +192,7 @@ export default function HotspotsPage() {
               <li>A study counts once per 1-Mb window, however many records or environments it reports there, so one large study cannot make a hotspot by itself.</li>
               <li>Null model: each study keeps its number of occupied windows, placed at random across the genome ({s?.n_perm ?? 1000} permutations). Window p-values are corrected with Benjamini-Hochberg; windows with q &lt; {s?.fdr ?? 0.01} are significant, and adjacent ones merge into a hotspot.</li>
               <li>Positions come from the record's markers, from cM interpolation on its genetic map, or from genome alignment of ZH13 and Wm82.a2 coordinates (see the Placement column of each record). cM-interpolated intervals are the least precise. Seed composition and plant morphology are the largest shares of the data, so they often lead the category list.</li>
-              <li>The genes column opens the ranked genes of the hotspot with expression and annotation evidence.</li>
+              <li>Same method as WheatQTLdb and CottonQTLome. The genes column opens the ranked genes of the hotspot with expression and annotation evidence.</li>
             </ul>
           </section>
         </div>
