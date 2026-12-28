@@ -8,6 +8,7 @@ const items = [
   { to: '/data/metaqtl', icon: GitBranch, title: 'MetaQTL', desc: 'Consensus QTL regions across studies.' },
   { to: '/hotspots', icon: Flame, title: 'QTL hotspots', desc: '1-Mb windows where more independent studies map QTL than chance would give, with the genes inside.' },
   { to: '/data/candidate-genes', icon: Dna, title: 'Candidate Genes', desc: 'Genes underlying QTL regions.' },
+  { to: '/data/eqtl', icon: BarChart3, title: 'Expression QTL', desc: 'Loci that control gene expression in leaf and developing seed, with the meta-QTL that contain each gene.' },
   { to: '/expression', icon: BarChart3, title: 'Gene expression', desc: 'Expression of soybean genes in 29 tissues from root and nodule to seed, by gene or for the genes in a QTL interval.' },
   { to: '/convert', icon: ArrowRightLeft, title: 'Assembly conversion', desc: 'Convert positions and QTL intervals from Wm82.a2 or ZH13 v2 to Wm82.a4 using whole-chromosome alignment blocks.' },
   { to: '/map', icon: MapIcon, title: 'Genome Map', desc: 'Ideogram, circos and linkage (cM) views of QTLs and MetaQTLs.' },

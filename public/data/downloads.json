@@ -28,6 +28,15 @@
    "bytes": 181617
   },
   {
+   "group": "QTL and GWAS",
+   "title": "Expression QTL (eQTL)",
+   "path": "eqtl.csv",
+   "description": "Published expression QTL from three studies (leaf and developing seed): the gene controlled, the position of the eQTL on Wm82.a4, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
+   "rows": 21897,
+   "columns": 19,
+   "bytes": 4303967
+  },
+  {
    "group": "Analyses",
    "title": "Putative candidate genes by position",
    "path": "putative_candidates.csv.gz",
