@@ -19,6 +19,8 @@ line,parent,role,source
 ((Asgrow3313 x Asgrow3733) x Pioneer9303),Pioneer9303,parent2,reported
 ((Asgrow3733 x Resnik) x Asgrow3733),Asgrow3733,parent1,reported
 ((Asgrow3733 x Resnik) x Asgrow3733),(Asgrow3733 x Resnik),parent2,reported
+((BR-16 x FT Manacá) x OCEPAR-8),(BR-16 x FT Manacá),parent1,parsed from the cross in the name
+((BR-16 x FT Manacá) x OCEPAR-8),OCEPAR-8,parent2,parsed from the cross in the name
 ((Centennial x D73-4124) x (Pioneer5482 x Centennial)),(Centennial x D73-4124),parent1,reported
 ((Centennial x D73-4124) x (Pioneer5482 x Centennial)),(Pioneer5482 x Centennial),parent2,reported
 ((Clark(6) x T201) x (Clark(6) x T145)),(Clark(6) x T145),parent1,reported
@@ -497,6 +499,16 @@ line,parent,role,source
 (BoggsRR(6) x G93-9009),G93-9009,parent2,reported
 (Bonus x Cutler),Bonus,parent1,reported
 (Bonus x Cutler),Cutler,parent2,reported
+(BR 13(3) x (BR 16 x Ocepar 9 SS-1)),BR 13(3),parent1,parsed from the cross in the name
+(BR 13(3) x (BR 16 x Ocepar 9 SS-1)),(BR 16 x Ocepar 9 SS-1),parent2,parsed from the cross in the name
+(BR 16 x Ocepar 9 SS-1),BR-16,parent1,parsed from the cross in the name
+(BR 16 x Ocepar 9 SS-1),Ocepar 9 SS-1,parent2,parsed from the cross in the name
+(BR 27 x Cristalina),BR 27,parent1,parsed from the cross in the name
+(BR 27 x Cristalina),Cristalina,parent2,parsed from the cross in the name
+(BR-16 x FT Manacá),BR-16,parent1,parsed from the cross in the name
+(BR-16 x FT Manacá),FT Manacá,parent2,parsed from the cross in the name
+(BR-16(2) x Ocepar 8),BR-16,parent1,parsed from the cross in the name
+(BR-16(2) x Ocepar 8),OCEPAR-8,parent2,parsed from the cross in the name
 (Bragg x Davis),Bragg,parent1,reported
 (Bragg x Davis),Davis,parent2,reported
 (Bragg x PI229358),Bragg,parent1,reported
@@ -513,6 +525,8 @@ line,parent,role,source
 (Bragg(3) x PI96035),PI96035,parent2,reported
 (Bravor x Hefeng25)(2),Bravor,parent1,reported
 (Bravor x Hefeng25)(2),Hefeng25,parent2,reported
+(Braxton(2) x (BR 27 x Cristalina)),Braxton,parent1,parsed from the cross in the name
+(Braxton(2) x (BR 27 x Cristalina)),(BR 27 x Cristalina),parent2,parsed from the cross in the name
 (Brim x N88-431),Brim,parent1,reported
 (Brim x N88-431),N88-431,parent2,reported
 (Buckshot723 x (DPX2384(2) x MON40-3-2)),Buckshot723,parent1,reported
@@ -573,6 +587,8 @@ line,parent,role,source
 (CGL4504D0C x MON89788),MON89788,parent2,reported
 (CGL4504D0CC x MON89788),CGL4504D0CC,parent1,reported
 (CGL4504D0CC x MON89788),MON89788,parent2,reported
+(Changnong 4 x Heinong 23),changnong-4,parent1,parsed from the cross in the name
+(Changnong 4 x Heinong 23),Heinong 23,parent2,parsed from the cross in the name
 (Chico x PI437296),Chico,parent1,reported
 (Chico x PI437296),PI437296,parent2,reported
 (Chief x Macoupin),Chief,parent1,reported
@@ -903,6 +919,8 @@ line,parent,role,source
 (Ellis(4) x TN13-5001),TN13-5001,parent2,reported
 (Ellis(4) x TN13-5001LL),Ellis,parent1,reported
 (Ellis(4) x TN13-5001LL),TN13-5001LL,parent2,reported
+(Embrapa 4(3) x Tracy-M),Embrapa 4(3),parent1,parsed from the cross in the name
+(Embrapa 4(3) x Tracy-M),TracyM,parent2,parsed from the cross in the name
 (Essex x L69-4143),Essex,parent1,reported
 (Essex x L69-4143),L69-4143,parent2,reported
 (Essex x Vance),Essex,parent1,reported
@@ -4688,6 +4706,8 @@ AR18-381046,AR11-314026,parent1,reported
 AR18-381046,U11-614119,parent2,reported
 AR3(A00-882130),(NorthrupKingS20-20 x Asgrow2234),parent1,reported
 AR3(A00-882130),Pioneer9254,parent2,reported
+Aram,Bosug,parent1,cultivar paper
+Aram,Camp,parent2,cultivar paper
 Archer,(PRX54-59 x BSR101),parent1,reported
 Archer,(Williams82 x BSR101),parent2,reported
 Ardir,Asgrow A3127,parent1,SoyBase parentage
@@ -5155,6 +5175,8 @@ BA847094,DPL3519s,parent1,reported
 BA847094,SyngentaS59-V6,parent2,reported
 BA914285,B821241,parent1,reported
 BA914285,Pioneer9662,parent2,reported
+Baekse,F-1-9,parent1,cultivar paper
+Baekse,F-1-6,parent2,cultivar paper
 BARC-7,CX797-21,parent1,reported
 BARC-7,D80-6931,parent2,reported
 Barc6,CX797-21,parent1,reported
@@ -5211,6 +5233,8 @@ Bienville,Ogden,parent1,reported
 Bienville,Pelican#2,parent2,reported
 BilomiNo.3,PI 240664,parent1,SoyBase parentage
 Biloxi,PI 23211,parent1,SoyBase parentage
+Bindou 2,Jidou 12,parent1,cultivar paper
+Bindou 2,Liaodou 11,parent2,cultivar paper
 BK-17-1-4,(Calland x Altona),parent1,reported
 BK-17-1-4,Holmberg840-7-3,parent2,reported
 Blackhawk,Mukden,parent1,reported
@@ -5239,6 +5263,32 @@ Brookings,A00-711063,parent1,SoyBase parentage
 Brookings,SD98-595,parent2,SoyBase parentage
 Brooks,Bragg,parent1,SoyBase parentage
 Brooks,Hood,parent2,SoyBase parentage
+BRS 138,BR-16,parent1,cultivar paper
+BRS 138,BR 85-16140,parent2,cultivar paper
+BRS 153,Embrapa1,parent1,cultivar paper
+BRS 153,Braxton,parent2,cultivar paper
+BRS 154,Embrapa1,parent1,cultivar paper
+BRS 154,Braxton,parent2,cultivar paper
+BRS 181,FT-Abyara,parent1,cultivar paper
+BRS 181,BR 83-147,parent2,cultivar paper
+BRS 182,((BR-16 x FT Manacá) x OCEPAR-8),parent1,cultivar paper
+BRS 182,BR 83-147,parent2,cultivar paper
+BRS 205,(BR-16(2) x Ocepar 8),parent1,cultivar paper
+BRS 205,TracyM,parent2,cultivar paper
+BRS 206,BR85-18565,parent1,cultivar paper
+BRS 206,(Embrapa 4(3) x Tracy-M),parent2,cultivar paper
+BRS 285,BRS 133,parent1,cultivar paper
+BRS 285,CD 201,parent2,cultivar paper
+BRS 66,BR 83-147,parent1,cultivar paper
+BRS 66,FT-Abyara,parent2,cultivar paper
+BRS Petala,Bragg,parent1,cultivar paper
+BRS Petala,(Braxton(2) x (BR 27 x Cristalina)),parent2,cultivar paper
+BRS Raimunda,Braxton,parent1,cultivar paper
+BRS Raimunda,BR93-31857,parent2,cultivar paper
+BRS Rosa,FT Guaira,parent1,cultivar paper
+BRS Rosa,FT Estrela,parent2,cultivar paper
+BRSGO 204,(BR 13(3) x (BR 16 x Ocepar 9 SS-1)),parent1,cultivar paper
+BRSGO 204,Braxton,parent2,cultivar paper
 Bryan,Bedford,parent1,reported
 Bryan,Centennial,parent2,reported
 BSR101,A76-304020,parent1,reported
@@ -5712,6 +5762,8 @@ CFS2000,C1426,parent1,SoyBase parentage
 CFS2000,AmsoyPhyt4,parent2,SoyBase parentage
 Chamberlain,A76-304020,parent1,reported
 Chamberlain,LandOLakesMax,parent2,reported
+Changdou 18,Jindou 25,parent1,cultivar paper
+Changdou 18,Jiunong 20,parent2,cultivar paper
 Chapman,A79-236002,parent1,reported
 Chapman,HW79149,parent2,reported
 Charlee,PI71663,parent1,SoyBase parentage
@@ -5719,6 +5771,8 @@ Charleston,HC74-643RE,parent1,reported
 Charleston,HC78-676,parent2,reported
 CharlestonBC,Charleston,parent1,reported
 CharlestonBC,Sprite87,parent2,reported
+Cheonga,Sinpaldal2,parent1,cultivar paper
+Cheonga,SS91809,parent2,cultivar paper
 Cherokee,PI93057,parent1,SoyBase parentage
 Chesapeake,Essex,parent1,reported
 Chesapeake,V71-793,parent2,reported
@@ -5730,6 +5784,8 @@ Chippewa,Lincoln,parent1,reported
 Chippewa,Richland,parent2,reported
 Chippewa64,Blackhawk,parent1,reported
 Chippewa64,Chippewa,parent2,reported
+Choseon,Jinpum 2,parent1,cultivar paper
+Choseon,PI408155,parent2,cultivar paper
 Cisne,Asgrow3733,parent1,reported
 Cisne,Burlison,parent2,reported
 CL04-132315,CL0J173-6-2,parent1,reported
@@ -7107,6 +7163,10 @@ DA1585-564F,DA14c034-03-14,parent1,reported
 DA1585-564F,PI587982A,parent2,reported
 DA60-13-1,D49-2491,parent1,reported
 DA60-13-1,Hawkeye,parent2,reported
+Dadrim,Milyang231,parent1,cultivar paper
+Dadrim,Chamol,parent2,cultivar paper
+Daepung,Baekwon,parent1,cultivar paper
+Daepung,Sinpaldal2,parent2,cultivar paper
 Dairyland DSR141,Chippewa64,parent1,SoyBase parentage
 Dairyland DSR141,Amsoy,parent2,SoyBase parentage
 Dairyland DSR171,Wayne,parent1,SoyBase parentage
@@ -8768,6 +8828,10 @@ Ga80-1413,Centennial,parent1,reported
 Ga80-1413,F71-1138,parent2,reported
 Gail,D60-9647,parent1,reported
 Gail,Hood,parent2,reported
+Ganghan,Taeseon,parent1,cultivar paper
+Ganghan,Cheonga,parent2,cultivar paper
+Gangpoong,Suwon 223,parent1,cultivar paper
+Gangpoong,SS 00419,parent2,cultivar paper
 GASF98-114,Benning,parent1,reported
 GASF98-114,PI619083,parent2,reported
 GaSoy17,Bragg,parent1,reported
@@ -8825,6 +8889,10 @@ GT 1440,Mitchell,parent1,SoyBase parentage
 GT 1440,Exp40306,parent2,SoyBase parentage
 GT1380,L66L-140,parent1,SoyBase parentage
 GT1380,Adams,parent2,SoyBase parentage
+Guixia 2,Fushui,parent1,cultivar paper
+Guixia 2,Gui 190,parent2,cultivar paper
+Guixiandou 1,Wupiqingren,parent1,cultivar paper
+Guixiandou 1,Guizao 1,parent2,cultivar paper
 Gutwein 180,Harosoy63,parent1,SoyBase parentage
 Gutwein 180,PI248406,parent2,SoyBase parentage
 Gutwein 221,Corsoy,parent1,SoyBase parentage
@@ -8833,6 +8901,8 @@ Gutwein 225,SRF150,parent1,SoyBase parentage
 Gutwein 225,SRF200,parent2,SoyBase parentage
 Gutwein 421,Clark63,parent1,SoyBase parentage
 Gutwein 421,D61-6141,parent2,SoyBase parentage
+Gyeongheukcheong,RCS640,parent1,cultivar paper
+Gyeongheukcheong,Geomjeongsaeol,parent2,cultivar paper
 H00180,Pioneer9481,parent1,reported
 H00180,Pioneer94B81,parent2,reported
 H02173,Pioneer93B82,parent1,reported
@@ -8940,6 +9010,8 @@ Habaro,PI20405,parent1,reported (one parent)
 Haberlandt,PI6396,parent1,reported (one parent)
 Hack,K1028,parent1,reported
 Hack,L70T543G,parent2,reported
+Haewon,Bosug,parent1,cultivar paper
+Haewon,Somyeong,parent2,cultivar paper
 Hagood,Centennial,parent1,reported
 Hagood,Young,parent2,reported
 Hale3,D51-4969,parent1,reported (one parent)
@@ -9035,6 +9107,8 @@ Hawkeye63,Blackhawk,parent1,reported
 Hawkeye63,Hawkeye,parent2,reported
 Hayes,Amcor,parent1,reported
 Hayes,Williams82,parent2,reported
+Hayoung,F4-4,parent1,cultivar paper
+Hayoung,15G1,parent2,cultivar paper
 Hayseed,PI71525,parent1,SoyBase parentage
 HB3-X594,HSCB2,parent1,reported
 HB3-X594,Hutcheson,parent2,reported
@@ -9278,10 +9352,28 @@ HCElfBC,Elf,parent1,reported
 HCElfBC,Williams82,parent2,reported
 HDCGoshen,IA1008,parent1,reported
 HDCGoshen,RCAT9910,parent2,reported
+Heihe 52,Heihe-18,parent1,cultivar paper
+Heihe 52,Sui-97-7049,parent2,cultivar paper
+Heike 88,Heijiao 08-1611,parent1,cultivar paper
+Heike 88,Heihe 43,parent2,cultivar paper
+Heinong 51,Heinong 37,parent1,cultivar paper
+Heinong 51,He93-1538,parent2,cultivar paper
+Heinong 551,Heinong44,parent1,cultivar paper
+Heinong 551,Hefeng 47,parent2,cultivar paper
+Heinong 68,Heinong44,parent1,cultivar paper
+Heinong 68,Suinong14,parent2,cultivar paper
+Hejiao 98-1246,Beifeng11,parent1,cultivar paper
+Hejiao 98-1246,Elf,parent2,cultivar paper
 Henderson,G92-1110,parent1,reported
 Henderson,NC-Raleigh,parent2,reported
 Hendricks,M74-349,parent1,reported
 Hendricks,M77-210,parent2,reported
+Henong 59,Hefeng 39,parent1,cultivar paper
+Henong 59,Hejiao 98-1246,parent2,cultivar paper
+Henong 62,Beifeng11,parent1,cultivar paper
+Henong 62,Hefeng 41,parent2,cultivar paper
+Henong 64,Hobbit,parent1,cultivar paper
+Henong 64,Jiufeng10,parent2,cultivar paper
 HF00-022,OXC-9227-4,parent1,reported
 HF00-022,OXC-9227-7,parent2,reported
 HF01-0821,HF92-080,parent1,reported
@@ -9313,6 +9405,8 @@ Highpro1,GASF98-114,parent1,reported
 Highpro1,Wyandot,parent2,reported
 Hill,D49-2525,parent1,reported
 Hill,D63-215,parent2,reported
+Hipro,Saedanbaek,parent1,cultivar paper
+Hipro,Daepung,parent2,cultivar paper
 HL17619014,Pioneer93Y90,parent1,reported
 HL17619014,Pioneer94M90,parent2,reported
 HL17619026,Pioneer94M90,parent1,reported
@@ -9455,6 +9549,8 @@ HM8777,A79-236002,parent1,reported
 HM8777,Century84,parent2,reported
 HM8778,HW79149,parent1,reported
 HM8778,Zane,parent2,reported
+Hoban,GWS 91,parent1,cultivar paper
+Hoban,Jinpum,parent2,cultivar paper
 Hobbit,Ransom,parent1,reported
 Hobbit,Williams,parent2,reported
 Hobbit87,Hobbit,parent1,reported
@@ -9478,6 +9574,8 @@ Holt,Harper,parent1,reported
 Holt,Sherman,parent2,reported
 Hood,N45-745,parent1,reported
 Hood,Roanoke,parent2,reported
+Hosim,17D,parent1,cultivar paper
+Hosim,S08-14788,parent2,cultivar paper
 Howard,Bedford,parent1,reported
 Howard,Kirby,parent2,reported
 Hoyt,Elf,parent1,reported
@@ -9720,10 +9818,13 @@ Illini3648N,LD06-7620,parent1,reported
 Illini3648N,Syngenta05BR006009,parent2,reported
 Illini4218N,BN09002129,parent1,reported
 Illini4218N,LD09-3913,parent2,reported
+Ilpumgeomjeong,SLSB87-3,parent1,cultivar paper
+Ilpumgeomjeong,YS558,parent2,cultivar paper
 ImprovedPelican,PI60406,parent1,reported
 ImprovedPelican,Tanloxi,parent2,reported
 Ina,Hartwig,parent1,reported
 Ina,Jack,parent2,reported
+Indira Soya 9,JS 80-21,parent1,cultivar paper
 Iroquois,Asgrow2943,parent1,reported
 Iroquois,LN81-1029,parent2,reported
 IRV Ex4731,Amsoy,parent1,SoyBase parentage
@@ -9808,6 +9909,10 @@ JacquesJ231,Corsoy,parent1,reported
 JacquesJ231,(Hodgson x Calland),parent2,reported
 Jake,Anand,parent1,reported
 Jake,S94-1867,parent2,reported
+Jangpung,Shingi,parent1,cultivar paper
+Jangpung,SS03102-B-B-3S-21-4,parent2,cultivar paper
+Jayang,F1-37(8),parent1,cultivar paper
+Jayang,18A1,parent2,cultivar paper
 Jeff,Centennial,parent1,reported
 Jeff,(R72-2647(3) x D72-C57),parent2,reported
 Jewel,Corsoy,parent1,reported
@@ -9870,10 +9975,58 @@ JH8069431,JH7380284,parent1,reported
 JH8069431,Pioneer92B38,parent2,reported
 JH8069435,JH7380284,parent1,reported
 JH8069435,Pioneer92B38,parent2,reported
+Jiadou 1,Dongnong 42,parent1,cultivar paper
+Jiadou 1,Yijia 97-172,parent2,cultivar paper
 Jim,KG20,parent1,reported
 Jim,M81-18,parent2,reported
+Jindou 40,Jindou19,parent1,cultivar paper
+Jindou 40,Fengdou 21,parent2,cultivar paper
+Jindou 41,Jindou19,parent1,cultivar paper
+Jindou 41,Narrow-leaf soybean,parent2,cultivar paper
+Jinong 19,gongjiao 90208-114,parent1,cultivar paper
+Jinong 19,gongjiao 89183-8,parent2,cultivar paper
+Jinong 23,jilin 30,parent1,cultivar paper
+Jinong 23,gongjiao 89183-8,parent2,cultivar paper
+Jinong 24,jilin 29,parent1,cultivar paper
+Jinong 24,jiujiao 86593,parent2,cultivar paper
+Jinong 26,jilin 27,parent1,cultivar paper
+Jinong 26,DG3256,parent2,cultivar paper
+Jinong 28,jinong 9,parent1,cultivar paper
+Jinong 28,ARIRA,parent2,cultivar paper
+Jinong 30,jinong 8901-20,parent1,cultivar paper
+Jinong 30,gongjiao 9309-9,parent2,cultivar paper
+Jinong 36,CN03-29,parent1,cultivar paper
+Jinong 36,CN03-30,parent2,cultivar paper
+Jinong 39,jiujiao 9638-7,parent1,cultivar paper
+Jinong 39,jinong 9128-27,parent2,cultivar paper
+Jinong 40,SY05-9,parent1,cultivar paper
+Jinong 40,SY05-8,parent2,cultivar paper
+Jinong 7,(Changnong 4 x Heinong 23),parent1,cultivar paper
+Jinong 7,Jilin 20,parent2,cultivar paper
+Jinyang,Jinpumkong2ho,parent1,cultivar paper
+Jinyang,GS301,parent2,cultivar paper
+Jiyu 504,Liao95024,parent1,cultivar paper
+Jiyu 504,Jiyu 60,parent2,cultivar paper
+Jiyu 506,Zhongzuo122,parent1,cultivar paper
+Jiyu 506,Jiyu71,parent2,cultivar paper
 Johnston,Hutton,parent1,reported
 Johnston,N70-2173,parent2,reported
+JS 20-34,JS 98-63,parent1,cultivar paper
+JS 20-34,PK 768,parent2,cultivar paper
+JS 20-69,JS 97-52,parent1,cultivar paper
+JS 20-69,SL 710,parent2,cultivar paper
+JS 20-98,JS 97-52,parent1,cultivar paper
+JS 20-98,SL 710,parent2,cultivar paper
+JS 335,JS 78-77,parent1,cultivar paper
+JS 335,JS 71-05,parent2,cultivar paper
+JS 76-205,Kalitur,parent1,cultivar paper
+JS 76-205,Bragg,parent2,cultivar paper
+JS 80-21,JS 75-1,parent1,cultivar paper
+JS 80-21,PK73-94,parent2,cultivar paper
+JS 93-05,PS 73-22,parent1,cultivar paper
+JS 95-60,PS 73-22,parent1,cultivar paper
+JS 97-52,PK 327,parent1,cultivar paper
+JS 97-52,L 129,parent2,cultivar paper
 JTN-033,Anand,parent1,reported
 JTN-033,MD94-5396,parent2,reported
 JTN-4119,5601T,parent1,reported
@@ -10427,8 +10580,12 @@ KG60,BK22-1-3,parent2,reported
 Kingwa,Peking,parent1,reported (one parent)
 Kirby,Centennial,parent1,reported
 Kirby,[Forrest x (Cobb x D68-216)],parent2,reported
+Kkari1ho,Cheongja3ho,parent1,cultivar paper
+Kkari1ho,IT105279,parent2,cultivar paper
 Kottman,HS88-4988,parent1,reported
 Kottman,HS88-7363,parent2,reported
+KS-103,JS 335,parent1,cultivar paper
+KS-103,EC-241780,parent2,cultivar paper
 KS4303sp,Jack,parent1,reported
 KS4303sp,Mercury,parent2,reported
 KS4602N,Delsoy4710,parent1,reported
@@ -14088,6 +14245,8 @@ M99-286149,IA1008,parent1,reported
 M99-286149,Pioneer9234,parent2,reported
 M99-386097,Kato,parent1,reported
 M99-386097,M89-1006,parent2,reported
+MA/BR 64,FT-Seriema,parent1,cultivar paper
+MA/BR 64,BR-10,parent2,cultivar paper
 Mack,Lee68,parent1,reported
 Mack,[(NC55(3) x S62-5-16-12) x RA63-19-2],parent2,reported
 Mack x Forrest x J74-45 x Epps,Epps,parent1,reported
@@ -14095,6 +14254,8 @@ Mack x Forrest x J74-45 x Epps,((Mack x Forrest) x J74-45),parent2,reported
 Macon,Resnik,parent1,reported
 Macon,Sherman,parent2,reported
 Macoupin,MammothYellow,parent1,reported (one parent)
+MACS 450,Bragg,parent1,cultivar paper
+MACS 450,MACS 111,parent2,cultivar paper
 MadisonGL2810,Hark,parent1,reported
 MadisonGL2810,S20,parent2,reported
 Magellan,Harper,parent1,reported
@@ -14132,7 +14293,11 @@ Mandarin(Ottawa),Mandarin,parent1,reported (one parent)
 Mandell,Manchu,parent1,reported (one parent)
 Manokin,D78-7424,parent1,reported
 Manokin,L70L-3048,parent2,reported
+Manpoong,Dongsan 121,parent1,cultivar paper
+Manpoong,Sprite,parent2,cultivar paper
 Mansoy,Manchu,parent1,reported (one parent)
+Mansu,Suwon 192,parent1,cultivar paper
+Mansu,Suwon 196,parent2,cultivar paper
 MapleAmber,(Harosoy63 x Altona),parent1,reported
 MapleAmber,Holmberg840-7-3,parent2,reported
 MapleArrow,Harosoy63,parent1,reported
@@ -14155,6 +14320,12 @@ Marshall,(A55-5629-4 x PI248404),parent1,reported
 Marshall,Provar,parent2,reported
 Matsoy,Amsoy,parent1,reported
 Matsoy,Corsoy,parent2,reported
+MAUS 61,JS 71-1,parent1,cultivar paper
+MAUS 61,PK73-94,parent2,cultivar paper
+MAUS 71,JS 71-05,parent1,cultivar paper
+MAUS 71,JS 87-38,parent2,cultivar paper
+MAUS 725,JS 93-05,parent1,cultivar paper
+MAUS 725,MAUS 71,parent2,cultivar paper
 Maverick,LN86-4668,parent1,reported
 Maverick,Resnik,parent2,reported
 Maxcy,D76-9665,parent1,reported
@@ -14356,6 +14527,8 @@ ME6400079,HL3060460,parent1,reported
 ME6400079,YB48M01,parent2,reported
 Mead,Bonus,parent1,reported
 Mead,Wayne,parent2,reported
+Meng 9803,Hongyin 1,parent1,cultivar paper
+Meng 9803,Zheng 492,parent2,cultivar paper
 Mercury,Hobbit,parent1,reported
 Mercury,T208,parent2,reported
 Merit,Blackhawk,parent1,reported
@@ -16461,6 +16634,8 @@ NE3400,MSBP1,parent1,reported (one parent)
 Nebsoy,C1430,parent1,reported
 Nebsoy,C1432,parent2,reported
 NemaShirazu,GedenShirazu,parent1,reported (one parent)
+Neulchan,SS91501-9-1-1,parent1,cultivar paper
+Neulchan,SS96205,parent2,cultivar paper
 Newton,BSR101,parent1,SoyBase parentage
 Newton,CN210,parent2,SoyBase parentage
 NKS40-55,Beeson,parent1,reported
@@ -16491,6 +16666,8 @@ NMS5-111-6,N7103,parent1,reported
 NMS5-111-6,PI366122,parent2,reported
 NMS5-253-1-537,N7103,parent1,reported
 NMS5-253-1-537,PI366122,parent2,reported
+Noksim,Ilpumgeomjeong,parent1,cultivar paper
+Noksim,PI547426,parent2,cultivar paper
 Norchief,Flambeau,parent1,reported
 Norchief,Hawkeye,parent2,reported
 Norman,Acme,parent1,reported
@@ -16537,6 +16714,11 @@ NP5851570,EX26C03,parent1,reported
 NP5851570,YB38F03,parent2,reported
 NP8089672,Pioneer93M11,parent1,reported
 NP8089672,YB35N04,parent2,reported
+NRC 37,Gaurav,parent1,cultivar paper
+NRC 37,Punjab 1,parent2,cultivar paper
+NRC 7,S 69-96,parent1,cultivar paper
+NRC 86,RKS 15,parent1,cultivar paper
+NRC 86,EC 481309,parent2,cultivar paper
 NSTPR14-353,N6001,parent1,reported
 NSTPR14-353,Young,parent2,reported
 NSTPR14-358,N6001,parent1,reported
@@ -21288,6 +21470,10 @@ Pioneer98Y11,Pintado,parent1,reported
 Pioneer98Y11,Pioneer96B32,parent2,reported
 Pixie,Ransom,parent1,reported
 Pixie,Williams,parent2,reported
+PK 472,Hardee,parent1,cultivar paper
+PK 472,Punjab 1,parent2,cultivar paper
+PK-308,T-31,parent1,cultivar paper
+PK-308,Hardee,parent2,cultivar paper
 PL 6712424,Wayne,parent1,SoyBase parentage
 PL 6712424,Harosoy,parent2,SoyBase parentage
 PL 6940104,Grant,parent1,SoyBase parentage
@@ -21355,6 +21541,8 @@ PRX9-249,PI54615-1,parent1,reported
 PRX9-249,PI86972-1,parent2,reported
 PRX9-274,PI54615-1,parent1,reported
 PRX9-274,PI86972-1,parent2,reported
+PS 1092,PK 327,parent1,cultivar paper
+PS 1092,PK 146,parent2,cultivar paper
 PS42,B216,parent1,reported
 PS42,BK22-1-3,parent2,reported
 Pyramid,Franklin,parent1,reported
@@ -22172,6 +22360,8 @@ RJS41001,Pioneer94B54,parent1,reported
 RJS41001,YB32J01,parent2,reported
 RJS57003,71165G032,parent1,reported
 RJS57003,YB54M02,parent2,reported
+RKS 24,PK 472,parent1,cultivar paper
+RKS 24,PK 1024,parent2,cultivar paper
 RO1-52F,Minsoy,parent1,reported
 RO1-52F,R93-5455,parent2,reported
 Roanoke,Nanking,parent1,reported (one parent)
@@ -22182,6 +22372,8 @@ RoseNonpop,Haberlandt,parent1,reported (one parent)
 Rps1kBC4ofPioneer9273,Pioneer9273,parent1,reported (one parent)
 RS2300,:66L-140,parent1,reported
 RS2300,C1453,parent2,reported
+RVS 2001-4,JS 93-01,parent1,cultivar paper
+RVS 2001-4,EC 390981,parent2,cultivar paper
 RxEF59-79,EF59,parent1,reported
 RxEF59-79,Ripley,parent2,reported
 S-100,Illini,parent1,reported (one parent)
@@ -23323,6 +23515,14 @@ SA18-8568,SA13-1310,parent2,reported
 SA18-9109,K13-1515,parent1,reported
 SA18-9109,SA13-2692,parent2,reported
 Sac,PI80462,parent1,reported (one parent)
+Saebaram,Seonheuk,parent1,cultivar paper
+Saebaram,RCS640,parent2,cultivar paper
+Saedanbaek,SS92414,parent1,cultivar paper
+Saedanbaek,MD87L,parent2,cultivar paper
+Saedeul,IT224183,parent1,cultivar paper
+Saedeul,Daepung,parent2,cultivar paper
+Saegeum,Daepung,parent1,cultivar paper
+Saegeum,SS98207-3SSD-168,parent2,cultivar paper
 Saluki 4411,LS93-0375,parent1,SoyBase parentage
 Saluki 4411,Ina,parent2,SoyBase parentage
 Sampson,Bragg,parent1,reported
@@ -23963,6 +24163,8 @@ Seminole,PI93058,parent1,reported (one parent)
 Semmes,D49-2491,parent1,reported
 Semmes,D51-5427,parent2,reported
 Seneca,FC03654,parent1,reported (one parent)
+Seum,IT21785,parent1,cultivar paper
+Seum,Wonkwang,parent2,cultivar paper
 SG08002123,02JR318004,parent1,reported
 SG08002123,3607F9-AOYN,parent2,reported
 SG08002154,[02KG2190166 x (04KG128222(2) x 3607F9-AOYN)],parent1,reported
@@ -24020,6 +24222,8 @@ SJ934809,SyngentaS38-T8,parent1,reported
 SJ934809,SyngentaS42-H1,parent2,reported
 Skylla,DairylandDSR217,parent1,reported
 Skylla,NorthrupKingS19-90,parent2,reported
+SL 525,PK 416,parent1,cultivar paper
+SL 525,PK 1023,parent2,cultivar paper
 SL-1,(Clark(3) x Blackhawk),parent1,reported
 SL-1,(Clark(3) x S4-1714),parent2,reported
 SL1-H,(Clark(5) x L49-4091),parent1,reported
@@ -24057,6 +24261,10 @@ SN94-4337,Jack,parent1,reported
 SN94-4337,Pioneer9341,parent2,reported
 Sohoma,Davis,parent1,reported
 Sohoma,Lee68,parent2,reported
+Soman,Socheong2ho,parent1,cultivar paper
+Soman,Nampung,parent2,cultivar paper
+Soramizuki,Fukuyutaka A1 gou,parent1,cultivar paper
+Soramizuki,UA4805,parent2,cultivar paper
 SouthernStatesSS516,Asgrow4997,parent1,reported
 SouthernStatesSS516,Asgrow5474,parent2,reported
 Soygenetics96-22065,Soy04-11,parent1,reported (one parent)
@@ -24176,6 +24384,8 @@ Summit,HS99-4045,parent1,reported
 Summit,IA3023,parent2,reported
 Surge,A86-204022,parent1,reported
 Surge,Kato,parent2,reported
+Suzukaren,Suzuotome,parent1,cultivar paper
+Suzukaren,IAC-100,parent2,cultivar paper
 Suzuyutaka,Karekei52,parent1,reported
 Suzuyutaka,OkuShirome,parent2,reported
 SV90-3MFA/06,RG09,parent1,reported
@@ -24334,6 +24544,8 @@ T48,Manchu,parent2,reported
 T70-4,Bragg,parent1,reported
 T70-4,PI200492,parent2,reported
 T93A,PI548164,parent1,reported (one parent)
+Taecheong,YS1593,parent1,cultivar paper
+Taecheong,Cheongja2,parent2,cultivar paper
 Tamahikari,ChuuTeppou,parent1,reported
 Tamahikari,SougaZairai,parent2,reported
 Tamanishike,Landrace,parent1,SoyBase parentage
@@ -24857,6 +25069,8 @@ TNLR-12,TN10-4037,parent2,reported
 Toano,Essex,parent1,reported
 Toano,Ware,parent2,reported
 Tokyo,PI8424,parent1,reported (one parent)
+Tongdou 8,Tongdou 1,parent1,cultivar paper
+Tongdou 8,Sudou 4,parent2,cultivar paper
 Toyopro,M76-349,parent1,reported
 Toyopro,M81-610,parent2,reported
 Tracy,D60-9647,parent1,reported
@@ -25631,6 +25845,8 @@ UD580-10,C985,parent1,reported
 UD580-10,FC33243,parent2,reported
 UD61-1806,D49-2491,parent1,reported
 UD61-1806,FC33243,parent2,reported
+UFV-10,Santa Rosa,parent1,cultivar paper
+UFV-10,UFV-1,parent2,cultivar paper
 UM13,Flambeau,parent1,reported
 UM13,O52-903,parent2,reported
 UM14,Flambeau,parent1,reported
@@ -26363,6 +26579,8 @@ Wamloxi,Biloxi,parent1,reported
 Wamloxi,MammothYellow,parent2,reported
 Wamotan6640,MammothYellow,parent1,reported
 Wamotan6640,Otootan,parent2,reported
+Wandou 26,Meng 91-413,parent1,cultivar paper
+Wandou 26,Zheng 9097,parent2,cultivar paper
 Ware,PI80837,parent1,reported
 Ware,V63-76,parent2,reported
 Washington,Cutler71,parent1,reported
@@ -26637,6 +26855,12 @@ Y4667-09,Fayette,parent1,reported
 Y4667-09,Pioneer4280,parent2,reported
 Yale,Fayette,parent1,reported
 Yale,Sherman,parent2,reported
+Yannong 10,Hefeng25,parent1,cultivar paper
+Yannong 10,suinong 8,parent2,cultivar paper
+Yannong 11,Hefeng25,parent1,cultivar paper
+Yannong 11,Changnong 5,parent2,cultivar paper
+Yannong 8,changnong-4,parent1,cultivar paper
+Yannong 8,Hefeng25,parent2,cultivar paper
 YB007D03,Pioneer90A07,parent1,reported
 YB007D03,R02322,parent2,reported
 YB009A99,J009,parent1,reported
@@ -26811,6 +27035,8 @@ Young,Essex,parent2,reported
 YoungBC4LX,Young,parent1,SoyBase parentage
 YR34C09,SP11513497,parent1,reported
 YR34C09,YB30K06,parent2,reported
+YS1593,Milyang136,parent1,cultivar paper
+YS1593,Tanbaguro,parent2,cultivar paper
 Z00103,DM339,parent1,reported
 Z00103,XB67A00,parent2,reported
 Z00107,DM339,parent1,reported
@@ -26869,5 +27095,11 @@ ZB42L06,Pioneer93B72,parent1,reported
 ZB42L06,Pioneer94B45,parent2,reported
 ZB58A03,Dillon,parent1,reported
 ZB58A03,Pioneer9594,parent2,reported
+Zhangdou 1,Tiefeng 18,parent1,cultivar paper
+Zhangdou 1,wild soybean M7,parent2,cultivar paper
+Zheng 4066,Yudou 19,parent1,cultivar paper
+Zheng 4066,Zhudou 4,parent2,cultivar paper
+Zhonghuang 18,Zhongpin 661,parent1,cultivar paper
+Zhonghuang 18,Century lx2lx2,parent2,cultivar paper
 {Hartwig x [L82C-1246 x (PI437654 x Ripley)]},Hartwig,parent1,reported
 {Hartwig x [L82C-1246 x (PI437654 x Ripley)]},[L82C-1246 x (PI437654 x Ripley)],parent2,reported

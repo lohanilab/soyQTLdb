@@ -1,15 +1,15 @@
 {
- "n_lines": 16539,
- "n_edges": 26872,
+ "n_lines": 16818,
+ "n_edges": 27104,
  "n_rows_source": 13686,
  "resolved": {
-  "parsed from the cross in the name": 2
+  "parsed from the cross in the name": 11
  },
  "n_reported_both": 12861,
- "n_unresolved": 2542,
+ "n_unresolved": 2703,
  "n_founders_labelled": 444,
  "max_generations": 25,
- "mean_generations": 7.98,
+ "mean_generations": 7.87,
  "n_genotyped": 400,
  "groups": [
   [
@@ -22,7 +22,7 @@
   ],
   [
    "Unlabelled",
-   743
+   1022
   ],
   [
    "Founder",
@@ -86,75 +86,75 @@
  "top_founders": [
   {
    "founder": "A.K.",
-   "summed": 1508.8,
-   "lines": 10976,
-   "mean": 0.1375
+   "summed": 1510.4,
+   "lines": 10994,
+   "mean": 0.1374
   },
   {
    "founder": "PI36653",
-   "summed": 987.6,
-   "lines": 9052,
+   "summed": 987.8,
+   "lines": 9058,
    "mean": 0.1091
   },
   {
    "founder": "PI71659",
-   "summed": 956.5,
-   "lines": 10071,
+   "summed": 958.3,
+   "lines": 10092,
    "mean": 0.095
   },
   {
    "founder": "Richland",
-   "summed": 955.4,
-   "lines": 8965,
-   "mean": 0.1066
+   "summed": 955.7,
+   "lines": 8971,
+   "mean": 0.1065
   },
   {
    "founder": "PI 30593",
-   "summed": 560.4,
-   "lines": 8792,
+   "summed": 560.6,
+   "lines": 8798,
    "mean": 0.0637
   },
   {
    "founder": "PI36846",
-   "summed": 367.4,
-   "lines": 9090,
+   "summed": 367.6,
+   "lines": 9099,
    "mean": 0.0404
   },
   {
    "founder": "PI8424",
-   "summed": 329.4,
-   "lines": 9520,
+   "summed": 330.1,
+   "lines": 9538,
    "mean": 0.0346
   },
   {
    "founder": "PI54610",
-   "summed": 305.6,
-   "lines": 9490,
+   "summed": 306.2,
+   "lines": 9508,
    "mean": 0.0322
   },
   {
    "founder": "PI50523",
    "summed": 304.7,
-   "lines": 6683,
+   "lines": 6684,
    "mean": 0.0456
   },
   {
    "founder": "Nanking",
-   "summed": 288.3,
-   "lines": 7374,
+   "summed": 288.7,
+   "lines": 7384,
    "mean": 0.0391
   },
   {
    "founder": "Peking",
-   "summed": 209.5,
-   "lines": 6083,
-   "mean": 0.0344
+   "summed": 209.7,
+   "lines": 6085,
+   "mean": 0.0345
   },
   {
    "founder": "PI37335",
-   "summed": 180.3,
-   "lines": 5041,
-   "mean": 0.0358
+   "summed": 180.4,
+   "lines": 5047,
+   "mean": 0.0357
   },
   {
    "founder": "PI88788",
@@ -164,9 +164,9 @@
   },
   {
    "founder": "PI71587",
-   "summed": 170.9,
-   "lines": 5219,
-   "mean": 0.0327
+   "summed": 171.9,
+   "lines": 5233,
+   "mean": 0.0328
   },
   {
    "founder": "Strain171",
@@ -176,20 +176,20 @@
   },
   {
    "founder": "PI81041",
-   "summed": 141.5,
-   "lines": 6585,
+   "summed": 141.7,
+   "lines": 6592,
    "mean": 0.0215
   },
   {
    "founder": "PI7218-2",
-   "summed": 136.3,
-   "lines": 6557,
+   "summed": 136.4,
+   "lines": 6564,
    "mean": 0.0208
   },
   {
    "founder": "PI6396",
-   "summed": 97.6,
-   "lines": 5084,
+   "summed": 97.7,
+   "lines": 5093,
    "mean": 0.0192
   },
   {
@@ -212,9 +212,9 @@
   },
   {
    "founder": "PI43765",
-   "summed": 60.2,
-   "lines": 790,
-   "mean": 0.0763
+   "summed": 60.3,
+   "lines": 791,
+   "mean": 0.0762
   },
   {
    "founder": "AP6",
@@ -622,13 +622,154 @@
   }
  ],
  "soybase": {
-  "rows": 8147,
+  "rows": 8178,
   "parents_added": 464,
   "parents_differ": 976,
-  "with_female_parent": 8147
+  "with_female_parent": 8178
+ },
+ "countries": [
+  [
+   "United States",
+   662
+  ],
+  [
+   "China",
+   184
+  ],
+  [
+   "Japan",
+   78
+  ],
+  [
+   "South Korea",
+   66
+  ],
+  [
+   "Canada",
+   54
+  ],
+  [
+   "Brazil",
+   29
+  ],
+  [
+   "India",
+   27
+  ],
+  [
+   "Russia",
+   20
+  ],
+  [
+   "North Korea",
+   13
+  ],
+  [
+   "Sweden",
+   11
+  ],
+  [
+   "Taiwan",
+   8
+  ],
+  [
+   "France",
+   6
+  ],
+  [
+   "Germany",
+   5
+  ],
+  [
+   "Vietnam",
+   4
+  ],
+  [
+   "Romania",
+   4
+  ],
+  [
+   "Nigeria",
+   4
+  ],
+  [
+   "Yugoslavia",
+   3
+  ],
+  [
+   "Hungary",
+   3
+  ],
+  [
+   "Nepal",
+   3
+  ],
+  [
+   "Moldova",
+   2
+  ],
+  [
+   "South Africa",
+   2
+  ],
+  [
+   "Indonesia",
+   2
+  ],
+  [
+   "Netherlands",
+   2
+  ],
+  [
+   "Peru",
+   1
+  ],
+  [
+   "Belgium",
+   1
+  ],
+  [
+   "Colombia",
+   1
+  ],
+  [
+   "Italy",
+   1
+  ],
+  [
+   "Philippines",
+   1
+  ],
+  [
+   "Morocco",
+   1
+  ],
+  [
+   "Poland",
+   1
+  ],
+  [
+   "Turkey",
+   1
+  ],
+  [
+   "Zaire",
+   1
+  ],
+  [
+   "Myanmar",
+   1
+  ],
+  [
+   "Uganda",
+   1
+  ]
+ ],
+ "cultivar_papers": {
+  "parents added": 109
  },
  "n_conflicting_rows": 8,
  "n_cycles_dropped": 1,
- "n_aliases": 1575,
- "source": "Supplementary tables of the US soybean pedigree compilation (March 2025)"
+ "n_aliases": 1585,
+ "source": "Supplementary tables of the US soybean pedigree compilation (March 2025), the SoyBase parentage tool, and cultivar papers from Brazil, China, India, Japan and South Korea"
 }

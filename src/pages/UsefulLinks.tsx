@@ -22,7 +22,14 @@ const resources: Resource[] = [
   {
     name: 'SoyBase',
     url: 'https://www.soybase.org/',
-    desc: 'USDA-ARS soybean genetics and genomics database: QTL and GWAS collections, genetic maps, markers, gene symbols, expression and genome browsers. The main source of the QTL here.',
+    desc: 'USDA-ARS soybean genetics and genomics database: QTL and GWAS collections, genetic maps, markers, gene symbols, expression and genome browsers. Every soybean gene here links to its SoyBase record.',
+    logo: '',
+    category: 'Database'
+  },
+  {
+    name: 'SoyOmics',
+    url: 'https://ngdc.cncb.ac.cn/soyomics/',
+    desc: 'Soybean multi-omics database of the National Genomics Data Center, China: genomes, variation, expression, phenotypes, homology and synteny.',
     logo: '',
     category: 'Database'
   },

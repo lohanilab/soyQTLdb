@@ -17,6 +17,9 @@ export type Graph = {
   groups: string[]
   year: Record<string, string>
   mg: Record<string, string>
+  countries?: string[]
+  country?: Record<string, number>
+  ref?: Record<string, string>
   geno: number[]
   chip: number[]
   source: Record<string, string>
@@ -130,7 +133,12 @@ export type LineFacts = {
   female: number
   note: string
   disagree: string
+  country: string
+  reference: string
 }
+
+/** Country of origin, where a source states it. */
+export const countryOf = (p: Ped, i: number) => p.g.countries?.[p.g.country?.[String(i)] ?? -1] ?? ''
 
 export function facts(p: Ped, i: number): LineFacts | null {
   if (i < 0 || i >= p.g.names.length) return null
@@ -151,6 +159,8 @@ export function facts(p: Ped, i: number): LineFacts | null {
     female: p.g.female?.[String(i)] ?? -1,
     note: p.g.note?.[String(i)] || '',
     disagree: p.g.disagree?.[String(i)] || '',
+    country: countryOf(p, i),
+    reference: p.g.ref?.[String(i)] || '',
   }
 }
 

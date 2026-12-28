@@ -110,11 +110,16 @@ export const SPECIES = {
     selfPlot: true,
   },
   links: {
-    gene: (g: string) => `https://legumeinfo.org/tools/search/gene?q=${encodeURIComponent(g)}`,
-    geneLabel: 'LegumeInfo',
+    gene: (g: string) => `https://www.soybase.org/tools/search/gene.html?identifier=${encodeURIComponent(g)}`,
+    geneLabel: 'SoyBase',
     genomeBrowser: 'https://www.soybase.org/',
+    /** Other databases that hold a page for a gene of the reference annotation; shown beside every gene id. */
+    partners: [
+      { name: 'SoyBase', url: (g: string) => `https://www.soybase.org/tools/search/gene.html?identifier=${encodeURIComponent(g)}` },
+    ] as { name: string; url: (g: string) => string }[],
     community: [
       { name: 'SoyBase', url: 'https://www.soybase.org/' },
+      { name: 'SoyOmics', url: 'https://ngdc.cncb.ac.cn/soyomics/' },
       { name: 'LegumeInfo (LIS)', url: 'https://legumeinfo.org/' },
     ],
   },

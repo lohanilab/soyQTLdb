@@ -5,7 +5,7 @@ import PageHero from '../components/PageHero'
 import { downloadCSV } from '../lib/csv'
 import { downloadRaster, downloadSVG } from '../lib/exportSvg'
 import { dataUrl } from '../lib/dataUrl'
-import {
+import { countryOf,
   AncNode, Net, Ped, ancestorTotals, ancestorTree, childrenOf, coefficientOfParentage, facts,
   founderMix, indexOf, nameOf, network, pedigree, search, shortestPath, spellingsOf,
 } from '../lib/pedigree'
@@ -334,6 +334,8 @@ function Facts({ ped, i, onPick }: { ped: Ped; i: number; onPick: (n: string) =>
           {f.disagree && <Row k="SoyBase gives">{f.disagree}</Row>}
           {f.conflict && <Row k="Also reported as">{f.conflict}</Row>}
           {f.note && <Row k="Note">{f.note}</Row>}
+          {f.country && <Row k="Country">{f.country}</Row>}
+          {f.reference && <Row k="Reference"><a className="underline" target="_blank" rel="noreferrer" href={f.reference.startsWith('PMC') ? `https://pmc.ncbi.nlm.nih.gov/articles/${f.reference}/` : f.reference.startsWith('10.') ? `https://doi.org/${f.reference}` : f.reference}>{f.reference.replace('https://openalex.org/', 'OpenAlex ')}</a></Row>}
           {f.year && <Row k="Released">{f.year}{f.mg ? ` · maturity group ${f.mg}` : ''}</Row>}
           <Row k="Generations deep">{f.generations}</Row>
           <Row k="Descendants">{fmt(f.descendants)} in all ({f.children} direct)</Row>
@@ -670,14 +672,17 @@ function Macro({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
 }
 
 
+const NO_COUNTRY = 'Not recorded'
+
 /* ------------------------------------------------------------------ find a line */
-type Sort = 'descendants' | 'generations' | 'name' | 'year'
+type Sort = 'descendants' | 'generations' | 'name' | 'year' | 'country'
 
 function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
   const [q, setQ] = useState('')
   const [letter, setLetter] = useState('')
   const [group, setGroup] = useState('')
   const [decade, setDecade] = useState('')
+  const [country, setCountry] = useState('')
   const [onlyGeno, setOnlyGeno] = useState(false)
   const [onlyParents, setOnlyParents] = useState(false)
   const [sort, setSort] = useState<Sort>('descendants')
@@ -686,6 +691,13 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
   const decades = useMemo(
     () => [...new Set(Object.values(ped.g.year).map((y) => `${String(y).slice(0, 3)}0`))].filter(Boolean).sort(),
     [ped])
+
+  const [allCountries, setAllCountries] = useState(false)
+  const countries = useMemo(() => {
+    const n = new Map<string, number>()
+    for (let i = 0; i < ped.g.names.length; i++) { const c = countryOf(ped, i) || NO_COUNTRY; n.set(c, (n.get(c) ?? 0) + 1) }
+    return [...n].sort((a, b) => Number(a[0] === NO_COUNTRY) - Number(b[0] === NO_COUNTRY) || b[1] - a[1])
+  }, [ped])
 
   const rows = useMemo(() => {
     const needle = q.trim().toLowerCase()
@@ -699,18 +711,20 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
       if (group && (ped.g.groups[ped.g.group[i]] || '') !== group) continue
       const y = ped.g.year[String(i)] || ''
       if (decade && `${y.slice(0, 3)}0` !== decade) continue
+      if (country && (countryOf(ped, i) || NO_COUNTRY) !== country) continue
       if (onlyGeno && !ped.geno.has(i)) continue
       if (onlyParents && ped.g.p1[i] < 0 && ped.g.p2[i] < 0) continue
       out.push(i)
     }
     const key = (i: number) =>
       sort === 'name' ? ped.g.names[i].toLowerCase()
+        : sort === 'country' ? `${countryOf(ped, i) || '~'} ${ped.g.names[i].toLowerCase()}`
         : sort === 'year' ? -Number(ped.g.year[String(i)] || 0)
           : sort === 'generations' ? -ped.g.gen[i] : -ped.g.desc[i]
     return out.sort((a, b) => (key(a) < key(b) ? -1 : key(a) > key(b) ? 1 : 0))
-  }, [ped, q, letter, group, decade, onlyGeno, onlyParents, sort])
+  }, [ped, q, letter, group, decade, country, onlyGeno, onlyParents, sort])
 
-  useEffect(() => setLimit(50), [q, letter, group, decade, onlyGeno, onlyParents, sort])
+  useEffect(() => setLimit(50), [q, letter, group, decade, country, onlyGeno, onlyParents, sort])
 
   return (
     <div className="space-y-4">
@@ -739,6 +753,7 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
             <option value="generations">Deepest pedigree</option>
             <option value="year">Most recent</option>
             <option value="name">Name</option>
+            <option value="country">Country</option>
           </select>
         </div>
         <div className="mt-3 flex flex-wrap items-center gap-1">
@@ -754,6 +769,18 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
             </button>
           ))}
         </div>
+        <div className="mt-3 flex flex-wrap items-center gap-1.5" role="group" aria-label="Country of origin">
+          <span className="mr-1 text-xs uppercase tracking-wide text-wheat-500">Country</span>
+          {[['', ped.g.names.length] as [string, number], ...countries.filter(([c, n]) => allCountries || n >= 5 || c === country)].map(([c, n]) => (
+            <button key={c || 'all'} aria-pressed={country === c} onClick={() => setCountry(c === country ? '' : c)}
+                    className={`rounded-full border px-2.5 py-1 text-xs ${country === c ? 'border-green-700 bg-green-700 text-white' : 'border-wheat-200 bg-white text-wheat-700 hover:border-green-500 dark:border-ink-700 dark:bg-ink-800'}`}>
+              {c || 'All'} <span className="tabular-nums opacity-70">{fmt(n)}</span>
+            </button>
+          ))}
+          <button className="px-1 text-xs underline" onClick={() => setAllCountries(!allCountries)}>
+            {allCountries ? 'fewer countries' : `${countries.filter(([, n]) => n < 5).length} more countries`}
+          </button>
+        </div>
         <div className="mt-2 flex flex-wrap items-center gap-4 text-sm text-wheat-700">
           <label className="flex items-center gap-1.5">
             <input type="checkbox" checked={onlyGeno} onChange={(e) => setOnlyGeno(e.target.checked)} />
@@ -768,11 +795,11 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
                   onClick={() => downloadCSV('pedigree_selection.csv', rows.slice(0, 5000).map((i) => {
                     const f = facts(ped, i)!
                     return {
-                      line: f.name, class: f.group, year: f.year, maturity_group: f.mg,
+                      line: f.name, class: f.group, country: f.country, year: f.year, maturity_group: f.mg,
                       parent1: f.parents[0] !== undefined ? nameOf(ped, f.parents[0]) : '',
                       parent2: f.parents[1] !== undefined ? nameOf(ped, f.parents[1]) : '',
                       generations: f.generations, descendants: f.descendants,
-                      genotyped: f.genotyped ? 'Y' : '', source: f.source,
+                      genotyped: f.genotyped ? 'Y' : '', source: f.source, reference: f.reference,
                     }
                   }))}>
             <Download className="mr-1 inline h-3 w-3" />CSV
@@ -786,6 +813,7 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
             <tr className="border-b border-wheat-200">
               <th className="py-1.5 text-left">Line</th>
               <th className="text-left">Class</th>
+              <th className="text-left">Country</th>
               <th className="text-left">Parents</th>
               <th className="text-right">Released</th>
               <th className="text-right">Gen.</th>
@@ -805,6 +833,7 @@ function Finder({ ped, onPick }: { ped: Ped; onPick: (n: string) => void }) {
                     <span className="rounded-full px-1.5 py-0.5 text-[11px] text-white"
                           style={{ background: CLASS_COLOUR[f.group] ?? SLATE }}>{className_(f.group)}</span>
                   </td>
+                  <td className="whitespace-nowrap pr-3 text-wheat-600">{f.country || '—'}</td>
                   <td className="max-w-[20rem] truncate text-wheat-600">
                     {f.parents.map((p) => nameOf(ped, p)).join(' × ') || '—'}
                   </td>
@@ -866,7 +895,7 @@ export default function PedigreePage() {
     <div>
       <PageHero
         eyebrow="Explore the genome" title="Pedigree"
-        subtitle="Who every US soybean cultivar descends from, at two scales: the breeding record as a whole, and the network around one line. A mapping population is only as informative as the contrast between its parents, and this is where that contrast can be measured."
+        subtitle="Who soybean cultivars descend from, in the United States and in Brazil, China, India, Japan and South Korea, at two scales: the breeding record as a whole, and the network around one line. A mapping population is only as informative as the contrast between its parents, and this is where that contrast can be measured."
         variant="side" />
       {err && <p className="text-sm text-red-700">Could not load the pedigree: {err}</p>}
       {!ped && !err && <p className="text-sm text-wheat-500">Loading the pedigree…</p>}
