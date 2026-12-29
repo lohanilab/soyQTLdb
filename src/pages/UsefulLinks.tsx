@@ -126,7 +126,7 @@ export default function UsefulLinks() {
       <PageHero
         eyebrow="Resources"
         title="Useful Links"
-        subtitle="Soybean and legume genomics databases, genome browsers and the companion resources of PlantQTLome."
+        subtitle="Soybean and legume genomics databases, genome browsers and the companion resources of the PlantQTLdb consortium."
         variant="side"
       />
 

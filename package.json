@@ -7,7 +7,7 @@
   "author": "Ankush Sharma <mr.ank2999@gmail.com>",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && Rscript scripts/plot_statistics.R dist/statistics-r.html",
+    "build": "tsc -b && node scripts/home_stats.mjs && vite build && Rscript scripts/plot_statistics.R dist/statistics-r.html",
     "preview": "vite preview",
     "lint": "eslint ."
   },

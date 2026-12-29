@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: 'How does SoybeanQTLdb use PGDD 2.0?',
-    a: 'Every gene card loads the gene\'s collinear blocks and microsynteny from PGDD 2.0: its paralogue from soybean\'s whole-genome duplications and its orthologues in wild soybean, common bean, cowpea, peanut and other genomes. SoybeanQTLdb is also one of the PlantQTLome databases hosted with PGDD, and its QTL are shown on PGDD locus pages.',
+    a: 'Every gene card loads the gene\'s collinear blocks and microsynteny from PGDD 2.0: its paralogue from soybean\'s whole-genome duplications and its orthologues in wild soybean, common bean, cowpea, peanut and other genomes. SoybeanQTLdb is also a member of the PlantQTLdb consortium, and its QTL are shown on PGDD locus pages.',
   },
   {
     q: 'Some records say "machine-extracted". What does that mean?',

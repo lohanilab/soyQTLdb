@@ -8,7 +8,7 @@ interface Member {
 }
 
 const team: Member[] = [
-  { name: 'Ankush Sharma', role: 'Developer and maintainer (SoybeanQTLdb, PlantQTLome, PGDD 2.0)', affiliation: 'University of Georgia, USA' },
+  { name: 'Ankush Sharma', role: 'Developer and maintainer (SoybeanQTLdb, PlantQTLdb, PGDD 2.0)', affiliation: 'University of Georgia, USA' },
 ]
 
 export default function Team() {
