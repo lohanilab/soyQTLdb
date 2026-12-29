@@ -7,8 +7,8 @@ export default function About() {
     <div>
       <PageHero
         eyebrow="About"
-        title="A curated QTL and GWAS database for soybean"
-        subtitle="SoybeanQTLdb brings published soybean QTL, GWAS associations and meta-QTL onto one reference genome, Williams 82 a4, and connects each interval to its genes, their expression and their synteny in PGDD 2.0."
+        title="Soybean loci with their breeding history"
+        subtitle="SoybeanQTLdb joins three decades of trait mapping to the pedigrees of the cultivars that came out of it, on the Williams 82 genome."
         image="soybean-field.jpg"
         variant="side"
       />
