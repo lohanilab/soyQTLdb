@@ -4,6 +4,7 @@ import { GitBranch, Info, ExternalLink } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import DataTable from '../components/DataTable'
 import AsyncBoundary from '../components/AsyncBoundary'
+import ConsensusMap from '../components/ConsensusMap'
 import LinkageMapViewer, { MapLocus } from '../components/LinkageMapViewer'
 import { useCSV } from '../lib/useCSV'
 import { doiUrl } from '../lib/externalLinks'
@@ -90,6 +91,8 @@ export default function LinkageMapsPage() {
         subtitle="The genetic maps behind the mapped QTL, with every marker position: the consensus maps (GmComposite1999, GmComposite2003) and the population maps of individual studies. QTL given only in cM were placed on Wm82.a4 through these maps."
         variant="side"
       />
+
+      <ConsensusMap species="Soybean" />
 
       <AsyncBoundary loading={maps.loading || loci.loading} error={maps.error ?? loci.error}>
         {maps.data.length === 0 ? (
