@@ -97,6 +97,10 @@ export const SPECIES = {
   /** Gene models of the reference annotation. */
   geneId: /^Glyma\.\d{2}G\d{6}$/,
   pgdd: {
+    /** Genomes offered in synteny search, each with an example gene that has a match. */
+    syntenyGenomes: [["Pvu2", "Common bean", "Pvu_PJY4_01G028780"], ["Vun", "Cowpea", "VuZN016.07G200450"], ["Glyso", "Wild soybean (G. soja)", "GlysoPI483463.18G020700"], ["Ahyp", "Peanut", "Ahy_YZ9102_20G014310"], ["Ath", "Arabidopsis thaliana", "Col-CEN_03G046750"]] as [string, string, string][],
+    /** True when the gene pairs are tables on this site (public/data/synteny) instead of live PGDD queries. */
+    pairTables: false,
     url: 'https://chibba.agtec.uga.edu',
     code: 'Glyma',
     /** PGDD 2.0 locus id of a gene of the reference annotation. */
