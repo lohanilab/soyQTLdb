@@ -83,6 +83,8 @@ for r in csv.DictReader(open(os.path.join(ROOT, 'data', 'literature', 'candidate
     if r['doi']:
         titles[r['doi'].lower().replace('https://doi.org/', '')] = r['title']
 SOY = re.compile(r'soybean|soya|glycine', re.I)
+# papers on another species whose title still names soybean (soybean cyst nematode in common bean)
+OTHER = {r['doi'].lower() for r in csv.DictReader(open(os.path.join(C, 'other_species_papers.csv'))) if r['doi']}
 merge, review = [], []
 per_paper = Counter(r['doi'] for r in out if r['placement'] != 'not placed')
 for r in out:
@@ -94,6 +96,9 @@ for r in out:
            'paper gives > 300 placed rows' if per_paper[r['doi']] > 300 else '')
     if bad:
         r['note'] = (r['note'] + '; ' if r['note'] else '') + bad
+        review.append(r)
+    elif r['doi'].lower().replace('https://doi.org/', '') in OTHER:
+        r['note'] = (r['note'] + '; ' if r['note'] else '') + 'paper on another species (other_species_papers.csv)'
         review.append(r)
     elif not SOY.search(t):
         r['note'] = (r['note'] + '; ' if r['note'] else '') + ('title does not name soybean' if t else 'title unknown')

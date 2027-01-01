@@ -1,0 +1,5 @@
+doi,pmcid,organism,scope,reason,removed
+10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),all,"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode",14 qtl.csv
+10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",all,EST-SSR markers of oak,510 markers.csv
+10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),all,SNP assays of common bean genes,178 markers.csv
+,PMC3353201,common bean (Phaseolus vulgaris),all,resistance-gene-like markers of common bean,25 markers.csv

@@ -1,0 +1,728 @@
+table,id,name,trait,chromosome,position,doi,pmcid,organism,reason
+qtl.csv,SG03337,,HG 2.5.7 SCN resistance,Gm01,17036763,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03338,,HG 2.5.7 SCN resistance,Gm01,10094641,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03339,,HG 2.5.7 SCN resistance,Gm09,38535316,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03340,,seed coat color,Gm06,9581837,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03341,,seed coat color,Gm06,5114068,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03342,,seed coat color,Gm02,17990158,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03343,,seed coat color,Gm02,45903140,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03344,,seed coat color,Gm09,19408485,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03345,,Seed weighta,Gm03,5197729,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03346,,Seed weighta,Gm03,3298411,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03347,,Seed weighta,Gm11,16949150,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03348,,Seed weighta,Gm02,42125548,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03349,,Seed weighta,Gm02,30865224,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+qtl.csv,SG03350,,Seed weighta,Gm07,17834665,https://doi.org/10.1038/s41438-018-0085-3,PMC6312554,common bean (Phaseolus vulgaris),"nematode resistance, seed coat colour and seed weight mapped in 363 common bean accessions; the title names soybean only through the soybean cyst nematode"
+markers.csv,,PvRGL011,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL016,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL041,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL049,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL084,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL153,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL155,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL189,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL193,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL272,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL297,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL039,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL040,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL049,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL050,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL065,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL073,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL093,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL099,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL102,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL173,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL246,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL264,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL302,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,PvRGL308,,,,,PMC3353201,common bean (Phaseolus vulgaris),resistance-gene-like markers of common bean
+markers.csv,,BSn1_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn1_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn4_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn4_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn8_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn8_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn10_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn10_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn11_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn14_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn14_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn14_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn14_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn14_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn17_SNP6,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn22_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn25_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn25_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn28_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn28_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn28_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP6,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP7,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP8,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn33_SNP9,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn35_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn35_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn35_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn37_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn37_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn37_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn37_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn37_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP13,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP14,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP15,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP6,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn41_SNP9,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn42_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn46_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn46_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn46_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn46_SNP6,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn46_SNP7,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn47_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn47_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn53_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn57_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn62_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn62_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn62_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn64_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn64_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn64_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn64_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn66_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn66_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn66_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn66_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn68_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn68_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn71_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn73_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn73_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn73_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn73_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn73_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn78_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn78_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn80_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn82_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn82_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn82_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn82_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn85_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn85_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn85_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn86_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn86_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn87_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn88_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn88_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn88_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn88_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn88_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn97_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn97_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn97_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn97_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn100_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn100_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn100_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn100_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn100_SNP5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn101_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn102_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn102_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn105_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn105_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn105_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn109_SNP1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn109_SNP2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn109_SNP3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn109_SNP4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn122_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn124_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn136_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn136_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn136_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn136_4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn136_5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn140_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn140_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn140_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn140_4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn140_5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn145_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn145_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn151_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn152_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn152_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn154_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn157_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn157_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn165_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn191_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn191_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn191_4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn191_5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn191_6,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn191_7,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn192_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn204_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn209_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn209_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn209_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn221_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn229_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn234_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn238_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn238_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn238_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn241_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn241_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn241_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn241_5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn244_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn244_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn244_4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn248_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn248_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn248_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn249_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn252_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn252_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn252_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn253_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn255_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn255_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn255_4,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn255_5,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn255_6,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn258_1,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn258_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn262_2,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,BSn262_3,,,,10.1186/1471-2156-13-48,PMC3464600,common bean (Phaseolus vulgaris),SNP assays of common bean genes
+markers.csv,,FIR001,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR002,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR003,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR004,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR005,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR006,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR007,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR008,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR009,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR010,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR011,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR012,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR013,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR014,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR015,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR016,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR017,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR018,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR019,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR020,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR021,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR022,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR023,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR024,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR025,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR026,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR027,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR028,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR029,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR030,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR031,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR032,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR033,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR034,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR035,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR036,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR037,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR038,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR039,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR040,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR041,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR042,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR043,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR044,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR045,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR046,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR047,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR048,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR050,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR051,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR052,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR053,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR057,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR058,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR059,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR060,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR061,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR062,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR063,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR064,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR065,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR066,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR068,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR069,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR071,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR072,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR073,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR074,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR075,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR077,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR078,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR079,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR080,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR081,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR082,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR083,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR085,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR086,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR087,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR088,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR089,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR090,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR091,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR092,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR093,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR094,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR095,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR097,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR098,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR099,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR100,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR101,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR102,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR103,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR104,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR105,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR106,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR107,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR108,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR110,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR111,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR112,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR114,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR115,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR117,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR119,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR122,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR124,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,FIR125,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT004,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT005,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT008,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT009,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT011,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT012,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT014,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT016,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT017,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT018,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT020,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT021,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT022,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT024,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT025,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT029,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT032,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT034,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT035,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT037,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT038,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT039,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT040,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT041,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT044,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT045,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT046,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT047,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT049,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT050,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT054,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT055,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT061,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT062,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT063,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT065,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT066,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT067,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT068,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT071,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,GOT073,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE002,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE004,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE011,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE013,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE014,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE017,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE020,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE021,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE022,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE023,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE027,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE028,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE029,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE030,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE033,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE035,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE036,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE037,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE039,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE040,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE041,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE042,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE043,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE051,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE053,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE054,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE058,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE059,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE060,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE061,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE062,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE065,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE066,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE068,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE069,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE071,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE075,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE076,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE077,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE078,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE081,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE082,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE088,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE089,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE090,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE097,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE099,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE100,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE101,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE102,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE104,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE105,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE111,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE113,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE117,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE119,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE120,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE122,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE123,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE125,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE126,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE127,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE129,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE130,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE134,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE135,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE136,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE137,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE138,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE141,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE142,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE144,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE145,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE146,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE147,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE148,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE149,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE150,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE151,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE152,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE153,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE154,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE155,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE156,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE157,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE158,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE159,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE162,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE163,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE164,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE166,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE167,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE168,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE175,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE176,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE179,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE183,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE186,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE187,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE188,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE189,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE192,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE193,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE194,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE196,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE197,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE198,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE200,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE201,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE202,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE203,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE204,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE208,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE211,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE212,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE214,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE215,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE216,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE218,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE219,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE224,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE228,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE233,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE236,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE238,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE241,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE242,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE243,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE244,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE246,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE247,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE249,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE250,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE251,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE252,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE253,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE255,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE257,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE258,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE259,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE260,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE262,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE264,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE265,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE267,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE271,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PIE275,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR001,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR002,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR003,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR006,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR007,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR008,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR009,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR010,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR011,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR012,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR014,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR015,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR016,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR017,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR018,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR019,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR020,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR021,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR022,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR023,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR024,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR025,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR026,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR027,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR028,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR029,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR030,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR031,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR032,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR033,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR034,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR035,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR036,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR037,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR038,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR039,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR040,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR041,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR042,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR045,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR046,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR047,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR050,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,POR054,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT003,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT006,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT007,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT009,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT010,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT013,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT017,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT018,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT020,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT021,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT022,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT023,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT025,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT026,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT028,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT031,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT033,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT036,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT037,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT043,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT046,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT048,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT050,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT053,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT057,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT062,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT063,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT079,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT083,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT084,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT087,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT089,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT094,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT095,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT097,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT098,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT099,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT104,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT107,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT112,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT113,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT121,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT122,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT132,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT135,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT138,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT141,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT142,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT145,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT150,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,VIT151,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG002,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG003,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG004,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG005,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG006,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG009,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG010,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG011,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG014,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG015,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG016,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG017,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG018,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG019,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG020,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG021,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG023,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG026,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG027,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG031,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG032,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG036,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG040,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG041,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG042,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG043,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG046,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG047,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG049,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG050,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG052,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG053,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG054,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG057,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG059,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG060,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG061,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG062,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG063,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG064,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG065,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG066,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG067,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG068,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG070,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG071,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG074,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG076,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG078,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,WAG079,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,CQM13,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,CQM16,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,CQM4,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,KQMy50,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,MCS1,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,MCS11,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu3,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu5,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu6,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu9,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu10,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu13,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu16,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu2,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu20,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu22,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu1,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,PQRu19,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,SQS22,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,TCS14,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP1/2,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP1/5,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP102,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP104,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP108,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP110,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP119,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP15,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP16,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP36,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP46,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP58,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP62,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP64,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP7,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQP9,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR101,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR102,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR103,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR108,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR11,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR111,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR112,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR121,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR15,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR18,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR19,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR2,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR20a,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR25,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR30,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR31,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR39,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR4,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR44,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR49,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR5,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR58,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR59,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR5a,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR65,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR7,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR73,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR74,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR75,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR8,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR87,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak
+markers.csv,,ZQR96,,,,10.1186/1471-2229-12-153,PMC3493355,"oak (Quercus robur, Q. petraea)",EST-SSR markers of oak

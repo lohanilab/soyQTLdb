@@ -5,9 +5,9 @@
    "title": "QTL and GWAS associations",
    "path": "qtl.csv",
    "description": "Every QTL and GWAS record: trait category, trait as published, population, method, Wm82.a4 chromosome and interval, markers, LOD, PVE, effect, placement method, published position, source collection and reference.",
-   "rows": 17992,
+   "rows": 17978,
    "columns": 28,
-   "bytes": 9509176
+   "bytes": 9502383
   },
   {
    "group": "QTL and GWAS",
@@ -34,16 +34,16 @@
    "description": "Published expression QTL from three studies (leaf and developing seed): the gene controlled, the position of the eQTL on Wm82.a4, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
    "rows": 21897,
    "columns": 19,
-   "bytes": 4307107
+   "bytes": 4306781
   },
   {
    "group": "Analyses",
    "title": "Putative candidate genes by position",
    "path": "putative_candidates.csv.gz",
    "description": "Top-ranked genes (score >= 2 of 4: expression in trait tissues, tissue preference, annotation, reported candidate) inside every QTL and meta-QTL interval. Computed, not reported by the studies.",
-   "rows": 34654,
+   "rows": 34618,
    "columns": 11,
-   "bytes": 1441771
+   "bytes": 1440081
   },
   {
    "group": "Analyses",
@@ -52,7 +52,7 @@
    "description": "Regions where more independent studies map QTL than chance (1-Mb windows, permutation test, q < 0.01), with traits and genes.",
    "rows": 12,
    "columns": 21,
-   "bytes": 7859
+   "bytes": 7857
   },
   {
    "group": "Analyses",
@@ -185,9 +185,9 @@
    "title": "Source publications",
    "path": "publications.csv",
    "description": "Every study behind the records, plus the screened catalogue of soybean mapping papers.",
-   "rows": 1889,
+   "rows": 1886,
    "columns": 14,
-   "bytes": 649180
+   "bytes": 647922
   }
  ]
 }

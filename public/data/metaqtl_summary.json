@@ -4,10 +4,10 @@
  "ld_sd_bp": 1000000,
  "sd_floor_bp": 250000,
  "min_studies": 2,
- "n_meta_qtl": 843,
+ "n_meta_qtl": 842,
  "n_trait_groups_tested": 5439,
  "n_trait_groups_with_meta_qtl": 103,
- "n_member_records": 3242,
+ "n_member_records": 3240,
  "records_excluded_not_on_assembly": 368,
  "position_provenance": {
   "placed through its markers": 4829,
