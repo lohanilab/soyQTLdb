@@ -92,10 +92,10 @@ if GENES_DIR.is_dir():
             if 0 <= w < -(-LEN[c] // WINDOW):
                 gene_counts[offset[c] + w] += 1
 
-# HOTSPOT_NULL=uniform reproduces the customary uniform call, written to manuscript/uniform/ only,
+# HOTSPOT_NULL=uniform reproduces the customary uniform call, written to data/uniform_null/ only,
 # so the paper can report both calls from code and the site keeps the density-aware one.
 UNIFORM = os.environ.get('HOTSPOT_NULL') == 'uniform'
-OUTD = (pathlib.Path(__file__).resolve().parents[2] / 'manuscript/uniform') if UNIFORM else D
+OUTD = (pathlib.Path(__file__).resolve().parents[2] / 'data/uniform_null') if UNIFORM else D
 OUTD.mkdir(parents=True, exist_ok=True)
 if UNIFORM:
     WEIGHTS, EXPONENT = None, None
