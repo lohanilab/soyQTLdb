@@ -6,6 +6,7 @@ PY=.venv/bin/python
 $PY scripts/soy/build_ssbp.py || true
 $PY scripts/soy/build_records.py            # curated loci.csv (needs data/liftover/*.paf)
 $PY scripts/soy/export_site.py              # qtl.csv, metaqtl.csv, publications, PGDD index
+$PY scripts/soy/load_new_harvest.py         # records mined later (data/curated/new_harvest)
 [ -f public/data/expression/meta.json ] || $PY scripts/soy/build_expression.py
 $PY scripts/soy/expression_csv.py
 $PY scripts/soy/build_paralog_blocks.py

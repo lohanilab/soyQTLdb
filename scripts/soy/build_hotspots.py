@@ -1,17 +1,22 @@
-import sys, pathlib
+import os, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-"""Genomic hotspots of soybean QTL and GWAS: 1-Mb windows on Wm82.a4 where more independent studies map QTL
+"""Genomic hotspots of wheat QTL: 2-Mb windows on IWGSC RefSeq v1.0 where more independent studies map QTL
 than chance would give. Same method as CottonQTLome (analysis/hotspot_analysis.py there).
 
 - Placement: every QTL/MTA record with a physical interval (rules of src/lib/expression.ts recordRegion,
-  shared through regions.py) and at most 5 Mb wide is placed at the interval midpoint.
+  shared through wheat_regions.py) and at most 20 Mb wide is placed at the interval midpoint.
 - Study = the paper (DOI, else reference text). A study counts once per window, however many records it has.
-- Null: each study keeps its number of occupied windows, placed uniformly at random over the genome
+- Null: each study keeps its number of occupied windows, placed with probability proportional to the
+  genes in each window, raised to an exponent fitted from these records. QTL are found where genes
+  are, so a uniform null asks whether a region holds more QTL than an average stretch of DNA when
+  the question is whether it holds more than its own gene content predicts. Taking the weight as
+  proportional to gene count over-corrects, because one QTL interval spans many genes; the fitted
+  exponent says how steeply opportunity actually grows for this species.
   (N_PERM permutations, fixed seed); the empirical p of a window is its observed study count against the
   pooled null distribution, Benjamini-Hochberg q over all windows; significant = q < FDR.
 - Adjacent significant windows on a chromosome merge into one hotspot.
 Outputs: public/data/hotspots.csv, public/data/hotspot_windows.csv, public/data/hotspots_summary.json
-Trait categories are read from the exported soybean tables."""
+Needs scripts/.cache/trait_category.json (scripts/export_trait_categories.mts; run automatically)."""
 import csv, json, re, subprocess, sys, pathlib, collections
 import numpy as np
 from regions import LEN, record_region, ROOT
@@ -62,10 +67,56 @@ for x in recs:
 occ = {(x['study'], x['gw']) for x in recs}
 obs = np.bincount([g for _, g in occ], minlength=n_win)
 k = np.array([n for _, n in sorted(collections.Counter(s for s, _ in occ).items())])  # sorted: same draws every run
+# This site ships no plain gene table, but its per-chromosome expression files carry each gene's
+# coordinates in the same first three fields, and the genes with expression data are in any case
+# the better statement of where a QTL could be found.
+_root = pathlib.Path(__file__).resolve().parents[2] / 'public/data'
+GENES_DIR = _root / 'genes' if (_root / 'genes').is_dir() else _root / 'expression'
+gene_counts = np.zeros(n_win)
+if GENES_DIR.is_dir():
+    for gf in sorted(GENES_DIR.glob('*.json')):
+        stem = re.sub(r'^chr', '', gf.stem, flags=re.I)
+        c = next((k for k in LEN if k == gf.stem or k == stem
+                  or k.lstrip('0') == stem.lstrip('0')), None)
+        if c is None:
+            continue
+        try:
+            rows = json.loads(gf.read_text())
+        except ValueError:
+            continue
+        for row in rows:
+            try:
+                w = int(row[1]) // WINDOW
+            except (IndexError, TypeError, ValueError):
+                continue
+            if 0 <= w < -(-LEN[c] // WINDOW):
+                gene_counts[offset[c] + w] += 1
+
+# HOTSPOT_NULL=uniform reproduces the customary uniform call, written to manuscript/uniform/ only,
+# so the paper can report both calls from code and the site keeps the density-aware one.
+UNIFORM = os.environ.get('HOTSPOT_NULL') == 'uniform'
+OUTD = (pathlib.Path(__file__).resolve().parents[2] / 'manuscript/uniform') if UNIFORM else D
+OUTD.mkdir(parents=True, exist_ok=True)
+if UNIFORM:
+    WEIGHTS, EXPONENT = None, None
+    NULL_MODEL = 'uniform (customary; for comparison only)'
+elif gene_counts.sum() > n_win:
+    m = (gene_counts > 0) & (obs > 0)
+    EXPONENT = float(np.polyfit(np.log(gene_counts[m]), np.log(obs[m]), 1)[0]) if m.sum() > 50 else 0.5
+    EXPONENT = min(max(EXPONENT, 0.0), 1.0)
+    floor = max(gene_counts[gene_counts > 0].mean() * 0.05, 0.5)
+    wts = np.maximum(gene_counts, floor) ** EXPONENT
+    WEIGHTS = wts / wts.sum()
+    NULL_MODEL = f'weighted by gene density, exponent {EXPONENT:.2f} fitted from these records'
+else:
+    WEIGHTS, EXPONENT = None, None
+    NULL_MODEL = 'uniform (no gene annotation available)'
+print('  null:', NULL_MODEL)
+
 null = np.zeros((N_PERM, n_win), dtype=np.int32)
 for i in range(N_PERM):
     for ks in k:
-        null[i, RNG.choice(n_win, ks, replace=False)] += 1
+        null[i, RNG.choice(n_win, ks, replace=False, p=WEIGHTS)] += 1
 pooled = np.sort(null.ravel())
 p = (len(pooled) - np.searchsorted(pooled, obs, side='left') + 1) / (len(pooled) + 1)
 order = np.argsort(p)
@@ -88,7 +139,7 @@ for c in CHRS:
         wins.append({'chromosome': c, 'start': j * WINDOW, 'end': min((j + 1) * WINDOW, LEN[c]), 'gw': gw,
                      'n_studies': int(obs[gw]), 'n_records': len(rs), 'n_traits': len({x['trait'] for x in rs}),
                      'q': float(q[gw]), 'significant': bool(sig[gw])})
-with open(D / 'hotspot_windows.csv', 'w', newline='') as fh:
+with open(OUTD / 'hotspot_windows.csv', 'w', newline='') as fh:
     w = csv.DictWriter(fh, ['chromosome', 'start', 'end', 'n_studies', 'n_records', 'n_traits', 'q', 'significant'],
                        extrasaction='ignore')
     w.writeheader()
@@ -135,7 +186,7 @@ for i, h in enumerate(hs):
 cols = ['hotspot_id', 'chromosome', 'start', 'end', 'size_mb', 'n_genes', 'n_expressed', 'n_grain_pref', 'n_reported_candidates', 'n_studies', 'peak_window_studies', 'min_q', 'n_records',
         'n_traits', 'n_categories', 'dominant_category', 'trait_categories', 'top_traits', 'example_qtl',
         'recurrent_candidate_genes', 'species']
-with open(D / 'hotspots.csv', 'w', newline='') as fh:
+with open(OUTD / 'hotspots.csv', 'w', newline='') as fh:
     w = csv.DictWriter(fh, cols)
     w.writeheader()
     for h in hs:
@@ -147,8 +198,9 @@ summary = {'window_mb': WINDOW / 1e6, 'n_windows': n_win, 'n_perm': N_PERM, 'fdr
            'genome_fraction': round(float(sum(x['end'] - x['start'] for x in wins if x['significant']) / sum(LEN.values())), 4),
            'fraction_records_in_hotspots': round(in_hs / len(recs), 3),
            'null_mean': round(float(null.mean()), 3), 'null_p99': float(np.percentile(null, 99)),
+           'null_model': NULL_MODEL, 'null_gene_exponent': EXPONENT,
            'by_chromosome': dict(collections.Counter(h['chromosome'] for h in hs))}
-(D / 'hotspots_summary.json').write_text(json.dumps(summary, indent=1))
+(OUTD / 'hotspots_summary.json').write_text(json.dumps(summary, indent=1))
 print(json.dumps(summary))
 for h in hs[:10]:
     print(h['hotspot_id'], h['chromosome'], round(h['start'] / 1e6), round(h['end'] / 1e6), h['n_studies'], h['peak_window_studies'],
@@ -176,5 +228,5 @@ for c in CHRS:
     land['chromosomes'][c] = {'length': LEN[c], 'genes': genes, 'grain_pref': gp,
                               'studies': {k: [len(s) for s in v] for k, v in st.items()},
                               'records': rc}
-(D / 'landscape.json').write_text(json.dumps(land, separators=(',', ':')))
-print('landscape.json', round((D / 'landscape.json').stat().st_size / 1024), 'kB')
+(OUTD / 'landscape.json').write_text(json.dumps(land, separators=(',', ':')))
+print('landscape.json', round((OUTD / 'landscape.json').stat().st_size / 1024), 'kB')

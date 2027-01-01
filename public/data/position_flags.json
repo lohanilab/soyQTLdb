@@ -20,6 +20,9 @@
 "Arriagada et al. (2012) Bayesian mapping of quantitative trait loci (QTL) controlling soybean cyst nematode resistant.": [
 "position_interval"
 ],
+"Bellaloui N et al. (2025) Genomic regions and candidate genes associated with seed nitrogen, phosphorus, and sulfur accumulation identified in the soybean 'Forrest' by 'Williams 82' RIL population. PloS one": [
+"position_interval"
+],
 "Brucker et al. (2005) Rhg1 alleles from soybean PI\u00a0437654 and PI\u00a088788 respond differentially to isolates of Heterodera glycines in the greenhouse.": [
 "position_interval"
 ],
@@ -99,9 +102,6 @@
 "position_interval"
 ],
 "Knizia D et al. (2021) The Soybean High Density 'Forrest' by 'Williams 82' SNP-Based Genetic Linkage Map Identifies QTL and Candidate Genes for Seed Isoflavone Content.. Plants (Basel, Switzerland).": [
-"position_interval"
-],
-"Knizia D et al. (2022) QTL and Candidate Genes for Seed Tocopherol Content in 'Forrest' by 'Williams 82' Recombinant Inbred Line (RIL) Population of Soybean.. Plants (Basel, Switzerland).": [
 "position_interval"
 ],
 "Kulkarni et al. (2017) Mapping QTLs for 100-seed weight in an interspecific soybean cross of Williams 82 (Glycine max) and PI 366121 (Glycine soja).": [
@@ -219,6 +219,9 @@
 "position_interval"
 ],
 "Yu K et al. (2020) High-density QTL mapping of leaf-related traits and chlorophyll content in three soybean RIL populations.. BMC plant biology.": [
+"position_interval"
+],
+"Yuan M et al. (2026) Genome wide association analysis for saline-alkaline stress tolerance during the soybean germination stage. Frontiers in plant science": [
 "position_interval"
 ],
 "Yue et al. (2001) Mapping Resistance to Multiple Races of Heterodera glycines in Soybean PI 89772.": [

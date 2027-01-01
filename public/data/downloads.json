@@ -5,9 +5,9 @@
    "title": "QTL and GWAS associations",
    "path": "qtl.csv",
    "description": "Every QTL and GWAS record: trait category, trait as published, population, method, Wm82.a4 chromosome and interval, markers, LOD, PVE, effect, placement method, published position, source collection and reference.",
-   "rows": 16661,
+   "rows": 17992,
    "columns": 28,
-   "bytes": 8345152
+   "bytes": 9509176
   },
   {
    "group": "QTL and GWAS",
@@ -34,25 +34,25 @@
    "description": "Published expression QTL from three studies (leaf and developing seed): the gene controlled, the position of the eQTL on Wm82.a4, cis or trans as stated by the study, statistics, and the meta-QTL that contain the gene.",
    "rows": 21897,
    "columns": 19,
-   "bytes": 4303967
+   "bytes": 4307107
   },
   {
    "group": "Analyses",
    "title": "Putative candidate genes by position",
    "path": "putative_candidates.csv.gz",
    "description": "Top-ranked genes (score >= 2 of 4: expression in trait tissues, tissue preference, annotation, reported candidate) inside every QTL and meta-QTL interval. Computed, not reported by the studies.",
-   "rows": 32179,
+   "rows": 34654,
    "columns": 11,
-   "bytes": 1318668
+   "bytes": 1441771
   },
   {
    "group": "Analyses",
    "title": "QTL hotspots",
    "path": "hotspots.csv",
    "description": "Regions where more independent studies map QTL than chance (1-Mb windows, permutation test, q < 0.01), with traits and genes.",
-   "rows": 49,
+   "rows": 12,
    "columns": 21,
-   "bytes": 30579
+   "bytes": 7859
   },
   {
    "group": "Analyses",
@@ -61,7 +61,7 @@
    "description": "Independent studies, records and traits in every 1-Mb window of Wm82.a4, with the permutation q-value.",
    "rows": 970,
    "columns": 8,
-   "bytes": 39308
+   "bytes": 38867
   },
   {
    "group": "Analyses",
@@ -70,25 +70,25 @@
    "description": "Soybean self-synteny blocks from PGDD 2.0 (JSON rows: chr1, start1, end1, chr2, start2, end2, anchor pairs, orientation, median Ks, WGD event 1 = Glycine, 2 = early legume, 0 = older).",
    "rows": 605,
    "columns": 10,
-   "bytes": 38629
+   "bytes": 76491
   },
   {
    "group": "Analyses",
    "title": "Genes inside QTL (PGDD index)",
    "path": "pgdd_qtl_index.tsv.gz",
    "description": "One row per Wm82.a4 gene x overlapping record (intervals up to 5 Mb), keyed by PGDD 2.0 gene id; the table PGDD locus pages use.",
-   "rows": 509869,
+   "rows": 584534,
    "columns": 11,
-   "bytes": 3073502
+   "bytes": 3518275
   },
   {
    "group": "Genes and markers",
    "title": "Reported candidate genes",
    "path": "candidate_genes.csv",
    "description": "Wm82.a4 genes named as candidates by the studies, with trait and record.",
-   "rows": 165,
+   "rows": 294,
    "columns": 11,
-   "bytes": 50332
+   "bytes": 86922
   },
   {
    "group": "Genes and markers",
@@ -132,7 +132,7 @@
    "path": "pedigree_lines.csv",
    "description": "Every line in the US soybean pedigree with its parents, how the parents were established, which was the female, release year, maturity group, generation depth, descendants, founder composition and the alternative spellings merged into it.",
    "rows": 16818,
-   "columns": 21,
+   "columns": 23,
    "bytes": 1651243
   },
   {
@@ -185,9 +185,9 @@
    "title": "Source publications",
    "path": "publications.csv",
    "description": "Every study behind the records, plus the screened catalogue of soybean mapping papers.",
-   "rows": 1888,
+   "rows": 1889,
    "columns": 14,
-   "bytes": 648485
+   "bytes": 649180
   }
  ]
 }
